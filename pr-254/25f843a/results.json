@@ -1,0 +1,5811 @@
+{
+  "version": 3,
+  "sha": "25f843a6408149749f1cec37ba67c9a79b99955d",
+  "baseSha": "fbc95f8a3eccf819b0f828f47128e58160640d01",
+  "preview": "https://pr-254.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The practice tests still show questions and answers",
+      "path": "/toetsen/d/vwo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": true,
+        "error": null
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "fail",
+      "reason": "Already holds on the base branch, so it doesn't show this change. Write the criterion from what should be new. If it guards behaviour that must keep working, add \"kept\" to its page options."
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        },
+        {
+          "before": "page-1-spot-6-before.png",
+          "after": "page-1-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Kim zegt: \"In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken.\" Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen en noem aantallen vergelijkingen."
+        },
+        {
+          "kind": "added",
+          "text": "Kim zegt: \"In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken.\" Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen. Noem aantallen vergelijkingen voor een tegenvoorbeeld en voor het ergste geval."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een fietsenwinkel bewaart van een fiets het merk (Gazelle), de framemaat (54), de prijs (649,50) en of de fiets elektrisch is (nee)."
+        },
+        {
+          "kind": "added",
+          "text": "Een winkel bewaart van een koptelefoon het merk (Sonar), het gewicht in gram (250), de prijs (89,95) en of hij een draad heeft (nee)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een bureaulamp heeft één knop. Met elke druk gaat hij van uit naar zwak, van zwak naar fel en van fel naar uit. Schrijf de toestanden en de invoer van de lamp op."
+        },
+        {
+          "kind": "added",
+          "text": "Een schuifdak heeft één knop. Met elke druk gaat het van dicht naar half open, van half open naar open en van open naar dicht. Schrijf de toestanden en de invoer van het schuifdak op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "3%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "37%"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        }
+      ],
+      "path": "/toetsen/b/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        },
+        {
+          "before": "page-2-spot-6-before.png",
+          "after": "page-2-spot-6-after.png"
+        },
+        {
+          "before": "page-2-spot-7-before.png",
+          "after": "page-2-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Kim zegt: \"In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken.\" Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen en noem aantallen vergelijkingen."
+        },
+        {
+          "kind": "added",
+          "text": "Kim zegt: \"In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken.\" Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen. Noem aantallen vergelijkingen voor een tegenvoorbeeld en voor het ergste geval."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een fietsenwinkel bewaart van een fiets het merk (Gazelle), de framemaat (54), de prijs (649,50) en of de fiets elektrisch is (nee)."
+        },
+        {
+          "kind": "added",
+          "text": "Een winkel bewaart van een koptelefoon het merk (Sonar), het gewicht in gram (250), de prijs (89,95) en of hij een draad heeft (nee)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een bureaulamp heeft één knop. Met elke druk gaat hij van uit naar zwak, van zwak naar fel en van fel naar uit. Schrijf de toestanden en de invoer van de lamp op."
+        },
+        {
+          "kind": "added",
+          "text": "Een schuifdak heeft één knop. Met elke druk gaat het van dicht naar half open, van half open naar open en van open naar dicht. Schrijf de toestanden en de invoer van het schuifdak op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "3%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "37%"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        }
+      ],
+      "path": "/toetsen/b/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je beschrijft een spoorkaart met reistijden als een graaf. Schrijf op wat de knopen, de kanten en de gewichten zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft een natuurgebied als een graaf. Tussen de hutten lopen paden en van elk pad weet je de lengte. Schrijf op wat de knopen, de kanten en de gewichten zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "removed",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "De onderdelen van een bedrijf: afdelingen, met teams in elke afdeling."
+        },
+        {
+          "kind": "added",
+          "text": "Een tijd als twee getallen zonder naam erbij: altijd eerst het uur, dan de minuut."
+        }
+      ],
+      "path": "/toetsen/b/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je beschrijft een spoorkaart met reistijden als een graaf. Schrijf op wat de knopen, de kanten en de gewichten zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft een natuurgebied als een graaf. Tussen de hutten lopen paden en van elk pad weet je de lengte. Schrijf op wat de knopen, de kanten en de gewichten zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "removed",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "De onderdelen van een bedrijf: afdelingen, met teams in elke afdeling."
+        },
+        {
+          "kind": "added",
+          "text": "Een tijd als twee getallen zonder naam erbij: altijd eerst het uur, dan de minuut."
+        }
+      ],
+      "path": "/toetsen/b/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "removed",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "De onderdelen van een bedrijf: afdelingen, met teams in elke afdeling."
+        },
+        {
+          "kind": "added",
+          "text": "Een tijd als twee getallen zonder naam erbij: altijd eerst het uur, dan de minuut."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een taal heeft alle woorden van x's en y's met evenveel x'en als y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent."
+        },
+        {
+          "kind": "added",
+          "text": "Een taal heeft alle woorden van x's en y's met meer x'en dan y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent."
+        }
+      ],
+      "path": "/toetsen/b/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "removed",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "De onderdelen van een bedrijf: afdelingen, met teams in elke afdeling."
+        },
+        {
+          "kind": "added",
+          "text": "Een tijd als twee getallen zonder naam erbij: altijd eerst het uur, dan de minuut."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een taal heeft alle woorden van x's en y's met evenveel x'en als y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent."
+        },
+        {
+          "kind": "added",
+          "text": "Een taal heeft alle woorden van x's en y's met meer x'en dan y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent."
+        }
+      ],
+      "path": "/toetsen/b/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: \"Neem een zoekboom, want daarin zoek je het snelst.\" Beoordeel het advies van Lotte. Bedenk ook een verandering waardoor haar advies wel goed zou zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: \"Neem een zoekboom, want daarin zoek je het snelst.\" Beoordeel het advies van Lotte en schrijf op welke structuur jij kiest. Bedenk ook een verandering waardoor haar advies wel goed zou zijn."
+        }
+      ],
+      "path": "/toetsen/b/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: \"Neem een zoekboom, want daarin zoek je het snelst.\" Beoordeel het advies van Lotte. Bedenk ook een verandering waardoor haar advies wel goed zou zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: \"Neem een zoekboom, want daarin zoek je het snelst.\" Beoordeel het advies van Lotte en schrijf op welke structuur jij kiest. Bedenk ook een verandering waardoor haar advies wel goed zou zijn."
+        }
+      ],
+      "path": "/toetsen/b/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        },
+        {
+          "before": "page-9-spot-12-before.png",
+          "after": "page-9-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "removed",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "removed",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "removed",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "added",
+          "text": "Wat is het verschil tussen gegevens en informatie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een kapper bewaart: Joost, 14 mei, 10.30 uur, wassen en knippen, 06-12345678, 28 euro. Joost is een klant. Bij welke twee dingen horen deze gegevens? Zet elk gegeven bij het goede ding."
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende getallen kun je met één byte maken?"
+        },
+        {
+          "kind": "added",
+          "text": "A. 128"
+        },
+        {
+          "kind": "added",
+          "text": "B. 255"
+        },
+        {
+          "kind": "added",
+          "text": "C. 256"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "removed",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "else:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf 11010011 hexadecimaal. Reken daarna 3E om naar decimaal."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een foto is 200 pixels breed en 150 pixels hoog. Elke pixel heeft drie bytes, zonder compressie. Hoeveel bytes is de foto? Wat betekenen de drie bytes?"
+        },
+        {
+          "kind": "added",
+          "text": "Een app verstuurt berichten met deze code: ja is 0, nee is 10, later is 110 en bel mij is 111. Lees 0101100. Hoeveel bits kost het bericht ja ja later ja?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een rij pixels wordt opgeslagen als stukken: om en om wit en zwart, altijd beginnend met wit. Wat staat er bij 3 5 1 3? En hoe schrijf je ZZZZWWWWWWZZ als stukken?"
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "removed",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "removed",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "removed",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "removed",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "removed",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "ritten"
+        },
+        {
+          "kind": "added",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "added",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "added",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
+        },
+        {
+          "kind": "added",
+          "text": "De directeur van een zwembad vraagt: \"Is het druk op zaterdag?\" De tabel bezoeken heeft de kolommen bezoek_id, dag en uur. Maak de vraag precies en schrijf er een zoekopdracht bij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "removed",
+          "text": "1 punt"
+        },
+        {
+          "kind": "removed",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "removed",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "removed",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "removed",
+          "text": "C. XML"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "39%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "32%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "18%"
+        }
+      ],
+      "path": "/toetsen/c/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "removed",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "removed",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "removed",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "added",
+          "text": "Wat is het verschil tussen gegevens en informatie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een kapper bewaart: Joost, 14 mei, 10.30 uur, wassen en knippen, 06-12345678, 28 euro. Joost is een klant. Bij welke twee dingen horen deze gegevens? Zet elk gegeven bij het goede ding."
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende getallen kun je met één byte maken?"
+        },
+        {
+          "kind": "added",
+          "text": "A. 128"
+        },
+        {
+          "kind": "added",
+          "text": "B. 255"
+        },
+        {
+          "kind": "added",
+          "text": "C. 256"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "removed",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "else:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf 11010011 hexadecimaal. Reken daarna 3E om naar decimaal."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een foto is 200 pixels breed en 150 pixels hoog. Elke pixel heeft drie bytes, zonder compressie. Hoeveel bytes is de foto? Wat betekenen de drie bytes?"
+        },
+        {
+          "kind": "added",
+          "text": "Een app verstuurt berichten met deze code: ja is 0, nee is 10, later is 110 en bel mij is 111. Lees 0101100. Hoeveel bits kost het bericht ja ja later ja?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een rij pixels wordt opgeslagen als stukken: om en om wit en zwart, altijd beginnend met wit. Wat staat er bij 3 5 1 3? En hoe schrijf je ZZZZWWWWWWZZ als stukken?"
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "removed",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "removed",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "removed",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "removed",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "removed",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "ritten"
+        },
+        {
+          "kind": "added",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "added",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "added",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
+        },
+        {
+          "kind": "added",
+          "text": "De directeur van een zwembad vraagt: \"Is het druk op zaterdag?\" De tabel bezoeken heeft de kolommen bezoek_id, dag en uur. Maak de vraag precies en schrijf er een zoekopdracht bij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "removed",
+          "text": "1 punt"
+        },
+        {
+          "kind": "removed",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "removed",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "removed",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "removed",
+          "text": "C. XML"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "39%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "32%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "18%"
+        }
+      ],
+      "path": "/toetsen/c/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        },
+        {
+          "before": "page-11-spot-10-before.png",
+          "after": "page-11-spot-10-after.png"
+        },
+        {
+          "before": "page-11-spot-11-before.png",
+          "after": "page-11-spot-11-after.png"
+        },
+        {
+          "before": "page-11-spot-12-before.png",
+          "after": "page-11-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bibliotheek bewaart de datum van uitlenen bij het boek. Elk boek wordt vaak uitgeleend. Leg uit wat er misgaat en bij welk ding de datum wel hoort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welk getal is 11111011?"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf −9 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Welk getal is 11110101?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf −13 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een e-reader laat grijze beelden zien van 600 bij 800 pixels. De maker gaat van 4 naar 8 bits per pixel. Hoeveel tinten waren er en hoeveel worden het er? Hoeveel keer zo groot wordt een beeld? Reken ook de oude en de nieuwe grootte in bytes uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Een opname duurt 20 seconden, met 8000 samples per seconde, 2 bytes per sample en 1 kanaal. Hoeveel bytes is de opname zonder compressie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze en zeg welke compressie wel past. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "39%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "32%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "18%"
+        }
+      ],
+      "path": "/toetsen/c/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        },
+        {
+          "before": "page-12-spot-11-before.png",
+          "after": "page-12-spot-11-after.png"
+        },
+        {
+          "before": "page-12-spot-12-before.png",
+          "after": "page-12-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bibliotheek bewaart de datum van uitlenen bij het boek. Elk boek wordt vaak uitgeleend. Leg uit wat er misgaat en bij welk ding de datum wel hoort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welk getal is 11111011?"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf −9 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Welk getal is 11110101?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf −13 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een e-reader laat grijze beelden zien van 600 bij 800 pixels. De maker gaat van 4 naar 8 bits per pixel. Hoeveel tinten waren er en hoeveel worden het er? Hoeveel keer zo groot wordt een beeld? Reken ook de oude en de nieuwe grootte in bytes uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Een opname duurt 20 seconden, met 8000 samples per seconde, 2 bytes per sample en 1 kanaal. Hoeveel bytes is de opname zonder compressie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze en zeg welke compressie wel past. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "39%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "32%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "18%"
+        }
+      ],
+      "path": "/toetsen/c/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "removed",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "else:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de score in één byte met twee-complement. Een speler heeft 120 punten en haalt er 10 bij. Welke score staat er dan? Leg uit waarom, met het bereik van zo'n byte."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een plaatje is 5 pixels breed: 1 is zwart en 0 is wit. De bits zijn 0111010001011101000001110. Hoe hoog is het plaatje? Schrijf de rijen onder elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Een opname duurt 20 seconden, met 8000 samples per seconde, 2 bytes per sample en 1 kanaal. Hoeveel bytes is de opname zonder compressie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze en zeg welke compressie wel past. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "removed",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "removed",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "removed",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "removed",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "removed",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "ritten"
+        },
+        {
+          "kind": "added",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "added",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "added",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        }
+      ],
+      "path": "/toetsen/c/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "removed",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "else:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "removed",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de score in één byte met twee-complement. Een speler heeft 120 punten en haalt er 10 bij. Welke score staat er dan? Leg uit waarom, met het bereik van zo'n byte."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een plaatje is 5 pixels breed: 1 is zwart en 0 is wit. De bits zijn 0111010001011101000001110. Hoe hoog is het plaatje? Schrijf de rijen onder elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Een opname duurt 20 seconden, met 8000 samples per seconde, 2 bytes per sample en 1 kanaal. Hoeveel bytes is de opname zonder compressie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze en zeg welke compressie wel past. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "removed",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "removed",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "removed",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "removed",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "removed",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "removed",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "ritten"
+        },
+        {
+          "kind": "added",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "added",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "added",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        }
+      ],
+      "path": "/toetsen/c/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Wat is het verschil tussen gegevens en informatie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "planten = ["
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "removed",
+          "text": "]"
+        },
+        {
+          "kind": "removed",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "removed",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "removed",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "removed",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "removed",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 41 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "bedrag = 0.7 + 0.1"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.8:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een e-reader laat grijze beelden zien van 600 bij 800 pixels. De maker gaat van 4 naar 8 bits per pixel. Hoeveel tinten waren er en hoeveel worden het er? Hoeveel keer zo groot wordt een beeld? Reken ook de oude en de nieuwe grootte in bytes uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een spel bewaart de score in één byte met twee-complement. Een speler heeft 120 punten en haalt er 10 bij. Welke score staat er dan? Leg uit waarom, met het bereik van zo'n byte."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom wordt een foto van gras met run-length nauwelijks kleiner, en een zwart-witte tekening wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "ritten"
+        },
+        {
+          "kind": "removed",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "removed",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "removed",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "removed",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "removed",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "removed",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        }
+      ],
+      "path": "/toetsen/c/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Wat is het verschil tussen gegevens en informatie?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "planten = ["
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "removed",
+          "text": "]"
+        },
+        {
+          "kind": "removed",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "removed",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "removed",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "removed",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "removed",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 41 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "bedrag = 0.7 + 0.1"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.8:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een e-reader laat grijze beelden zien van 600 bij 800 pixels. De maker gaat van 4 naar 8 bits per pixel. Hoeveel tinten waren er en hoeveel worden het er? Hoeveel keer zo groot wordt een beeld? Reken ook de oude en de nieuwe grootte in bytes uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een spel bewaart de score in één byte met twee-complement. Een speler heeft 120 punten en haalt er 10 bij. Welke score staat er dan? Leg uit waarom, met het bereik van zo'n byte."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom wordt een foto van gras met run-length nauwelijks kleiner, en een zwart-witte tekening wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "ritten"
+        },
+        {
+          "kind": "removed",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "removed",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "removed",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "removed",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "removed",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "removed",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "removed",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        }
+      ],
+      "path": "/toetsen/c/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "havo, 11 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 31 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 punt"
+        },
+        {
+          "kind": "removed",
+          "text": "Welk type heeft de waarde van antwoord na deze regel, als je 12 typt?"
+        },
+        {
+          "kind": "removed",
+          "text": "antwoord = input(\"Aantal: \")"
+        },
+        {
+          "kind": "removed",
+          "text": "A. int"
+        },
+        {
+          "kind": "removed",
+          "text": "B. float"
+        },
+        {
+          "kind": "removed",
+          "text": "C. str"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Python geeft deze melding en print niets:"
+        },
+        {
+          "kind": "added",
+          "text": "File \"menu.py\", line 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Soep van de dag)"
+        },
+        {
+          "kind": "added",
+          "text": "^"
+        },
+        {
+          "kind": "added",
+          "text": "SyntaxError: unterminated string literal (detected at line 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Regel 1 van het programma is print(\"Menu\"). Schrijf op wat er mis is, hoe regel 2 moet worden, en waarom Menu ook niet op het scherm kwam."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of een kommagetal is."
+        },
+        {
+          "kind": "removed",
+          "text": "4 + 3 * 2 ** 2"
+        },
+        {
+          "kind": "removed",
+          "text": "(4 + 8) / 4"
+        },
+        {
+          "kind": "removed",
+          "text": "23 // 5 + 23 % 5"
+        },
+        {
+          "kind": "added",
+          "text": "def fooi(bedrag):"
+        },
+        {
+          "kind": "added",
+          "text": "print(bedrag * 0.1)"
+        },
+        {
+          "kind": "added",
+          "text": "totaal = 60 + fooi(60)"
+        },
+        {
+          "kind": "added",
+          "text": "Lotte zegt: \"Er komt 6.0 op het scherm, dus de functie werkt en totaal is 66.\" Beoordeel wat Lotte zegt en verbeter de functie."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elk programma for of while en geef een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "Een kok roert precies 40 keer."
+        },
+        {
+          "kind": "removed",
+          "text": "Een dobbelsteen rolt tot er een 6 komt."
+        },
+        {
+          "kind": "removed",
+          "text": "Een programma print de even getallen van 2 tot en met 100. Schrijf hier ook de range op."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "stand = 3"
+        },
+        {
+          "kind": "added",
+          "text": "def goal(stand):"
+        },
+        {
+          "kind": "added",
+          "text": "stand = stand + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return stand"
+        },
+        {
+          "kind": "added",
+          "text": "nieuw = goal(10)"
+        },
+        {
+          "kind": "added",
+          "text": "print(stand)"
+        },
+        {
+          "kind": "added",
+          "text": "print(nieuw)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op en leg de eerste regel van de uitvoer uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom begin je bij een groot programma met een voorlopige versie van elke functie?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een spoortabel met k en beste en schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "worpen = [12, 9, 15, 14]"
+        },
+        {
+          "kind": "added",
+          "text": "beste = worpen[0]"
+        },
+        {
+          "kind": "added",
+          "text": "for k in worpen:"
+        },
+        {
+          "kind": "added",
+          "text": "if k > beste:"
+        },
+        {
+          "kind": "added",
+          "text": "beste = k"
+        },
+        {
+          "kind": "added",
+          "text": "print(beste)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elk commentaar: nuttig, overbodig of fout. Geef steeds een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "teller = 0 # zet teller op 0"
+        },
+        {
+          "kind": "removed",
+          "text": "if maand > 6: # vanaf juni geldt het zomertarief"
+        },
+        {
+          "kind": "removed",
+          "text": "prijs = prijs + 2 # toeslag voor statiegeld, verplicht sinds 2023"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In gasten.txt staan de namen Eva en Ali, elk op een eigen regel."
+        },
+        {
+          "kind": "added",
+          "text": "gasten = []"
+        },
+        {
+          "kind": "added",
+          "text": "with open(\"gasten.txt\") as bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "for regel in bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "gasten.append(regel)"
+        },
+        {
+          "kind": "added",
+          "text": "if \"Eva\" in gasten:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"welkom\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niets op het scherm. Leg uit waarom en verbeter één regel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een groepje maakt een app voor boodschappen. De eis is: \"De app moet fijn werken.\" Leg uit wat er mis is met deze eis en schrijf een betere, met een test erbij."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "beurt = random.randint(1, 3)"
+        },
+        {
+          "kind": "added",
+          "text": "print(beurt)"
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma geeft een NameError. Wat ontbreekt er? Welke getallen kan het programma daarna printen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak een spoortabel met x en t en schrijf de uitvoer op."
+        },
+        {
+          "kind": "removed",
+          "text": "t = 10"
+        },
+        {
+          "kind": "removed",
+          "text": "for x in [3, 8, 2]:"
+        },
+        {
+          "kind": "removed",
+          "text": "if x < t:"
+        },
+        {
+          "kind": "removed",
+          "text": "t = t - x"
+        },
+        {
+          "kind": "removed",
+          "text": "else:"
+        },
+        {
+          "kind": "removed",
+          "text": "t = t + 1"
+        },
+        {
+          "kind": "removed",
+          "text": "print(t)"
+        },
+        {
+          "kind": "added",
+          "text": "Een groepje maakt een app voor boodschappen. De eis is: \"De app moet fijn werken.\" Leg uit wat er mis is met deze eis en schrijf een betere, met een test erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Traceback (most recent call last):"
+        },
+        {
+          "kind": "removed",
+          "text": "File \"sport.py\", line 8, in <module>"
+        },
+        {
+          "kind": "removed",
+          "text": "print(gemiddelde(tijden))"
+        },
+        {
+          "kind": "removed",
+          "text": "File \"sport.py\", line 2, in gemiddelde"
+        },
+        {
+          "kind": "removed",
+          "text": "return sum(lijst) / len(lijst)"
+        },
+        {
+          "kind": "removed",
+          "text": "ZeroDivisionError: division by zero"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ging er mis, op welke regel stopte het programma en welke regel riep de functie aan? Wat zit er waarschijnlijk in tijden?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma werkte gisteren. Vandaag veranderde Noa de functie lees_scores. Nu stopt het programma met een fout in de functie hoogste. Noa wil hoogste herschrijven. Wat raad jij aan? Leg uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een lift mag hoogstens 8 personen vervoeren. De functie mag_omhoog(personen) geeft True of False. Een negatief aantal kan niet: dan geeft de functie False. Noem vier testgevallen met de verwachte uitkomst: een gewoon geval, twee randgevallen en een ongeldig geval."
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt een uitbreiding gemaakt en getest. Waarom doe je daarna ook alle oude tests opnieuw?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "removed",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "removed",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "removed",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "removed",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "removed",
+          "text": "6"
+        },
+        {
+          "kind": "removed",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "removed",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "removed",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn drie soorten fouten: syntaxfout, uitvoeringsfout en denkfout. Wanneer merk je elke soort?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "Je geeft de functie x1 overal de naam reiskosten."
+        },
+        {
+          "kind": "removed",
+          "text": "Je verandert if km > 10 in if km >= 10."
+        },
+        {
+          "kind": "removed",
+          "text": "Twee gelijke stukken code vervang je door één functie."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een functie heeft 20 tests en ze slagen allemaal. De maker zegt: \"Dan zit er geen fout meer in.\" Alle tests gebruiken getallen tussen 10 en 50. Beoordeel wat de maker zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = 3 * 12"
+        },
+        {
+          "kind": "added",
+          "text": "if volwassen > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = volwassen - 5"
+        },
+        {
+          "kind": "added",
+          "text": "kind = 5 * 7"
+        },
+        {
+          "kind": "added",
+          "text": "if kind > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "kind = kind - 5"
+        },
+        {
+          "kind": "added",
+          "text": "print(volwassen + kind)"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijf dit met één functie bedrag. De uitvoer moet hetzelfde blijven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke opmerking het criterium: werkt, leesbaar of getest."
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 3: bij 0 personen stopt het programma met een fout.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 7: ik weet niet wat q is.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Er is geen test bij precies 100.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "39%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "29%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "23%"
+        }
+      ],
+      "path": "/toetsen/d/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "havo, 11 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 31 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 punt"
+        },
+        {
+          "kind": "removed",
+          "text": "Welk type heeft de waarde van antwoord na deze regel, als je 12 typt?"
+        },
+        {
+          "kind": "removed",
+          "text": "antwoord = input(\"Aantal: \")"
+        },
+        {
+          "kind": "removed",
+          "text": "A. int"
+        },
+        {
+          "kind": "removed",
+          "text": "B. float"
+        },
+        {
+          "kind": "removed",
+          "text": "C. str"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Python geeft deze melding en print niets:"
+        },
+        {
+          "kind": "added",
+          "text": "File \"menu.py\", line 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Soep van de dag)"
+        },
+        {
+          "kind": "added",
+          "text": "^"
+        },
+        {
+          "kind": "added",
+          "text": "SyntaxError: unterminated string literal (detected at line 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Regel 1 van het programma is print(\"Menu\"). Schrijf op wat er mis is, hoe regel 2 moet worden, en waarom Menu ook niet op het scherm kwam."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of een kommagetal is."
+        },
+        {
+          "kind": "removed",
+          "text": "4 + 3 * 2 ** 2"
+        },
+        {
+          "kind": "removed",
+          "text": "(4 + 8) / 4"
+        },
+        {
+          "kind": "removed",
+          "text": "23 // 5 + 23 % 5"
+        },
+        {
+          "kind": "added",
+          "text": "def fooi(bedrag):"
+        },
+        {
+          "kind": "added",
+          "text": "print(bedrag * 0.1)"
+        },
+        {
+          "kind": "added",
+          "text": "totaal = 60 + fooi(60)"
+        },
+        {
+          "kind": "added",
+          "text": "Lotte zegt: \"Er komt 6.0 op het scherm, dus de functie werkt en totaal is 66.\" Beoordeel wat Lotte zegt en verbeter de functie."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elk programma for of while en geef een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "Een kok roert precies 40 keer."
+        },
+        {
+          "kind": "removed",
+          "text": "Een dobbelsteen rolt tot er een 6 komt."
+        },
+        {
+          "kind": "removed",
+          "text": "Een programma print de even getallen van 2 tot en met 100. Schrijf hier ook de range op."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "stand = 3"
+        },
+        {
+          "kind": "added",
+          "text": "def goal(stand):"
+        },
+        {
+          "kind": "added",
+          "text": "stand = stand + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return stand"
+        },
+        {
+          "kind": "added",
+          "text": "nieuw = goal(10)"
+        },
+        {
+          "kind": "added",
+          "text": "print(stand)"
+        },
+        {
+          "kind": "added",
+          "text": "print(nieuw)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op en leg de eerste regel van de uitvoer uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom begin je bij een groot programma met een voorlopige versie van elke functie?"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een spoortabel met k en beste en schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "worpen = [12, 9, 15, 14]"
+        },
+        {
+          "kind": "added",
+          "text": "beste = worpen[0]"
+        },
+        {
+          "kind": "added",
+          "text": "for k in worpen:"
+        },
+        {
+          "kind": "added",
+          "text": "if k > beste:"
+        },
+        {
+          "kind": "added",
+          "text": "beste = k"
+        },
+        {
+          "kind": "added",
+          "text": "print(beste)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elk commentaar: nuttig, overbodig of fout. Geef steeds een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "teller = 0 # zet teller op 0"
+        },
+        {
+          "kind": "removed",
+          "text": "if maand > 6: # vanaf juni geldt het zomertarief"
+        },
+        {
+          "kind": "removed",
+          "text": "prijs = prijs + 2 # toeslag voor statiegeld, verplicht sinds 2023"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In gasten.txt staan de namen Eva en Ali, elk op een eigen regel."
+        },
+        {
+          "kind": "added",
+          "text": "gasten = []"
+        },
+        {
+          "kind": "added",
+          "text": "with open(\"gasten.txt\") as bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "for regel in bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "gasten.append(regel)"
+        },
+        {
+          "kind": "added",
+          "text": "if \"Eva\" in gasten:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"welkom\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niets op het scherm. Leg uit waarom en verbeter één regel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een groepje maakt een app voor boodschappen. De eis is: \"De app moet fijn werken.\" Leg uit wat er mis is met deze eis en schrijf een betere, met een test erbij."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "beurt = random.randint(1, 3)"
+        },
+        {
+          "kind": "added",
+          "text": "print(beurt)"
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma geeft een NameError. Wat ontbreekt er? Welke getallen kan het programma daarna printen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak een spoortabel met x en t en schrijf de uitvoer op."
+        },
+        {
+          "kind": "removed",
+          "text": "t = 10"
+        },
+        {
+          "kind": "removed",
+          "text": "for x in [3, 8, 2]:"
+        },
+        {
+          "kind": "removed",
+          "text": "if x < t:"
+        },
+        {
+          "kind": "removed",
+          "text": "t = t - x"
+        },
+        {
+          "kind": "removed",
+          "text": "else:"
+        },
+        {
+          "kind": "removed",
+          "text": "t = t + 1"
+        },
+        {
+          "kind": "removed",
+          "text": "print(t)"
+        },
+        {
+          "kind": "added",
+          "text": "Een groepje maakt een app voor boodschappen. De eis is: \"De app moet fijn werken.\" Leg uit wat er mis is met deze eis en schrijf een betere, met een test erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Traceback (most recent call last):"
+        },
+        {
+          "kind": "removed",
+          "text": "File \"sport.py\", line 8, in <module>"
+        },
+        {
+          "kind": "removed",
+          "text": "print(gemiddelde(tijden))"
+        },
+        {
+          "kind": "removed",
+          "text": "File \"sport.py\", line 2, in gemiddelde"
+        },
+        {
+          "kind": "removed",
+          "text": "return sum(lijst) / len(lijst)"
+        },
+        {
+          "kind": "removed",
+          "text": "ZeroDivisionError: division by zero"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ging er mis, op welke regel stopte het programma en welke regel riep de functie aan? Wat zit er waarschijnlijk in tijden?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma werkte gisteren. Vandaag veranderde Noa de functie lees_scores. Nu stopt het programma met een fout in de functie hoogste. Noa wil hoogste herschrijven. Wat raad jij aan? Leg uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een lift mag hoogstens 8 personen vervoeren. De functie mag_omhoog(personen) geeft True of False. Een negatief aantal kan niet: dan geeft de functie False. Noem vier testgevallen met de verwachte uitkomst: een gewoon geval, twee randgevallen en een ongeldig geval."
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt een uitbreiding gemaakt en getest. Waarom doe je daarna ook alle oude tests opnieuw?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "removed",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "removed",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "removed",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "removed",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "removed",
+          "text": "6"
+        },
+        {
+          "kind": "removed",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "removed",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "removed",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn drie soorten fouten: syntaxfout, uitvoeringsfout en denkfout. Wanneer merk je elke soort?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden."
+        },
+        {
+          "kind": "removed",
+          "text": "Je geeft de functie x1 overal de naam reiskosten."
+        },
+        {
+          "kind": "removed",
+          "text": "Je verandert if km > 10 in if km >= 10."
+        },
+        {
+          "kind": "removed",
+          "text": "Twee gelijke stukken code vervang je door één functie."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een functie heeft 20 tests en ze slagen allemaal. De maker zegt: \"Dan zit er geen fout meer in.\" Alle tests gebruiken getallen tussen 10 en 50. Beoordeel wat de maker zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = 3 * 12"
+        },
+        {
+          "kind": "added",
+          "text": "if volwassen > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = volwassen - 5"
+        },
+        {
+          "kind": "added",
+          "text": "kind = 5 * 7"
+        },
+        {
+          "kind": "added",
+          "text": "if kind > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "kind = kind - 5"
+        },
+        {
+          "kind": "added",
+          "text": "print(volwassen + kind)"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijf dit met één functie bedrag. De uitvoer moet hetzelfde blijven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke opmerking het criterium: werkt, leesbaar of getest."
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 3: bij 0 personen stopt het programma met een fout.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 7: ik weet niet wat q is.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Er is geen test bij precies 100.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "39%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "29%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "23%"
+        }
+      ],
+      "path": "/toetsen/d/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Schrijf precies op wat er op het scherm komt."
+        },
+        {
+          "kind": "removed",
+          "text": "a = \"7\""
+        },
+        {
+          "kind": "removed",
+          "text": "b = \"2\""
+        },
+        {
+          "kind": "removed",
+          "text": "print(a + b)"
+        },
+        {
+          "kind": "removed",
+          "text": "print(int(a) + int(b))"
+        },
+        {
+          "kind": "removed",
+          "text": "print(float(b))"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma telt broodjes voor een schoolreis:"
+        },
+        {
+          "kind": "added",
+          "text": "klas = input(\"Hoeveel leerlingen? \")"
+        },
+        {
+          "kind": "added",
+          "text": "extra = 5"
+        },
+        {
+          "kind": "added",
+          "text": "print(klas + extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Je typt 28. Wat gebeurt er, en waardoor? Verbeter het programma op één plek."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een zwembad laat hoogstens 80 mensen binnen. In binnen zit het aantal mensen dat al binnen is. Schrijf een programma van vier regels dat kom binnen print als er nog iemand bij kan, en anders vol."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "graden = int(input(\"Temperatuur: \"))"
+        },
+        {
+          "kind": "added",
+          "text": "if graden < 4:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Dek de planten af\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Alles goed\")"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Tot morgen\")"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op als je 4 typt, en als je 1 typt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "def bel():"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Ding dong\")"
+        },
+        {
+          "kind": "removed",
+          "text": "def licht():"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Licht aan\")"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Bezoek\")"
+        },
+        {
+          "kind": "removed",
+          "text": "bel()"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Even wachten\")"
+        },
+        {
+          "kind": "removed",
+          "text": "bel()"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de uitvoer op en leg uit waarom Licht aan er wel of niet bij staat."
+        },
+        {
+          "kind": "added",
+          "text": "wind = int(input(\"Windkracht: \"))"
+        },
+        {
+          "kind": "added",
+          "text": "if wind >= 9:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"storm\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif wind >= 6:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"harde wind\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif wind >= 3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"wind\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"rustig\")"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op bij 7, bij 3 en bij 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "woord = \"banaan\""
+        },
+        {
+          "kind": "removed",
+          "text": "uit = \"\""
+        },
+        {
+          "kind": "removed",
+          "text": "for teken in woord:"
+        },
+        {
+          "kind": "removed",
+          "text": "if teken != \"a\":"
+        },
+        {
+          "kind": "removed",
+          "text": "uit = uit + teken"
+        },
+        {
+          "kind": "removed",
+          "text": "print(uit)"
+        },
+        {
+          "kind": "removed",
+          "text": "print(len(woord))"
+        },
+        {
+          "kind": "removed",
+          "text": "print(woord[2])"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "n = 14"
+        },
+        {
+          "kind": "added",
+          "text": "while n != 0:"
+        },
+        {
+          "kind": "added",
+          "text": "print(n)"
+        },
+        {
+          "kind": "added",
+          "text": "n = n - 4"
+        },
+        {
+          "kind": "added",
+          "text": "Finn zegt: \"n wordt steeds kleiner, dus de lus stopt vanzelf bij 0.\" Beoordeel wat Finn zegt en verander de voorwaarde zo dat de lus wel stopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een programma telt hoe vaak elke vogel gezien is. In geteld staat {\"merel\": 3} en in vogel staat \"specht\". De regel geteld[vogel] = geteld[vogel] + 1 geeft een foutmelding. Leg uit waarom en schrijf code die voor elke vogel werkt."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf precies op wat er op het scherm komt."
+        },
+        {
+          "kind": "added",
+          "text": "totaal = 1"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(1, 4):"
+        },
+        {
+          "kind": "added",
+          "text": "totaal = totaal * 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(i, totaal)"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"eind\", totaal)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 punt"
+        },
+        {
+          "kind": "removed",
+          "text": "Je hebt een uitbreiding gemaakt en getest. Waarom doe je daarna ook alle oude tests opnieuw?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde drie regels staan op vier plekken in een programma. Noem twee voordelen als je er een functie van maakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een groepje schrijft bij de eis \"de app rekent de korting goed uit\": \"We hebben een paar bedragen geprobeerd en het zag er goed uit.\" Is de eis bewezen? Leg uit en schrijf een test die beter is."
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 6 elementen. Wat is de index van het laatste element?"
+        },
+        {
+          "kind": "added",
+          "text": "A. 5"
+        },
+        {
+          "kind": "added",
+          "text": "B. 6"
+        },
+        {
+          "kind": "added",
+          "text": "C. 7"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "stemmen = {\"rood\": 4, \"blauw\": 7}"
+        },
+        {
+          "kind": "added",
+          "text": "stemmen[\"groen\"] = 2"
+        },
+        {
+          "kind": "added",
+          "text": "stemmen[\"rood\"] = stemmen[\"rood\"] + 1"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoe de dictionary er na deze regels uitziet. Wat print print(stemmen[\"blauw\"])?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "films = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"titel\": \"Storm\", \"duur\": 95},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"titel\": \"Oker\", \"duur\": 130},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"titel\": \"Nul\", \"duur\": 110},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "print(films[2][\"titel\"])"
+        },
+        {
+          "kind": "added",
+          "text": "for film in films:"
+        },
+        {
+          "kind": "added",
+          "text": "if film[\"duur\"] > 100:"
+        },
+        {
+          "kind": "added",
+          "text": "print(film[\"titel\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk commentaar: nuttig, overbodig of fout. Geef steeds een reden."
+        },
+        {
+          "kind": "added",
+          "text": "teller = 0 # zet teller op 0"
+        },
+        {
+          "kind": "added",
+          "text": "if maand > 6: # vanaf juni geldt het zomertarief"
+        },
+        {
+          "kind": "added",
+          "text": "prijs = prijs + 2 # toeslag voor statiegeld, verplicht sinds 2023"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een programma geeft een fout op regel 12. Pim verandert steeds iets op regel 12 en kijkt of de melding weg is. Leg uit wat er mis is met deze aanpak en beschrijf een betere eerste stap."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een functie heeft 20 tests en ze slagen allemaal. De maker zegt: \"Dan zit er geen fout meer in.\" Alle tests gebruiken getallen tussen 10 en 50. Beoordeel wat de maker zegt."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Je past een programma van iemand anders aan. Zet deze stappen in de goede volgorde: één verandering doen, alle tests opnieuw uitvoeren, een test schrijven voor de wens, de bestaande tests uitvoeren."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elke opmerking het criterium: werkt, leesbaar of getest."
+        },
+        {
+          "kind": "removed",
+          "text": "\"Regel 3: bij 0 personen stopt het programma met een fout.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Regel 7: ik weet niet wat q is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Er is geen test bij precies 100.\""
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "added",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "added",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "added",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        }
+      ],
+      "path": "/toetsen/d/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Schrijf precies op wat er op het scherm komt."
+        },
+        {
+          "kind": "removed",
+          "text": "a = \"7\""
+        },
+        {
+          "kind": "removed",
+          "text": "b = \"2\""
+        },
+        {
+          "kind": "removed",
+          "text": "print(a + b)"
+        },
+        {
+          "kind": "removed",
+          "text": "print(int(a) + int(b))"
+        },
+        {
+          "kind": "removed",
+          "text": "print(float(b))"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma telt broodjes voor een schoolreis:"
+        },
+        {
+          "kind": "added",
+          "text": "klas = input(\"Hoeveel leerlingen? \")"
+        },
+        {
+          "kind": "added",
+          "text": "extra = 5"
+        },
+        {
+          "kind": "added",
+          "text": "print(klas + extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Je typt 28. Wat gebeurt er, en waardoor? Verbeter het programma op één plek."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een zwembad laat hoogstens 80 mensen binnen. In binnen zit het aantal mensen dat al binnen is. Schrijf een programma van vier regels dat kom binnen print als er nog iemand bij kan, en anders vol."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "graden = int(input(\"Temperatuur: \"))"
+        },
+        {
+          "kind": "added",
+          "text": "if graden < 4:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Dek de planten af\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Alles goed\")"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Tot morgen\")"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op als je 4 typt, en als je 1 typt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "def bel():"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Ding dong\")"
+        },
+        {
+          "kind": "removed",
+          "text": "def licht():"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Licht aan\")"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Bezoek\")"
+        },
+        {
+          "kind": "removed",
+          "text": "bel()"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Even wachten\")"
+        },
+        {
+          "kind": "removed",
+          "text": "bel()"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de uitvoer op en leg uit waarom Licht aan er wel of niet bij staat."
+        },
+        {
+          "kind": "added",
+          "text": "wind = int(input(\"Windkracht: \"))"
+        },
+        {
+          "kind": "added",
+          "text": "if wind >= 9:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"storm\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif wind >= 6:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"harde wind\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif wind >= 3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"wind\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"rustig\")"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op bij 7, bij 3 en bij 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "woord = \"banaan\""
+        },
+        {
+          "kind": "removed",
+          "text": "uit = \"\""
+        },
+        {
+          "kind": "removed",
+          "text": "for teken in woord:"
+        },
+        {
+          "kind": "removed",
+          "text": "if teken != \"a\":"
+        },
+        {
+          "kind": "removed",
+          "text": "uit = uit + teken"
+        },
+        {
+          "kind": "removed",
+          "text": "print(uit)"
+        },
+        {
+          "kind": "removed",
+          "text": "print(len(woord))"
+        },
+        {
+          "kind": "removed",
+          "text": "print(woord[2])"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "n = 14"
+        },
+        {
+          "kind": "added",
+          "text": "while n != 0:"
+        },
+        {
+          "kind": "added",
+          "text": "print(n)"
+        },
+        {
+          "kind": "added",
+          "text": "n = n - 4"
+        },
+        {
+          "kind": "added",
+          "text": "Finn zegt: \"n wordt steeds kleiner, dus de lus stopt vanzelf bij 0.\" Beoordeel wat Finn zegt en verander de voorwaarde zo dat de lus wel stopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een programma telt hoe vaak elke vogel gezien is. In geteld staat {\"merel\": 3} en in vogel staat \"specht\". De regel geteld[vogel] = geteld[vogel] + 1 geeft een foutmelding. Leg uit waarom en schrijf code die voor elke vogel werkt."
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf precies op wat er op het scherm komt."
+        },
+        {
+          "kind": "added",
+          "text": "totaal = 1"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(1, 4):"
+        },
+        {
+          "kind": "added",
+          "text": "totaal = totaal * 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(i, totaal)"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"eind\", totaal)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 punt"
+        },
+        {
+          "kind": "removed",
+          "text": "Je hebt een uitbreiding gemaakt en getest. Waarom doe je daarna ook alle oude tests opnieuw?"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde drie regels staan op vier plekken in een programma. Noem twee voordelen als je er een functie van maakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een groepje schrijft bij de eis \"de app rekent de korting goed uit\": \"We hebben een paar bedragen geprobeerd en het zag er goed uit.\" Is de eis bewezen? Leg uit en schrijf een test die beter is."
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 6 elementen. Wat is de index van het laatste element?"
+        },
+        {
+          "kind": "added",
+          "text": "A. 5"
+        },
+        {
+          "kind": "added",
+          "text": "B. 6"
+        },
+        {
+          "kind": "added",
+          "text": "C. 7"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "stemmen = {\"rood\": 4, \"blauw\": 7}"
+        },
+        {
+          "kind": "added",
+          "text": "stemmen[\"groen\"] = 2"
+        },
+        {
+          "kind": "added",
+          "text": "stemmen[\"rood\"] = stemmen[\"rood\"] + 1"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoe de dictionary er na deze regels uitziet. Wat print print(stemmen[\"blauw\"])?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "films = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"titel\": \"Storm\", \"duur\": 95},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"titel\": \"Oker\", \"duur\": 130},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"titel\": \"Nul\", \"duur\": 110},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "print(films[2][\"titel\"])"
+        },
+        {
+          "kind": "added",
+          "text": "for film in films:"
+        },
+        {
+          "kind": "added",
+          "text": "if film[\"duur\"] > 100:"
+        },
+        {
+          "kind": "added",
+          "text": "print(film[\"titel\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk commentaar: nuttig, overbodig of fout. Geef steeds een reden."
+        },
+        {
+          "kind": "added",
+          "text": "teller = 0 # zet teller op 0"
+        },
+        {
+          "kind": "added",
+          "text": "if maand > 6: # vanaf juni geldt het zomertarief"
+        },
+        {
+          "kind": "added",
+          "text": "prijs = prijs + 2 # toeslag voor statiegeld, verplicht sinds 2023"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een programma geeft een fout op regel 12. Pim verandert steeds iets op regel 12 en kijkt of de melding weg is. Leg uit wat er mis is met deze aanpak en beschrijf een betere eerste stap."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Een functie heeft 20 tests en ze slagen allemaal. De maker zegt: \"Dan zit er geen fout meer in.\" Alle tests gebruiken getallen tussen 10 en 50. Beoordeel wat de maker zegt."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Je past een programma van iemand anders aan. Zet deze stappen in de goede volgorde: één verandering doen, alle tests opnieuw uitvoeren, een test schrijven voor de wens, de bestaande tests uitvoeren."
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 punten"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elke opmerking het criterium: werkt, leesbaar of getest."
+        },
+        {
+          "kind": "removed",
+          "text": "\"Regel 3: bij 0 personen stopt het programma met een fout.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Regel 7: ik weet niet wat q is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Er is geen test bij precies 100.\""
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "added",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "added",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "added",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        }
+      ],
+      "path": "/toetsen/d/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
