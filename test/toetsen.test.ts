@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { test } from 'node:test'
 import {
@@ -117,6 +117,8 @@ test('alle vragen en oefentoetsen in toetsen/ kloppen', () => {
     const letters = c.at(-1)?.split(' ')[0] ?? ''
     return [c[0] ?? '', (['havo', 'vwo'] as const).filter((n) => letters.includes(n.charAt(0)))]
   }))
-  const [grondslagen] = leesToetsen(join(root, 'toetsen'), [{ letter: 'B', naam: 'Grondslagen', slug: 'b', units: {} }], niveaus)
-  assert.equal(grondslagen?.toetsen.length, 4)
+  const domeinen = readdirSync(join(root, 'toetsen')).flatMap((b) => b.match(/^([A-Z]{1,2})\.md$/)?.[1] ?? [])
+  const gelezen = leesToetsen(join(root, 'toetsen'), domeinen.map((letter) => ({ letter, naam: letter, slug: letter, units: {} })), niveaus)
+  assert.ok(gelezen.length > 0)
+  for (const d of gelezen) assert.equal(d.toetsen.length, 4, `domein ${d.letter} heeft geen vier oefentoetsen`)
 })
