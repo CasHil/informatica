@@ -2,22 +2,22 @@
 
 ## F1.1-1 (T1, havo en vwo)
 
-Mila zet een magnetron op drie minuten en drukt op de knop met een driehoekje. Er gebeurt niets. De deur blijkt op een kier te staan, maar dat staat nergens. Schrijf de klacht op in drie delen.
+Mila kiest op een koffieautomaat een grote kop en drukt op de knop met een kopje. Er gebeurt niets. Het water blijkt op te zijn, maar dat staat nergens. Schrijf de klacht op in drie delen.
 
 ### Antwoord
 
-- (1) Wat Mila deed: de tijd instellen en op start drukken. Wat Mila verwachtte: dat de magnetron begint.
-- (1) Wat er gebeurde: niets, ook geen melding over de deur.
+- (1) Wat Mila deed: een grote kop kiezen en op de knop met het kopje drukken. Wat Mila verwachtte: dat er koffie komt.
+- (1) Wat er gebeurde: niets, ook geen melding over het water.
 
 ## F1.1-2 (T2, havo en vwo)
 
-In een zwembad duwen elke dag tientallen mensen tegen een deur die je moet trekken. De beheerder hangt een bordje "trekken" op. Leg uit waarom de beheerder beter iets aan de deur kan veranderen, en bedenk zo'n verandering.
+Op de wc van een trein drukken elke dag mensen op de alarmknop, terwijl ze willen doorspoelen. De twee knoppen zitten naast elkaar en zien er hetzelfde uit. De beheerder plakt er een briefje bij. Leg uit waarom de beheerder beter iets aan de knoppen kan veranderen, en bedenk zo'n verandering.
 
 ### Antwoord
 
 - (1) Als zo veel mensen dezelfde fout maken, ligt het aan het ontwerp en niet aan de mensen.
-- (1) De vorm van de deur nodigt uit tot duwen, en die vorm zien mensen eerder dan een bordje.
-- (1) Een verandering die de goede handeling uitnodigt, bijvoorbeeld een beugel om aan te trekken.
+- (1) De knoppen lijken op elkaar, en dat zien mensen eerder dan een briefje.
+- (1) Een verandering die de vergissing moeilijk maakt, bijvoorbeeld een rode alarmknop op een andere plek.
 
 ## F1.1-3 (I, havo en vwo)
 
@@ -42,7 +42,7 @@ Een klacht over een ontwerp hoort bij een van drie vragen. Welke drie?
 Welke vuistregel past bij elk probleem? Kies uit: laat zien wat er gebeurt, spreek de taal van de gebruiker, laat de gebruiker de baas zijn en help bij fouten.
 
 1. Je verwijdert per ongeluk een foto en je kunt niet terug.
-2. Een site meldt alleen "Fout 0x80".
+2. Een site meldt alleen "Je formulier klopt niet", maar niet wat je moet verbeteren.
 3. Na het uploaden blijft het scherm een minuut wit.
 
 ### Antwoord
@@ -106,22 +106,22 @@ Een team laat één persoon de app beoordelen met de tien vuistregels. "Die is h
 
 ## F2.1-1 (T1, havo en vwo)
 
-Een voetbalclub stuurde het programma vroeger per brief. Nu staat het in een groepsapp. Beschrijf wat er verandert in snelheid, bereik en blijvendheid.
+Een voetbalclub hing het programma vroeger op papier in de kantine. Nu staat het in een groepsapp. Beschrijf wat er verandert in snelheid, bereik en blijvendheid.
 
 ### Antwoord
 
 - (1) Twee goed.
-- (1) Alle drie goed, bijvoorbeeld: het bericht is er meteen in plaats van na een dag, het komt bij de hele groep tegelijk in plaats van huis voor huis, en het blijft bij iedereen bewaard en is door te sturen.
+- (1) Alle drie goed, bijvoorbeeld: je hebt het meteen in plaats van pas als je in de kantine komt, het komt bij de hele groep in plaats van alleen bij wie langsloopt, en het blijft bij iedereen bewaard en is door te sturen.
 
 ## F2.1-2 (T2, havo en vwo)
 
-In veel apps zie je of iemand je bericht gelezen heeft. Sommige mensen vinden het onbeleefd als je dan niet meteen antwoordt. Wat komt hier door de techniek en wat maken mensen ervan? Laat zien dat het ook anders kan.
+In veel apps zie je hoeveel likes een foto heeft. Sommige mensen halen een foto met weinig likes weer weg, omdat ze zich schamen. Wat komt hier door de techniek en wat maken mensen ervan? Laat zien dat het ook anders kan.
 
 ### Antwoord
 
-- (1) De techniek kan laten zien dat een bericht gelezen is.
-- (1) Dat je dan meteen moet antwoorden, is een afspraak tussen mensen.
-- (1) Het kan anders, bijvoorbeeld: een groep spreekt af dat antwoorden een dag mag duren, met dezelfde app.
+- (1) De techniek kan likes tellen en laten zien.
+- (1) Dat weinig likes iets is om je voor te schamen, maken mensen ervan.
+- (1) Het kan anders, bijvoorbeeld: vrienden spreken af dat ze niet op likes letten, met dezelfde app.
 
 ## F2.1-3 (T1, havo en vwo)
 
@@ -220,8 +220,8 @@ Iemand zegt: "Ik heb niets te verbergen, dus het maakt mij niet uit wat apps van
 Gestructureerd of ongestructureerd?
 
 1. Een tabel met de temperatuur per uur.
-2. Een ingesproken bericht.
-3. Een map met vakantiefoto's.
+2. Een recensie die een klant zelf schreef.
+3. Een map met filmpjes.
 
 ### Antwoord
 
@@ -234,7 +234,7 @@ Welk recht uit de AVG gebruik je?
 
 1. Je wilt een kopie van alles wat een kledingwinkel over je bewaart.
 2. Een sportbond heeft je achternaam verkeerd gespeld.
-3. Je hebt een account opgezegd en wilt dat de gegevens verdwijnen.
+3. Een sportschool bewaart nog foto's van jou, al ben je drie jaar geen lid meer. Je wilt dat ze verdwijnen.
 
 ### Antwoord
 
@@ -243,13 +243,13 @@ Welk recht uit de AVG gebruik je?
 
 ## F3.2-2 (T2, havo en vwo)
 
-Een camping vraagt bij het boeken je naam, je kenteken en je geloof. Het kenteken is nodig voor de slagboom. Noem een grondslag voor het gebruik van je naam en je kenteken. Waarom mag de camping niet zomaar naar je geloof vragen?
+Een camping vraagt bij het boeken je naam, je kenteken en je geloof. Het kenteken is nodig voor de slagboom. Noem een grondslag voor het gebruik van je naam en je kenteken. Geef twee redenen waarom de camping niet zomaar naar je geloof mag vragen.
 
 ### Antwoord
 
 - (1) Een overeenkomst: de camping heeft deze gegevens nodig om de boeking uit te voeren.
 - (1) Je geloof is niet nodig voor de boeking.
-- (1) Er is dus een andere grondslag nodig, en die is er niet zolang je geen vrije en duidelijke toestemming geeft.
+- (1) Geloof is een extra gevoelig gegeven, dat de wet extra beschermt. De camping mag het hier alleen gebruiken als je daar vrij en duidelijk toestemming voor geeft.
 
 ## F3.2-3 (I, havo en vwo)
 
@@ -308,22 +308,22 @@ Een ontwikkelaar beheert de site van een huisarts en ziet daardoor afspraken van
 
 ## F4.1-1 (T1, havo en vwo)
 
-"Beste klant, uw pakket ligt vast. Betaal vandaag nog 1,95 euro via deze link, anders gaat het terug. Met vriendelijke groet, de douane." Welke hefbomen zie je? Wijs bij elk de woorden aan.
+"Beste bewoner, uw parkeervergunning is verlopen. Betaal vandaag nog 12 euro via deze link, anders krijgt u een boete. Met vriendelijke groet, de gemeente." Welke hefbomen zie je? Wijs bij elk de woorden aan.
 
 ### Antwoord
 
-- (1) Haast: "vandaag nog". Autoriteit: "de douane".
-- (1) Angst: "anders gaat het terug".
+- (1) Haast: "vandaag nog". Autoriteit: "de gemeente".
+- (1) Angst: "anders krijgt u een boete".
 
-## F4.1-2 (T2, havo en vwo)
+## F4.1-2 (T1, havo en vwo)
 
-Je wordt gebeld. "Met de helpdesk van school. Er is ingebroken op je account. Lees de code voor die je net kreeg, dan zet ik het voor je dicht." Hoe reageer je? Gebruik de drie stappen.
+Je wordt gebeld. "Met de klantenservice van je telefoonabonnement. Je krijgt een maand gratis. Lees de code voor die je net kreeg, dan regel ik het." Hoe reageer je? Gebruik de drie stappen.
 
 ### Antwoord
 
 - (1) Stop: geef de code niet en hang op.
-- (1) Controleer via een andere weg: bel zelf het nummer van de helpdesk dat op de site van school staat, of loop langs.
-- (1) Meld het bij de ICT-beheerder of je mentor, ook als je niets verteld hebt.
+- (1) Controleer via een andere weg: bel zelf het nummer dat op de site van het bedrijf staat.
+- (1) Meld het bij het echte bedrijf of vertel het thuis, ook als je niets verteld hebt.
 
 ## F4.1-3 (I, havo en vwo)
 
@@ -367,13 +367,13 @@ Op een kantoor moet je bij elke deur een code van 12 cijfers intikken. Na een we
 
 ## F4.2-3 (I, havo en vwo)
 
-Een school schrijft: "Wie op een nepmail klikt, mag een week niet op het netwerk." Beoordeel deze afspraak. Schrijf een betere.
+Een bedrijf schrijft: "Wie zijn werklaptop kwijtraakt, betaalt die zelf." Wat gaan mensen door deze afspraak doen, en waarom is dat gevaarlijk? Schrijf een betere afspraak, met wie, wat en wanneer.
 
 ### Antwoord
 
-- (1) Door de straf durven mensen een fout niet te melden.
-- (1) Zonder melding kan de school anderen niet waarschuwen en heeft een aanvaller meer tijd.
-- (1) Een betere afspraak, met wie, wat en wanneer: "Wie op een nepmail klikt, meldt dat meteen bij de ICT-beheerder, zonder straf."
+- (1) Door de straf durven mensen niet te melden dat de laptop weg is.
+- (1) Zonder melding kan het bedrijf de laptop niet blokkeren en heeft een dief meer tijd.
+- (1) Een betere afspraak, met wie, wat en wanneer: "Wie zijn laptop kwijtraakt, meldt dat meteen bij de ICT-beheerder, zonder straf."
 
 ## F4.2-4 (R, havo en vwo)
 

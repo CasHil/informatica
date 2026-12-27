@@ -51,7 +51,7 @@ Een processor heeft twee vakjes, A en B. In het geheugen staat op adres 5 het ge
 - (1) Na regel 3: A is 14 en B blijft 4.
 - (1) Op adres 5 staat 14.
 
-## E1.2-2 (T2, havo en vwo)
+## E1.2-2 (T1, havo en vwo)
 
 Een spel slaat je voortgang alleen op als je een kampvuur bereikt. Je hebt na het laatste kampvuur nog drie munten gepakt. Dan is de accu leeg. Wat ben je kwijt en wat niet? Leg uit met de namen van de onderdelen.
 
@@ -179,7 +179,7 @@ Amir heeft een programma dat vertaald is naar machinecode voor de processor in e
 - (1) Machinecode hoort bij één soort processor. De tablet kent deze instructies niet.
 - (1) De broncode moet opnieuw vertaald worden, voor de processor van de tablet.
 
-## E1.5-2 (I, havo en vwo)
+## E1.5-2 (T2, havo en vwo)
 
 Een onderzoeker probeert elke paar minuten een kleine verandering in een programma uit. Een bedrijf verkoopt een programma dat op duizenden dezelfde computers zo snel mogelijk moet rekenen. Kies voor allebei een interpreter of een compiler en geef een reden.
 
@@ -210,14 +210,14 @@ Een foto is in 6 pakketjes geknipt. Ze komen aan in de volgorde 2, 1, 3, 6, 5. B
 
 Welke netwerklaag is aan zet? Kies uit toepassing, transport, internet en verbinding.
 
-1. Een bericht wordt in genummerde stukjes geknipt.
-2. Een pakketje gaat over wifi naar de router in de gang.
-3. Een pakketje krijgt het adres van de ontvanger.
+1. De ontvanger ziet aan de nummers dat stukje 3 ontbreekt.
+2. Een pakketje gaat door een kabel van de ene router naar de volgende.
+3. Een mailprogramma laat de tekst van een mail zien.
 
 ### Antwoord
 
 - (1) Twee goed.
-- (1) Alle drie goed: 1 transport, 2 verbinding, 3 internet.
+- (1) Alle drie goed: 1 transport, 2 verbinding, 3 toepassing.
 
 ## E1.6-3 (I, havo en vwo)
 
@@ -253,13 +253,13 @@ Een pakketje met bestemming `203.0.113.9` komt aan bij router R1.
 | R2 | iets anders | R4 |
 | R3 | 203.0.113 | de ontvanger |
 
-Langs welke routers gaat het? De verbinding tussen R1 en R2 gaat kapot. Bij welke router moet iemand de tabel aanpassen?
+Langs welke routers gaat het? De verbinding tussen R1 en R2 gaat kapot. Bij welke router moet iemand de tabel aanpassen, en wat moet er veranderen?
 
 ### Antwoord
 
 - (1) R1, R2 en R3.
 - (1) Bij R1, want die stuurt het pakketje naar R2.
-- (1) Elke router kent alleen de volgende stap. De regel `203.0` in R1 moet dus naar een andere router wijzen, en die moet verder kunnen, bijvoorbeeld R4.
+- (1) De regel `203.0` in R1 moet naar een andere router wijzen die verder kan, bijvoorbeeld R4.
 
 ## E1.7-3 (I, havo en vwo)
 
@@ -289,7 +289,7 @@ Een pagina bestaat uit HTML, één bestand met opmaak en vier plaatjes, allemaal
 - (1) De browser weet pas welke bestanden nodig zijn als die de HTML gelezen heeft.
 - (1) De pagina komt wel, maar op de plek van dat ene plaatje ontbreekt het. De server heeft het bestand niet gevonden.
 
-## E1.8-3 (I, havo en vwo)
+## E1.8-3 (T1, havo en vwo)
 
 Een server antwoordt met `HTTP/1.1 404 Not Found`. Iemand zegt: "De server is kapot." Beoordeel dat.
 
@@ -311,7 +311,7 @@ In welke laag zit de storing? Kies uit fysiek, logisch en toepassing.
 - (1) Twee goed.
 - (1) Alle drie goed: 1 toepassing, 2 logisch, 3 fysiek.
 
-## E1.9-2 (T2, havo en vwo)
+## E1.9-2 (T1, havo en vwo)
 
 In een app van een sportclub tik je op "Aanmelden voor training". Beschrijf de reis van die tik door de lagen, tot en met het programma op de server.
 
@@ -343,15 +343,15 @@ Welke eigenschap is in gevaar: vertrouwelijkheid, integriteit of beschikbaarheid
 - (1) Twee goed.
 - (1) Alle drie goed: 1 integriteit, 2 beschikbaarheid, 3 vertrouwelijkheid.
 
-## E2.1-2 (T2, havo en vwo)
+## E2.1-2 (T1, havo en vwo)
 
-Uit een onbewaakte auto wordt een laptop gestolen. Er staat een lijst op met medische gegevens, zonder versleuteling en zonder kopie ergens anders. Welke twee eigenschappen zijn geraakt? In welke laag zit de zwakke plek?
+Door een fout in de app van een tandarts kan een vreemde alle afspraken lezen en veranderen. Welke twee eigenschappen zijn geraakt? Leg bij allebei uit waarom. In welke laag zit de zwakke plek?
 
 ### Antwoord
 
-- (1) Vertrouwelijkheid: de dief kan de lijst lezen.
-- (1) Beschikbaarheid: de eigenaar kan er zelf niet meer bij.
-- (1) De fysieke laag, want iemand kon het apparaat zelf meenemen.
+- (1) Vertrouwelijkheid: een vreemde kan de afspraken lezen.
+- (1) Integriteit: de afspraken kunnen veranderd zijn, dus ze kloppen misschien niet meer.
+- (1) De toepassingslaag, want de fout zit in de app zelf.
 
 ## E2.1-3 (R, havo en vwo)
 
@@ -395,7 +395,7 @@ Je krijgt een bericht met een link naar `https://jouw-bank-inloggen.example.net`
 
 ## E2.2-4 (I, vwo)
 
-Een bedrijf zegt: "Onze versleuteling is veilig, want niemand weet hoe die werkt." Beoordeel dat en gebruik de Caesar-sleutel als voorbeeld.
+Een bedrijf zegt: "Onze versleuteling is veilig, want niemand weet hoe die werkt." Beoordeel dat en gebruik de Caesar-sleutel als voorbeeld. Wat is er wel nodig voor veilige versleuteling?
 
 ### Antwoord
 
@@ -414,13 +414,13 @@ Een site bewaart van elk account een zout en een hash. Leg uit hoe de site contr
 
 ## E2.3-2 (T2, havo en vwo)
 
-Een computer probeert 10 miljard wachtwoorden per seconde. Een willekeurig wachtwoord heeft 6 kleine letters: dat zijn ongeveer 309 miljoen mogelijkheden. Hoe lang duurt het om ze allemaal te proberen? Er komen 2 kleine letters bij. Hoeveel keer zo lang duurt het dan? Leg uit waarom.
+Een computer probeert 1 miljard codes per seconde. Een willekeurige code heeft 8 cijfers: dat zijn 100 miljoen mogelijkheden. Hoe lang duurt het om ze allemaal te proberen? Er komen 3 cijfers bij. Hoeveel keer zo lang duurt het dan? Leg uit waarom.
 
 ### Antwoord
 
-- (1) 309 miljoen gedeeld door 10 miljard is ongeveer 0,03 seconde.
-- (1) Voor elke letter erbij zijn er 26 keer zoveel mogelijkheden.
-- (1) Met 2 letters erbij duurt het 26 × 26 = 676 keer zo lang, ongeveer 21 seconden.
+- (1) 100 miljoen gedeeld door 1 miljard is 0,1 seconde.
+- (1) Voor elk cijfer erbij zijn er 10 keer zoveel mogelijkheden.
+- (1) Met 3 cijfers erbij duurt het 10 × 10 × 10 = 1000 keer zo lang.
 
 ## E2.3-3 (T1, havo en vwo)
 

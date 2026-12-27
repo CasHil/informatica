@@ -6,7 +6,7 @@ De tabel geeft het aantal stappen van twee programma's.
 
 | | n = 20 | n = 21 | n = 40 |
 | --- | --- | --- | --- |
-| Programma A | 1200 | 1323 | 4800 |
+| Programma A | 2000 | 2205 | 8000 |
 | Programma B | 1 048 576 | 2 097 152 | 1 099 511 627 776 |
 
 Groeit het werk van A polynomiaal of exponentieel? En dat van B? Laat zien hoe je dat uit de tabel haalt.
@@ -16,15 +16,15 @@ Groeit het werk van A polynomiaal of exponentieel? En dat van B? Laat zien hoe j
 - (1) A polynomiaal: bij dubbel zoveel n wordt het werk 4 keer zo groot, dus het groeit als n².
 - (1) B exponentieel: bij één n erbij verdubbelt het werk, dus het groeit als 2ⁿ.
 
-## G1.1-2 (T2, havo en vwo)
+## G1.1-2 (T1, havo en vwo)
 
-Een programma controleert alle combinaties van n schakelaars: 2ⁿ stappen. De computer doet 10⁹ stappen per seconde. Is het binnen een dag klaar bij 40 schakelaars? En bij 60? Laat je berekening zien.
+Een programma controleert alle combinaties van n schakelaars: 2ⁿ stappen. De computer doet 10⁹ stappen per seconde. Is het binnen een dag klaar bij 42 schakelaars? En bij 55? Laat je berekening zien.
 
 ### Antwoord
 
-- (1) 2⁴⁰ is ongeveer 1,1 × 10¹², dus ongeveer 1100 seconden. Dat zijn 18 minuten: ja.
-- (1) 2⁶⁰ is ongeveer 1,15 × 10¹⁸, dus ongeveer 1,15 × 10⁹ seconden.
-- (1) Dat is ongeveer 36 jaar: nee.
+- (1) 2⁴² is ongeveer 4,4 × 10¹², dus ongeveer 4400 seconden. Dat is ruim een uur: ja.
+- (1) 2⁵⁵ is ongeveer 3,6 × 10¹⁶, dus ongeveer 3,6 × 10⁷ seconden.
+- (1) Dat is ongeveer 417 dagen: nee.
 
 ## G1.1-3 (I, havo en vwo)
 
@@ -47,7 +47,7 @@ Wat betekent de complexiteit van een algoritme?
 
 - (1) B
 
-## G1.2-1 (T1, havo en vwo)
+## G1.2-1 (R, havo en vwo)
 
 Zet deze groeiklassen van langzaam naar snel groeiend: n³, n, 2ⁿ, log₂ n, n².
 
@@ -86,12 +86,12 @@ Wat betekent log₂ n, en hoeveel is log₂ 64?
 
 ## G1.3-1 (T1, havo en vwo)
 
-Het aantal rondreizen langs n steden is (n − 1)! / 2. Hoeveel rondreizen zijn er langs 6 steden? En langs 7 steden?
+Het aantal rondreizen langs n steden is (n − 1)! / 2. Hoeveel rondreizen zijn er langs 4 steden? En langs 13 steden?
 
 ### Antwoord
 
-- (1) 6 steden: 5! / 2 = 120 / 2 = 60.
-- (1) 7 steden: 6! / 2 = 720 / 2 = 360.
+- (1) 4 steden: 3! / 2 = 6 / 2 = 3.
+- (1) 13 steden: 12! / 2 = 479 001 600 / 2 = 239 500 800.
 
 ## G1.3-2 (T2, havo en vwo)
 
@@ -114,7 +114,7 @@ Iemand zegt: "Van één route zie ik zo hoe lang die is. Dus de kortste route vi
 
 ## G1.4-1 (T1, havo en vwo)
 
-In een rugzak mag 12 kg. Er zijn vier voorwerpen: tent (5 kg, 9 punten), kookstel (3 kg, 4 punten), boek (2 kg, 1 punt) en slaapzak (4 kg, 8 punten). Iemand stelt voor: tent, kookstel en slaapzak. Mag dat, en hoeveel punten is het waard? Hoeveel verschillende rugzakken zijn er in totaal?
+In een rugzak mag 12 kg. Er zijn vier voorwerpen: tent (5 kg, 9 punten), kookstel (3 kg, 4 punten), boek (2 kg, 1 punt) en slaapzak (4 kg, 8 punten). Iemand stelt voor: tent, kookstel en slaapzak. Mag dat, en hoeveel punten is het waard? Hoeveel verschillende rugzakken zijn er in totaal, ook de lege en de te zware?
 
 ### Antwoord
 
@@ -204,7 +204,7 @@ Gegeven zijn de getallen 7, 12, 20, 33 en 41. De vraag is of er een groepje is d
 
 ## G1.6-2 (I, vwo)
 
-Iemand zegt: "NP betekent: niet in polynomiale tijd op te lossen." Beoordeel dat. Leg ook uit waarom elk probleem in P ook in NP zit.
+Iemand zegt: "NP betekent: niet in polynomiale tijd op te lossen." Beoordeel dat. Schrijf ook op wat niemand weet over P en NP, en leg uit waarom elk probleem in P ook in NP zit.
 
 ### Antwoord
 
@@ -222,12 +222,12 @@ Een Turingmachine begint in q0 op het meest linkse teken. `_` is een leeg vakje.
 | q0 | 1 | 0 | rechts | q0 |
 | q0 | _ | _ | rechts | stop |
 
-Voer de machine uit op `0110`. Wat staat er aan het eind op de band? Hoeveel stappen duurt het?
+Voer de machine uit op `01101`. Wat staat er aan het eind op de band? Hoeveel stappen duurt het?
 
 ### Antwoord
 
-- (1) `1001`
-- (1) 5 stappen: vier tekens en één leeg vakje.
+- (1) `10010`
+- (1) 6 stappen: vijf tekens en één leeg vakje.
 
 ## G2.1-2 (T2, havo en vwo)
 
@@ -265,7 +265,7 @@ Een Turingmachine kijkt bij elke stap naar twee dingen om de goede regel te vind
 - (1) De toestand waarin de machine zit.
 - (1) Het teken dat de kop leest.
 
-## G2.2-1 (T2, havo en vwo)
+## G2.2-1 (T1, havo en vwo)
 
 Op de band staat een woord van de letters a en b. De kop begint op de eerste letter. Een machine moet na het woord één letter a erbij schrijven en dan stoppen. Schrijf de regeltabel, met per regel: toestand, leest, schrijft, beweegt en nieuwe toestand.
 
@@ -343,7 +343,7 @@ Wat betekent het dat een probleem onberekenbaar is?
 
 - (1) A
 
-## G2.4-1 (T2, havo en vwo)
+## G2.4-1 (T1, havo en vwo)
 
 Een programma probeert alle kleuringen met 3 kleuren. Bij 12 knopen duurt dat 0,5 seconde. Elke knoop erbij maakt het 3 keer zo lang. Hoe lang duurt het bij 15 knopen? Tot hoeveel knopen ben je binnen een minuut klaar?
 
@@ -366,11 +366,11 @@ Een gulzige regel gaf op drie kaarten routes van 44, 60 en 66 km. De beste route
 
 ## G2.5-1 (T2, havo en vwo)
 
-Een reisbureau wil uit 50 uitstapjes de beste set kiezen voor een vast budget. Een computer kijkt 10⁹ sets per seconde na. Hoe lang duurt alles proberen? Wat raad je aan? Noem ook iets wat je niet zeker weet over je aanpak.
+Een reisbureau wil uit 56 uitstapjes de beste set kiezen voor een vast budget. Een computer kijkt 10⁹ sets per seconde na. Hoe lang duurt alles proberen? Wat raad je aan? Noem ook iets wat je niet zeker weet over je aanpak.
 
 ### Antwoord
 
-- (1) 2⁵⁰ is ongeveer 1,1 × 10¹⁵ sets. Dat duurt ongeveer 1,1 × 10⁶ seconden, bijna 13 dagen.
+- (1) 2⁵⁶ is ongeveer 7,2 × 10¹⁶ sets. Dat duurt ongeveer 7,2 × 10⁷ seconden, ruim 2 jaar.
 - (1) Een heuristiek, bijvoorbeeld gulzig kiezen op de meeste punten per euro.
 - (1) Je weet niet hoe ver de uitkomst van de beste set af zit.
 
