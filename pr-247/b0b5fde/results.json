@@ -1,0 +1,5283 @@
+{
+  "version": 3,
+  "sha": "b0b5fde6051cbd92abfb9b78e71626515f26fa88",
+  "baseSha": "faa8d264ca536758f80dd598af6d98e4dbf1b103",
+  "preview": "https://pr-247.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for Physical computing",
+      "path": "/toetsen/m/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/m/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/l/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/l/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "L Netwerken"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "M Physical computing"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "L Netwerken"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "M Physical computing"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een koffieautomaat en een telefoon praten volgens deze regels: (1) de telefoon stuurt HOI, (2) de automaat antwoordt KIES, (3) de telefoon stuurt KOFFIE en precies één cijfer van 1 tot en met 5. Welke regel wordt in elk gesprek geschonden? Gaat het om het formaat of om de volgorde?"
+        },
+        {
+          "kind": "added",
+          "text": "telefoon HOI, automaat KIES, telefoon KOFFIE 12"
+        },
+        {
+          "kind": "added",
+          "text": "telefoon KOFFIE 3"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een school vervangt alle wifi door kabels. Iemand vraagt: \"Moeten de makers van alle websites dan hun site aanpassen?\" Leg uit waarom dat niet hoeft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zender stuurt een bestand in 6 stukken. Hij stuurt steeds één stuk en wacht op de bevestiging. Stuk 3 raakt twee keer kwijt. Stuk 5 komt aan, maar de bevestiging raakt één keer kwijt. Verder gaat alles goed. Hoeveel stukken verstuurt de zender in totaal? Wat doet de ontvanger met het stuk dat dubbel aankomt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies TCP of UDP, met een reden:"
+        },
+        {
+          "kind": "added",
+          "text": "een videogesprek met je oma"
+        },
+        {
+          "kind": "added",
+          "text": "een bestand met je profielwerkstuk inleveren"
+        },
+        {
+          "kind": "added",
+          "text": "een spel dat 30 keer per seconde de plek van alle spelers stuurt"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee afzenders volgen deze regel: past alles, dan stuur je de volgende ronde één pakketje meer. Valt er iets weg, dan stuur je de helft. Deze ronde sturen ze 8 en 4 pakketjes en er valt iets weg. Wat sturen ze de volgende ronde? En de ronde daarna, als dan alles past?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping wil een eigen netwerk voor 200 apparaten. Wat is de grootste n in /n waarbij dat nog past? Hoeveel adressen zijn er dan? Hoeveel adressen heeft een /26?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Om 9.00 uur vraagt een resolver het adres van een site op. Het antwoord is 192.0.2.5 met een TTL van 1 uur. Om 9.15 uur krijgt de site het nieuwe adres 192.0.2.80. Welk adres geeft de resolver om 9.45 uur? En om 10.30 uur?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een resolver weet nog niets en zoekt bieb.voorbeeld.nl op. Welke drie servers vraagt hij, in volgorde? Welke geeft het adres?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vier vrienden willen samen foto's delen, ook als één laptop uitstaat. Ze willen geen server huren. Kies een vorm en maak een plan: wie bewaart wat? Wat gebeurt er als er twee laptops tegelijk uitstaan?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Mijn foto's staan in de cloud, dus ze staan niet op een computer.\" Beoordeel dat. Noem een voordeel en een nadeel van de cloud."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Welke eigenschap raakt de aanval, en is de aanvaller passief of actief?"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand leest op de wifi van een café mee welke pagina's anderen bezoeken."
+        },
+        {
+          "kind": "added",
+          "text": "Iemand stuurt zoveel verzoeken naar de site van een ticketwinkel dat niemand meer kan kopen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een advertentie zegt: \"Met onze VPN ben je onzichtbaar op internet.\" Beoordeel dat. Tegen welke aanval helpt een VPN wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fietsenmaker heeft een kassa en gratis wifi voor klanten, op hetzelfde netwerk. Beschrijf één dreiging: waar zit de aanvaller, wat doet die, en welke eigenschap raakt dat? Geef een maatregel en de grens ervan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "23%"
+        }
+      ],
+      "path": "/toetsen/l/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        },
+        {
+          "before": "page-8-spot-9-before.png",
+          "after": "page-8-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een koffieautomaat en een telefoon praten volgens deze regels: (1) de telefoon stuurt HOI, (2) de automaat antwoordt KIES, (3) de telefoon stuurt KOFFIE en precies één cijfer van 1 tot en met 5. Welke regel wordt in elk gesprek geschonden? Gaat het om het formaat of om de volgorde?"
+        },
+        {
+          "kind": "added",
+          "text": "telefoon HOI, automaat KIES, telefoon KOFFIE 12"
+        },
+        {
+          "kind": "added",
+          "text": "telefoon KOFFIE 3"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een school vervangt alle wifi door kabels. Iemand vraagt: \"Moeten de makers van alle websites dan hun site aanpassen?\" Leg uit waarom dat niet hoeft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zender stuurt een bestand in 6 stukken. Hij stuurt steeds één stuk en wacht op de bevestiging. Stuk 3 raakt twee keer kwijt. Stuk 5 komt aan, maar de bevestiging raakt één keer kwijt. Verder gaat alles goed. Hoeveel stukken verstuurt de zender in totaal? Wat doet de ontvanger met het stuk dat dubbel aankomt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies TCP of UDP, met een reden:"
+        },
+        {
+          "kind": "added",
+          "text": "een videogesprek met je oma"
+        },
+        {
+          "kind": "added",
+          "text": "een bestand met je profielwerkstuk inleveren"
+        },
+        {
+          "kind": "added",
+          "text": "een spel dat 30 keer per seconde de plek van alle spelers stuurt"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee afzenders volgen deze regel: past alles, dan stuur je de volgende ronde één pakketje meer. Valt er iets weg, dan stuur je de helft. Deze ronde sturen ze 8 en 4 pakketjes en er valt iets weg. Wat sturen ze de volgende ronde? En de ronde daarna, als dan alles past?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping wil een eigen netwerk voor 200 apparaten. Wat is de grootste n in /n waarbij dat nog past? Hoeveel adressen zijn er dan? Hoeveel adressen heeft een /26?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Om 9.00 uur vraagt een resolver het adres van een site op. Het antwoord is 192.0.2.5 met een TTL van 1 uur. Om 9.15 uur krijgt de site het nieuwe adres 192.0.2.80. Welk adres geeft de resolver om 9.45 uur? En om 10.30 uur?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een resolver weet nog niets en zoekt bieb.voorbeeld.nl op. Welke drie servers vraagt hij, in volgorde? Welke geeft het adres?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vier vrienden willen samen foto's delen, ook als één laptop uitstaat. Ze willen geen server huren. Kies een vorm en maak een plan: wie bewaart wat? Wat gebeurt er als er twee laptops tegelijk uitstaan?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Mijn foto's staan in de cloud, dus ze staan niet op een computer.\" Beoordeel dat. Noem een voordeel en een nadeel van de cloud."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Welke eigenschap raakt de aanval, en is de aanvaller passief of actief?"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand leest op de wifi van een café mee welke pagina's anderen bezoeken."
+        },
+        {
+          "kind": "added",
+          "text": "Iemand stuurt zoveel verzoeken naar de site van een ticketwinkel dat niemand meer kan kopen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een advertentie zegt: \"Met onze VPN ben je onzichtbaar op internet.\" Beoordeel dat. Tegen welke aanval helpt een VPN wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fietsenmaker heeft een kassa en gratis wifi voor klanten, op hetzelfde netwerk. Beschrijf één dreiging: waar zit de aanvaller, wat doet die, en welke eigenschap raakt dat? Geef een maatregel en de grens ervan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "23%"
+        }
+      ],
+      "path": "/toetsen/l/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een protocol?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een programma dat berichten verstuurt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een afspraak over het formaat en de volgorde van berichten."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een apparaat dat netwerken verbindt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fabrikant maakt een eigen geheim protocol voor zijn lampen. \"Dat is veiliger en het werkt prima.\" Beoordeel dat. Wat merkt iemand die ook lampen van een ander merk heeft?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop haalt een pagina op. De route is: laptop, router A, router B, server. Van de laptop naar A is wifi, de rest is kabel. Welke kop is bij elke sprong nieuw? Van welke soort is die bij elk van de drie sprongen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zender krijgt geen bevestiging voor stuk 4 en stuurt het opnieuw. Iemand zegt: \"Dus stuk 4 is de eerste keer niet aangekomen.\" Beoordeel dat. Waarom is opnieuw sturen in beide gevallen toch goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een router heeft een rij met 4 plekken. In elke tik komen eerst de nieuwe pakketjes in de rij. Wat niet past, valt weg. Daarna verstuurt de router er 2. Er komen 3 pakketjes in tik 1 en 5 in tik 2. De rij begint leeg. Geef voor elke tik hoeveel er wegvallen en hoeveel er daarna in de rij staan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop heeft adres 10.2.5.14/24. Gaat een bericht rechtstreeks of via de router?"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.5.200"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.6.14"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een router heeft drie regels: 0.0.0.0/0 → A, 10.2.0.0/16 → B en 10.2.6.0/24 → C. Waar gaan 10.2.6.9, 10.2.7.9 en 192.168.1.1 heen? Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel verhuist zaterdag naar een server met een nieuw adres. De TTL staat op 24 uur. De beheerder wil dat klanten na de verhuizing hoogstens 5 minuten het oude adres krijgen. Wat moet de beheerder doen, en uiterlijk wanneer? Welk nadeel heeft een korte TTL?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vriendengroep deelt muziek. Alle nummers staan op één computer, en iedereen haalt ze daar op. Welke vorm is dit? Wat gebeurt er als die computer uitvalt? Hoe heet zo'n computer in een ontwerp?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je krijgt een bericht. Bij Van staat het adres van je school. Er staat: \"Log hier opnieuw in.\" Een klasgenoot zegt: \"Het komt van school, dat staat erbij.\" Beoordeel dat. Hoe controleer je het wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De site van een concertzaal wordt platgelegd door 20.000 verschillende apparaten. De beheerder blokkeert steeds het adres dat de meeste verzoeken stuurt. Hoe heet deze aanval? Waarom helpt de maatregel weinig? Wat kan er misgaan als de beheerder een heel netwerk blokkeert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een firewall kijkt naar de regels van boven naar beneden. De eerste regel die past, beslist."
+        },
+        {
+          "kind": "added",
+          "text": "regel van poort besluit"
+        },
+        {
+          "kind": "added",
+          "text": "1 10.0.0.8 22 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "2 iedereen 22 blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "3 iedereen 443 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "4 iedereen alle blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er met een pakketje van 10.0.0.9 naar poort 22? En van 10.0.0.9 naar poort 443? Zeg welke regel beslist."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een dreiging beschrijf je niet als \"hackers\". Welke drie dingen noem je wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "36%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "32%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        }
+      ],
+      "path": "/toetsen/l/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een protocol?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een programma dat berichten verstuurt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een afspraak over het formaat en de volgorde van berichten."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een apparaat dat netwerken verbindt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fabrikant maakt een eigen geheim protocol voor zijn lampen. \"Dat is veiliger en het werkt prima.\" Beoordeel dat. Wat merkt iemand die ook lampen van een ander merk heeft?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop haalt een pagina op. De route is: laptop, router A, router B, server. Van de laptop naar A is wifi, de rest is kabel. Welke kop is bij elke sprong nieuw? Van welke soort is die bij elk van de drie sprongen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zender krijgt geen bevestiging voor stuk 4 en stuurt het opnieuw. Iemand zegt: \"Dus stuk 4 is de eerste keer niet aangekomen.\" Beoordeel dat. Waarom is opnieuw sturen in beide gevallen toch goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een router heeft een rij met 4 plekken. In elke tik komen eerst de nieuwe pakketjes in de rij. Wat niet past, valt weg. Daarna verstuurt de router er 2. Er komen 3 pakketjes in tik 1 en 5 in tik 2. De rij begint leeg. Geef voor elke tik hoeveel er wegvallen en hoeveel er daarna in de rij staan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop heeft adres 10.2.5.14/24. Gaat een bericht rechtstreeks of via de router?"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.5.200"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.6.14"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een router heeft drie regels: 0.0.0.0/0 → A, 10.2.0.0/16 → B en 10.2.6.0/24 → C. Waar gaan 10.2.6.9, 10.2.7.9 en 192.168.1.1 heen? Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel verhuist zaterdag naar een server met een nieuw adres. De TTL staat op 24 uur. De beheerder wil dat klanten na de verhuizing hoogstens 5 minuten het oude adres krijgen. Wat moet de beheerder doen, en uiterlijk wanneer? Welk nadeel heeft een korte TTL?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vriendengroep deelt muziek. Alle nummers staan op één computer, en iedereen haalt ze daar op. Welke vorm is dit? Wat gebeurt er als die computer uitvalt? Hoe heet zo'n computer in een ontwerp?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je krijgt een bericht. Bij Van staat het adres van je school. Er staat: \"Log hier opnieuw in.\" Een klasgenoot zegt: \"Het komt van school, dat staat erbij.\" Beoordeel dat. Hoe controleer je het wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De site van een concertzaal wordt platgelegd door 20.000 verschillende apparaten. De beheerder blokkeert steeds het adres dat de meeste verzoeken stuurt. Hoe heet deze aanval? Waarom helpt de maatregel weinig? Wat kan er misgaan als de beheerder een heel netwerk blokkeert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een firewall kijkt naar de regels van boven naar beneden. De eerste regel die past, beslist."
+        },
+        {
+          "kind": "added",
+          "text": "regel van poort besluit"
+        },
+        {
+          "kind": "added",
+          "text": "1 10.0.0.8 22 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "2 iedereen 22 blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "3 iedereen 443 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "4 iedereen alle blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er met een pakketje van 10.0.0.9 naar poort 22? En van 10.0.0.9 naar poort 443? Zeg welke regel beslist."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een dreiging beschrijf je niet als \"hackers\". Welke drie dingen noem je wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "36%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "32%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        }
+      ],
+      "path": "/toetsen/l/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een protocol?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een programma dat berichten verstuurt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een afspraak over het formaat en de volgorde van berichten."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een apparaat dat netwerken verbindt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een school vervangt alle wifi door kabels. Iemand vraagt: \"Moeten de makers van alle websites dan hun site aanpassen?\" Leg uit waarom dat niet hoeft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zender krijgt geen bevestiging voor stuk 4 en stuurt het opnieuw. Iemand zegt: \"Dus stuk 4 is de eerste keer niet aangekomen.\" Beoordeel dat. Waarom is opnieuw sturen in beide gevallen toch goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee afzenders volgen deze regel: past alles, dan stuur je de volgende ronde één pakketje meer. Valt er iets weg, dan stuur je de helft. Deze ronde sturen ze 8 en 4 pakketjes en er valt iets weg. Wat sturen ze de volgende ronde? En de ronde daarna, als dan alles past?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontvanger plakt elk stuk dat binnenkomt achter het bericht en stuurt een bevestiging. De zender stuurt een stuk opnieuw tot er een bevestiging is. Soms komt KAAAS aan in plaats van KAAS. Leg uit wat er gebeurt. Wat verander je aan het protocol, en wat doet de ontvanger dan met een dubbel stuk?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop heeft adres 10.2.5.14/24. Gaat een bericht rechtstreeks of via de router?"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.5.200"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.6.14"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een resolver weet nog niets en zoekt bieb.voorbeeld.nl op. Welke drie servers vraagt hij, in volgorde? Welke geeft het adres?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel verhuist zaterdag naar een server met een nieuw adres. De TTL staat op 24 uur. De beheerder wil dat klanten na de verhuizing hoogstens 5 minuten het oude adres krijgen. Wat moet de beheerder doen, en uiterlijk wanneer? Welk nadeel heeft een korte TTL?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vier vrienden willen samen foto's delen, ook als één laptop uitstaat. Ze willen geen server huren. Kies een vorm en maak een plan: wie bewaart wat? Wat gebeurt er als er twee laptops tegelijk uitstaan?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zeven computers beslissen samen wie een kaartje krijgt. Een besluit telt alleen met een meerderheid van alle zeven. Hoeveel ja's zijn er nodig? Hoeveel computers mogen er uitvallen terwijl de rest nog kan besluiten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je krijgt een bericht. Bij Van staat het adres van je school. Er staat: \"Log hier opnieuw in.\" Een klasgenoot zegt: \"Het komt van school, dat staat erbij.\" Beoordeel dat. Hoe controleer je het wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een advertentie zegt: \"Met onze VPN ben je onzichtbaar op internet.\" Beoordeel dat. Tegen welke aanval helpt een VPN wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fietsenmaker heeft een kassa en gratis wifi voor klanten, op hetzelfde netwerk. Beschrijf één dreiging: waar zit de aanvaller, wat doet die, en welke eigenschap raakt dat? Geef een maatregel en de grens ervan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/l/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een protocol?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een programma dat berichten verstuurt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een afspraak over het formaat en de volgorde van berichten."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een apparaat dat netwerken verbindt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een school vervangt alle wifi door kabels. Iemand vraagt: \"Moeten de makers van alle websites dan hun site aanpassen?\" Leg uit waarom dat niet hoeft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zender krijgt geen bevestiging voor stuk 4 en stuurt het opnieuw. Iemand zegt: \"Dus stuk 4 is de eerste keer niet aangekomen.\" Beoordeel dat. Waarom is opnieuw sturen in beide gevallen toch goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee afzenders volgen deze regel: past alles, dan stuur je de volgende ronde één pakketje meer. Valt er iets weg, dan stuur je de helft. Deze ronde sturen ze 8 en 4 pakketjes en er valt iets weg. Wat sturen ze de volgende ronde? En de ronde daarna, als dan alles past?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontvanger plakt elk stuk dat binnenkomt achter het bericht en stuurt een bevestiging. De zender stuurt een stuk opnieuw tot er een bevestiging is. Soms komt KAAAS aan in plaats van KAAS. Leg uit wat er gebeurt. Wat verander je aan het protocol, en wat doet de ontvanger dan met een dubbel stuk?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop heeft adres 10.2.5.14/24. Gaat een bericht rechtstreeks of via de router?"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.5.200"
+        },
+        {
+          "kind": "added",
+          "text": "naar 10.2.6.14"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een resolver weet nog niets en zoekt bieb.voorbeeld.nl op. Welke drie servers vraagt hij, in volgorde? Welke geeft het adres?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel verhuist zaterdag naar een server met een nieuw adres. De TTL staat op 24 uur. De beheerder wil dat klanten na de verhuizing hoogstens 5 minuten het oude adres krijgen. Wat moet de beheerder doen, en uiterlijk wanneer? Welk nadeel heeft een korte TTL?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vier vrienden willen samen foto's delen, ook als één laptop uitstaat. Ze willen geen server huren. Kies een vorm en maak een plan: wie bewaart wat? Wat gebeurt er als er twee laptops tegelijk uitstaan?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zeven computers beslissen samen wie een kaartje krijgt. Een besluit telt alleen met een meerderheid van alle zeven. Hoeveel ja's zijn er nodig? Hoeveel computers mogen er uitvallen terwijl de rest nog kan besluiten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je krijgt een bericht. Bij Van staat het adres van je school. Er staat: \"Log hier opnieuw in.\" Een klasgenoot zegt: \"Het komt van school, dat staat erbij.\" Beoordeel dat. Hoe controleer je het wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een advertentie zegt: \"Met onze VPN ben je onzichtbaar op internet.\" Beoordeel dat. Tegen welke aanval helpt een VPN wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fietsenmaker heeft een kassa en gratis wifi voor klanten, op hetzelfde netwerk. Beschrijf één dreiging: waar zit de aanvaller, wat doet die, en welke eigenschap raakt dat? Geef een maatregel en de grens ervan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/l/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fabrikant maakt een eigen geheim protocol voor zijn lampen. \"Dat is veiliger en het werkt prima.\" Beoordeel dat. Wat merkt iemand die ook lampen van een ander merk heeft?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze protocollen in de volgorde van de lagen, van buiten naar binnen: TCP, HTTP, IP, wifi."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies TCP of UDP, met een reden:"
+        },
+        {
+          "kind": "added",
+          "text": "een videogesprek met je oma"
+        },
+        {
+          "kind": "added",
+          "text": "een bestand met je profielwerkstuk inleveren"
+        },
+        {
+          "kind": "added",
+          "text": "een spel dat 30 keer per seconde de plek van alle spelers stuurt"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app merkt dat er pakketjes wegvallen. De maker zegt: \"Dan sturen we alles voortaan twee keer, dan komt er altijd wel één aan.\" Beoordeel dat plan als de rij in de router vol is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Protocol P wacht na elk stuk op een bevestiging. Protocol Q stuurt hoogstens 4 stukken per ronde. Bij een test met 20 stukken over een kanaal zonder verlies is een stuk en de bevestiging samen precies één ronde onderweg. Hoeveel rondes kosten P en Q? Waarom is de test zonder verlies niet genoeg om te kiezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping wil een eigen netwerk voor 200 apparaten. Wat is de grootste n in /n waarbij dat nog past? Hoeveel adressen zijn er dan? Hoeveel adressen heeft een /26?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Om 9.00 uur vraagt een resolver het adres van een site op. Het antwoord is 192.0.2.5 met een TTL van 1 uur. Om 9.15 uur krijgt de site het nieuwe adres 192.0.2.80. Welk adres geeft de resolver om 9.45 uur? En om 10.30 uur?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Mijn foto's staan in de cloud, dus ze staan niet op een computer.\" Beoordeel dat. Noem een voordeel en een nadeel van de cloud."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zes computers beslissen samen met een meerderheid van alle zes. Door een storing vallen ze uiteen in twee groepen van drie, die elkaar niet bereiken. Wat kan elke groep nog besluiten? Waarom is dat beter dan een besluit per groep? Hoeveel uitvallers verdraagt een groep van zes, en hoeveel een groep van vijf?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De site van een concertzaal wordt platgelegd door 20.000 verschillende apparaten. De beheerder blokkeert steeds het adres dat de meeste verzoeken stuurt. Hoe heet deze aanval? Waarom helpt de maatregel weinig? Wat kan er misgaan als de beheerder een heel netwerk blokkeert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een firewall kijkt naar de regels van boven naar beneden. De eerste regel die past, beslist."
+        },
+        {
+          "kind": "added",
+          "text": "regel van poort besluit"
+        },
+        {
+          "kind": "added",
+          "text": "1 10.0.0.8 22 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "2 iedereen 22 blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "3 iedereen 443 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "4 iedereen alle blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er met een pakketje van 10.0.0.9 naar poort 22? En van 10.0.0.9 naar poort 443? Zeg welke regel beslist."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een dreiging beschrijf je niet als \"hackers\". Welke drie dingen noem je wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "25%"
+        }
+      ],
+      "path": "/toetsen/l/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Netwerken 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 28 punten, ongeveer 40 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fabrikant maakt een eigen geheim protocol voor zijn lampen. \"Dat is veiliger en het werkt prima.\" Beoordeel dat. Wat merkt iemand die ook lampen van een ander merk heeft?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze protocollen in de volgorde van de lagen, van buiten naar binnen: TCP, HTTP, IP, wifi."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies TCP of UDP, met een reden:"
+        },
+        {
+          "kind": "added",
+          "text": "een videogesprek met je oma"
+        },
+        {
+          "kind": "added",
+          "text": "een bestand met je profielwerkstuk inleveren"
+        },
+        {
+          "kind": "added",
+          "text": "een spel dat 30 keer per seconde de plek van alle spelers stuurt"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app merkt dat er pakketjes wegvallen. De maker zegt: \"Dan sturen we alles voortaan twee keer, dan komt er altijd wel één aan.\" Beoordeel dat plan als de rij in de router vol is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Protocol P wacht na elk stuk op een bevestiging. Protocol Q stuurt hoogstens 4 stukken per ronde. Bij een test met 20 stukken over een kanaal zonder verlies is een stuk en de bevestiging samen precies één ronde onderweg. Hoeveel rondes kosten P en Q? Waarom is de test zonder verlies niet genoeg om te kiezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping wil een eigen netwerk voor 200 apparaten. Wat is de grootste n in /n waarbij dat nog past? Hoeveel adressen zijn er dan? Hoeveel adressen heeft een /26?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Om 9.00 uur vraagt een resolver het adres van een site op. Het antwoord is 192.0.2.5 met een TTL van 1 uur. Om 9.15 uur krijgt de site het nieuwe adres 192.0.2.80. Welk adres geeft de resolver om 9.45 uur? En om 10.30 uur?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Mijn foto's staan in de cloud, dus ze staan niet op een computer.\" Beoordeel dat. Noem een voordeel en een nadeel van de cloud."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zes computers beslissen samen met een meerderheid van alle zes. Door een storing vallen ze uiteen in twee groepen van drie, die elkaar niet bereiken. Wat kan elke groep nog besluiten? Waarom is dat beter dan een besluit per groep? Hoeveel uitvallers verdraagt een groep van zes, en hoeveel een groep van vijf?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De site van een concertzaal wordt platgelegd door 20.000 verschillende apparaten. De beheerder blokkeert steeds het adres dat de meeste verzoeken stuurt. Hoe heet deze aanval? Waarom helpt de maatregel weinig? Wat kan er misgaan als de beheerder een heel netwerk blokkeert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een firewall kijkt naar de regels van boven naar beneden. De eerste regel die past, beslist."
+        },
+        {
+          "kind": "added",
+          "text": "regel van poort besluit"
+        },
+        {
+          "kind": "added",
+          "text": "1 10.0.0.8 22 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "2 iedereen 22 blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "3 iedereen 443 doorlaten"
+        },
+        {
+          "kind": "added",
+          "text": "4 iedereen alle blokkeren"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er met een pakketje van 10.0.0.9 naar poort 22? En van 10.0.0.9 naar poort 443? Zeg welke regel beslist."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een dreiging beschrijf je niet als \"hackers\". Welke drie dingen noem je wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "11%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "25%"
+        }
+      ],
+      "path": "/toetsen/l/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Physical computing 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een handdroger blaast warme lucht zodra je je handen eronder houdt. Wat is de sensor en wat is de actuator? Welk onderdeel beslist dat de droger aangaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft een if voor een knop zonder lus eromheen. \"Zodra je drukt, wordt de if vanzelf uitgevoerd.\" Beoordeel dat. Wat ziet de leerling als die een minuut na het starten op de knop drukt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vochtsensor in een plantenbak geeft een waarde van 0 tot en met 1023. Reken 256 om naar een percentage, afgerond op een geheel getal. Schrijf ook de regel Python op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lichtsensor geeft 0 tot en met 255. Een pin krijgt 0 tot en met 1023. Een lampje moet even fel branden als de kamer licht is. Welke waarde geef je aan write_analog als de sensor 51 geeft? Hoeveel procent van de tijd staat de pin dan aan?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een temperatuursensor ligt stil en geeft achter elkaar 412, 409, 415, 411 en 413. Bereken de spreiding en het gemiddelde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is ruis bij een sensor, en wat is ijken?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een kookwekker heeft de toestanden WACHTEN, TELLEN en PIEPEN. Wat is \"er wordt op de startknop gedrukt\" in een toestandsdiagram?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een toestand."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een gebeurtenis."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een actie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een aquarium wordt warm gehouden. Een thermometer meet het water, een programma zet een verwarming aan onder de 25 graden. Wijs de sensor, de regelaar met het doel, de actuator en het proces aan. Leg uit waarom de temperatuur om 25 graden heen schommelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de lege plekken in. Het programma print elke 2000 ms piep, zonder de lus stil te zetten."
+        },
+        {
+          "kind": "added",
+          "text": "laatste = running_time()"
+        },
+        {
+          "kind": "added",
+          "text": "while True:"
+        },
+        {
+          "kind": "added",
+          "text": "if running_time() - laatste >= ...:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"piep\")"
+        },
+        {
+          "kind": "added",
+          "text": "laatste = ..."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep wil \"een automatische deur die goed werkt\". Schrijf twee meetbare eisen, waarvan een met een deadline. Leg uit waarom \"goed werkt\" geen eis is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"De ventilator reageert snel als het warm wordt.\" Verbeter deze eis. Welke drie dingen horen in een goede eis?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pomp gaat aan als het waterpeil onder 300 komt. Het peil is een getal van 0 tot en met 1023. Maak een testtabel met een gewoon geval, een randgeval en een ongeldig geval. Zet bij elk de verwachting."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een automatische plantenbewatering werkte gisteren de hele les goed. In het verslag staat: \"Getest, alle eisen gehaald.\" Leg uit waarom dat niet genoeg is. Noem twee proeven die er nog bij moeten."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/m/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Physical computing 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een handdroger blaast warme lucht zodra je je handen eronder houdt. Wat is de sensor en wat is de actuator? Welk onderdeel beslist dat de droger aangaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft een if voor een knop zonder lus eromheen. \"Zodra je drukt, wordt de if vanzelf uitgevoerd.\" Beoordeel dat. Wat ziet de leerling als die een minuut na het starten op de knop drukt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vochtsensor in een plantenbak geeft een waarde van 0 tot en met 1023. Reken 256 om naar een percentage, afgerond op een geheel getal. Schrijf ook de regel Python op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lichtsensor geeft 0 tot en met 255. Een pin krijgt 0 tot en met 1023. Een lampje moet even fel branden als de kamer licht is. Welke waarde geef je aan write_analog als de sensor 51 geeft? Hoeveel procent van de tijd staat de pin dan aan?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een temperatuursensor ligt stil en geeft achter elkaar 412, 409, 415, 411 en 413. Bereken de spreiding en het gemiddelde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is ruis bij een sensor, en wat is ijken?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een kookwekker heeft de toestanden WACHTEN, TELLEN en PIEPEN. Wat is \"er wordt op de startknop gedrukt\" in een toestandsdiagram?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een toestand."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een gebeurtenis."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een actie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een aquarium wordt warm gehouden. Een thermometer meet het water, een programma zet een verwarming aan onder de 25 graden. Wijs de sensor, de regelaar met het doel, de actuator en het proces aan. Leg uit waarom de temperatuur om 25 graden heen schommelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de lege plekken in. Het programma print elke 2000 ms piep, zonder de lus stil te zetten."
+        },
+        {
+          "kind": "added",
+          "text": "laatste = running_time()"
+        },
+        {
+          "kind": "added",
+          "text": "while True:"
+        },
+        {
+          "kind": "added",
+          "text": "if running_time() - laatste >= ...:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"piep\")"
+        },
+        {
+          "kind": "added",
+          "text": "laatste = ..."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep wil \"een automatische deur die goed werkt\". Schrijf twee meetbare eisen, waarvan een met een deadline. Leg uit waarom \"goed werkt\" geen eis is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"De ventilator reageert snel als het warm wordt.\" Verbeter deze eis. Welke drie dingen horen in een goede eis?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pomp gaat aan als het waterpeil onder 300 komt. Het peil is een getal van 0 tot en met 1023. Maak een testtabel met een gewoon geval, een randgeval en een ongeldig geval. Zet bij elk de verwachting."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een automatische plantenbewatering werkte gisteren de hele les goed. In het verslag staat: \"Getest, alle eisen gehaald.\" Leg uit waarom dat niet genoeg is. Noem twee proeven die er nog bij moeten."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/m/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Physical computing 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een programma voor de micro:bit. Zolang knop A is ingedrukt, staat er een hartje op het display. Anders is het display leeg."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "if waarde > 400:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(1)"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(0)"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet pin 1 bij de waarden 399, 400 en 401?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een deur heeft een schakelaar die alleen \"open\" of \"dicht\" kan melden. Een lichtsensor geeft 0 tot en met 255. Welke is digitaal en welke is analoog?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lampje op pin 1 moet op 25 procent branden. Welk getal geef je aan write_analog? Schrijf de berekening op. Hoeveel procent van de tijd staat de pin dan uit?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sensor geeft 200 in ijswater (0 graden) en 600 in water van 50 graden. Hoeveel sensorwaarde hoort er bij 1 graad? Hoeveel graden is 360? Schrijf de regel Python die een waarde omrekent."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lamp heeft de toestanden UIT en AAN. Met knop A wissel je tussen de twee toestanden. Schrijf het deel van het MicroPython-programma dat de toestand bijhoudt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een wasmachine wacht, vult, wast en centrifugeert. Als de trommel vol is, begint het wassen. Zolang de machine wast, draait de motor. Welke van deze drie is een toestand, welke een gebeurtenis en welke een actie: \"wassen\", \"de trommel is vol\" en \"de motor draait\"?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def regel(temperatuur):"
+        },
+        {
+          "kind": "added",
+          "text": "if temperatuur < 21:"
+        },
+        {
+          "kind": "added",
+          "text": "return 1"
+        },
+        {
+          "kind": "added",
+          "text": "return 0"
+        },
+        {
+          "kind": "added",
+          "text": "Een kachel gaat aan bij 1 en uit bij 0. Wat geeft regel(18), regel(21) en regel(23)? Wat is het doel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lus leest een knop en doet daarna sleep(600). Na een gezien signaal duurt het 250 ms voor een slagboom dicht is. De eis is: binnen 1 seconde dicht. Bereken de langste reactietijd. Haalt de lus de eis altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep heeft sleep(2000) in de lus van een kattenluik. De eis is dat het luik binnen 1 seconde opengaat. In de demo ging het luik meteen open. \"De eis is gehaald.\" Beoordeel dat en geef advies."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep ijkt een lichtsensor met één meting: in de zon geeft die 900. \"Nu weten we precies hoeveel licht elke waarde betekent.\" Beoordeel dat. Wat is er nog nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een kachel gaat aan onder de 18 graden. Een leerling test met 10 graden: de kachel gaat aan. Welke test op de grens hoort erbij, en welke uitkomst verwacht je? Geef ook een ongeldige invoer."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer noem je een besturing robuust?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/m/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Physical computing 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een programma voor de micro:bit. Zolang knop A is ingedrukt, staat er een hartje op het display. Anders is het display leeg."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "if waarde > 400:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(1)"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(0)"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet pin 1 bij de waarden 399, 400 en 401?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een deur heeft een schakelaar die alleen \"open\" of \"dicht\" kan melden. Een lichtsensor geeft 0 tot en met 255. Welke is digitaal en welke is analoog?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lampje op pin 1 moet op 25 procent branden. Welk getal geef je aan write_analog? Schrijf de berekening op. Hoeveel procent van de tijd staat de pin dan uit?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sensor geeft 200 in ijswater (0 graden) en 600 in water van 50 graden. Hoeveel sensorwaarde hoort er bij 1 graad? Hoeveel graden is 360? Schrijf de regel Python die een waarde omrekent."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lamp heeft de toestanden UIT en AAN. Met knop A wissel je tussen de twee toestanden. Schrijf het deel van het MicroPython-programma dat de toestand bijhoudt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een wasmachine wacht, vult, wast en centrifugeert. Als de trommel vol is, begint het wassen. Zolang de machine wast, draait de motor. Welke van deze drie is een toestand, welke een gebeurtenis en welke een actie: \"wassen\", \"de trommel is vol\" en \"de motor draait\"?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def regel(temperatuur):"
+        },
+        {
+          "kind": "added",
+          "text": "if temperatuur < 21:"
+        },
+        {
+          "kind": "added",
+          "text": "return 1"
+        },
+        {
+          "kind": "added",
+          "text": "return 0"
+        },
+        {
+          "kind": "added",
+          "text": "Een kachel gaat aan bij 1 en uit bij 0. Wat geeft regel(18), regel(21) en regel(23)? Wat is het doel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lus leest een knop en doet daarna sleep(600). Na een gezien signaal duurt het 250 ms voor een slagboom dicht is. De eis is: binnen 1 seconde dicht. Bereken de langste reactietijd. Haalt de lus de eis altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep heeft sleep(2000) in de lus van een kattenluik. De eis is dat het luik binnen 1 seconde opengaat. In de demo ging het luik meteen open. \"De eis is gehaald.\" Beoordeel dat en geef advies."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep ijkt een lichtsensor met één meting: in de zon geeft die 900. \"Nu weten we precies hoeveel licht elke waarde betekent.\" Beoordeel dat. Wat is er nog nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een kachel gaat aan onder de 18 graden. Een leerling test met 10 graden: de kachel gaat aan. Welke test op de grens hoort erbij, en welke uitkomst verwacht je? Geef ook een ongeldige invoer."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer noem je een besturing robuust?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/m/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Physical computing 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een handdroger blaast warme lucht zodra je je handen eronder houdt. Wat is de sensor en wat is de actuator? Welk onderdeel beslist dat de droger aangaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft een if voor een knop zonder lus eromheen. \"Zodra je drukt, wordt de if vanzelf uitgevoerd.\" Beoordeel dat. Wat ziet de leerling als die een minuut na het starten op de knop drukt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "if waarde > 400:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(1)"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(0)"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet pin 1 bij de waarden 399, 400 en 401?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "if button_a.was_pressed():"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(1)"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling zegt: \"Als ik de knop loslaat, gaat de lamp op pin 1 weer uit.\" Beoordeel dat en verbeter het programma, zodat de lamp na 2 seconden uitgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sensor geeft 200 in ijswater (0 graden) en 600 in water van 50 graden. Hoeveel sensorwaarde hoort er bij 1 graad? Hoeveel graden is 360? Schrijf de regel Python die een waarde omrekent."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is ruis bij een sensor, en wat is ijken?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaideur heeft de toestanden DICHT, OPEN en ALARM. De pijlen zijn: DICHT naar OPEN bij kaart, OPEN naar DICHT bij voorbij, DICHT naar ALARM bij duw en ALARM naar DICHT bij sleutel. Andere gebeurtenissen doen niets. De deur begint DICHT. In welke toestand is de deur na kaart, duw, voorbij, duw en kaart? Schrijf elke stap op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een aquarium wordt warm gehouden. Een thermometer meet het water, een programma zet een verwarming aan onder de 25 graden. Wijs de sensor, de regelaar met het doel, de actuator en het proces aan. Leg uit waarom de temperatuur om 25 graden heen schommelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een noodstop moet een machine binnen 400 ms stilzetten. Het afremmen duurt 150 ms. De lus kijkt één keer per ronde naar de knop en doet daarna een sleep. Wat is de grootste sleep die de eis zeker haalt? Een leerling meet drie keer 200 ms bij sleep(500) en zegt dat het goed is. Klopt dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep ijkt een lichtsensor met één meting: in de zon geeft die 900. \"Nu weten we precies hoeveel licht elke waarde betekent.\" Beoordeel dat. Wat is er nog nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een besturing werkt niet. Een leerling verandert de drempel, de sleep en de pin tegelijk. Nu werkt het. \"Opgelost.\" Leg uit wat er mis is met deze aanpak. Hoe had het beter gekund?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer noem je een besturing robuust?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een proportionele regelaar verwarmt een kas. Het doel is 25 graden en KP is 10 procent per graad. Het vermogen blijft tussen 0 en 100 procent. Bereken het vermogen bij 22, bij 12 en bij 27 graden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/m/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Physical computing 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een handdroger blaast warme lucht zodra je je handen eronder houdt. Wat is de sensor en wat is de actuator? Welk onderdeel beslist dat de droger aangaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft een if voor een knop zonder lus eromheen. \"Zodra je drukt, wordt de if vanzelf uitgevoerd.\" Beoordeel dat. Wat ziet de leerling als die een minuut na het starten op de knop drukt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "if waarde > 400:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(1)"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(0)"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet pin 1 bij de waarden 399, 400 en 401?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "if button_a.was_pressed():"
+        },
+        {
+          "kind": "added",
+          "text": "pin1.write_digital(1)"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling zegt: \"Als ik de knop loslaat, gaat de lamp op pin 1 weer uit.\" Beoordeel dat en verbeter het programma, zodat de lamp na 2 seconden uitgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sensor geeft 200 in ijswater (0 graden) en 600 in water van 50 graden. Hoeveel sensorwaarde hoort er bij 1 graad? Hoeveel graden is 360? Schrijf de regel Python die een waarde omrekent."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is ruis bij een sensor, en wat is ijken?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaideur heeft de toestanden DICHT, OPEN en ALARM. De pijlen zijn: DICHT naar OPEN bij kaart, OPEN naar DICHT bij voorbij, DICHT naar ALARM bij duw en ALARM naar DICHT bij sleutel. Andere gebeurtenissen doen niets. De deur begint DICHT. In welke toestand is de deur na kaart, duw, voorbij, duw en kaart? Schrijf elke stap op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een aquarium wordt warm gehouden. Een thermometer meet het water, een programma zet een verwarming aan onder de 25 graden. Wijs de sensor, de regelaar met het doel, de actuator en het proces aan. Leg uit waarom de temperatuur om 25 graden heen schommelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een noodstop moet een machine binnen 400 ms stilzetten. Het afremmen duurt 150 ms. De lus kijkt één keer per ronde naar de knop en doet daarna een sleep. Wat is de grootste sleep die de eis zeker haalt? Een leerling meet drie keer 200 ms bij sleep(500) en zegt dat het goed is. Klopt dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groep ijkt een lichtsensor met één meting: in de zon geeft die 900. \"Nu weten we precies hoeveel licht elke waarde betekent.\" Beoordeel dat. Wat is er nog nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een besturing werkt niet. Een leerling verandert de drempel, de sleep en de pin tegelijk. Nu werkt het. \"Opgelost.\" Leg uit wat er mis is met deze aanpak. Hoe had het beter gekund?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer noem je een besturing robuust?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een proportionele regelaar verwarmt een kas. Het doel is 25 graden en KP is 10 procent per graad. Het vermogen blijft tussen 0 en 100 procent. Bereken het vermogen bij 22, bij 12 en bij 27 graden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/m/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
