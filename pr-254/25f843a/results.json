@@ -8,26 +8,24 @@
   "criteria": [
     {
       "n": 1,
-      "title": "The practice tests still show questions and answers",
-      "path": "/toetsen/d/vwo-1/",
+      "title": "A question uses its own case, not the one from the worksheet",
+      "path": "/toetsen/b/havo-1/",
       "options": {},
       "steps": [
-        "Then see \"Oefentoets\"",
-        "When click \"Antwoord\"",
-        "Then see \"Herhaal les\""
+        "Then see \"Een winkel bewaart van een koptelefoon\""
       ],
       "before": {
         "clip": "1-before.webp",
-        "held": true,
-        "error": null
+        "held": false,
+        "error": "Expected to see \"Een winkel bewaart van een koptelefoon\", but it isn't on the page."
       },
       "after": {
         "clip": "1-after.webp",
         "held": true,
         "error": null
       },
-      "verdict": "fail",
-      "reason": "Already holds on the base branch, so it doesn't show this change. Write the criterion from what should be new. If it guards behaviour that must keep working, add \"kept\" to its page options."
+      "verdict": "pass",
+      "reason": null
     }
   ],
   "pages": [
