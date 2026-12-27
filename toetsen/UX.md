@@ -30,11 +30,11 @@ Een ontwerper laat een scherm zien en zegt: "Iedereen vindt het mooi, dus het is
 
 ## UX1.1-4 (T1, havo en vwo)
 
-Een spaarapp laat confetti vallen na elke storting. Wat is de ontwerpkeuze, en welk effect heeft die op de gebruiker? "Leuk gemaakt" is geen effect: leg uit waarom niet.
+Een kookapp laat een koksmuts dansen na elk recept dat je afmaakt. Wat is de ontwerpkeuze, en welk effect heeft die op de gebruiker? "Leuk gemaakt" is geen effect: leg uit waarom niet.
 
 ### Antwoord
 
-- (1) De keuze is de confetti. Het effect is bijvoorbeeld dat je je beloond voelt.
+- (1) De keuze is de dansende koksmuts. Het effect is bijvoorbeeld dat je trots bent.
 - (1) "Leuk gemaakt" is een oordeel over de app en geen gevoel of reactie.
 
 ## UX1.2-1 (T1, havo en vwo)
@@ -79,12 +79,12 @@ Hoe controleer je met de camera-toets of een effect bij doen hoort?
 
 ## UX1.3-1 (T1, havo en vwo)
 
-Een drinkapp werkt zo: je krijgt een melding, je tikt op een glas, er valt een druppel in een emmer en je reeks groeit met één dag. Wijs de vier delen van de haak aan.
+Een app voor tandenpoetsen werkt zo: je telefoon trilt om acht uur, je drukt op start, na het poetsen krijg je een puzzelstukje en je verzameling puzzels groeit. Wijs de vier delen van de haak aan.
 
 ### Antwoord
 
-- (1) Prikkel: de melding. Actie: de tik.
-- (1) Beloning: de druppel. Investering: de reeks.
+- (1) Prikkel: het trillen. Actie: op start drukken.
+- (1) Beloning: het puzzelstukje. Investering: de verzameling.
 
 ## UX1.3-2 (I, havo en vwo)
 
@@ -121,7 +121,7 @@ Een app voor wiskunde geeft een reeks voor elke dag dat je oefent. De maker zegt
 
 Is het misleidend of eerlijk overtuigen? Geef bij elk een reden.
 
-1. "Nog 2 kamers vrij." Er zijn er in het echt 40.
+1. "Deze jas is vandaag 80 keer verkocht." In het echt is hij 3 keer verkocht.
 2. "Korting tot zondag." De korting stopt zondag echt, en "nee, dank je" is even groot als "ja".
 
 ### Antwoord
@@ -162,13 +162,13 @@ Is de truc moeite, druk of verstopt?
 
 ## UX1.5-1 (T2, havo en vwo)
 
-Een videoapp start na elk filmpje vanzelf het volgende. Nergens staat een klok. Noem een ontwerpkeuze die bestaat uit iets wat er niet staat. Ontleed die met "omdat ..., daardoor ...". Bedenk een meetteken.
+Een winkelapp toont onder elk product meteen een volgend product. Nergens staat hoeveel geld er al in je mandje zit. Noem een ontwerpkeuze die bestaat uit iets wat er niet staat. Ontleed die met "omdat ..., daardoor ...". Bedenk een meetteken.
 
 ### Antwoord
 
-- (1) Er is geen klok, of er is geen einde.
-- (1) Bijvoorbeeld: omdat je niet ziet hoe laat het is, merk je niet hoelang je kijkt, daardoor kijk je langer.
-- (1) Bijvoorbeeld het aantal minuten per keer, met en zonder klok.
+- (1) Het bedrag van je mandje staat er niet. Ook goed: er is geen einde.
+- (1) Bijvoorbeeld: omdat je het bedrag niet ziet, merk je niet hoeveel je uitgeeft, daardoor koop je meer.
+- (1) Bijvoorbeeld het bedrag per bestelling, met en zonder het bedrag in beeld.
 
 ## UX1.5-2 (I, havo en vwo)
 
@@ -195,7 +195,7 @@ Een sportapp zet "Deel mijn route met iedereen" vanzelf aan. De keuze staat onde
 ### Antwoord
 
 - (1) Manipuleren.
-- (1) Het werkt juist doordat je het niet merkt.
+- (1) Een goede reden, bijvoorbeeld: het werkt juist doordat je het niet merkt. Ook goed: nee zeggen is moeilijker dan ja, of het is niet jouw doel dat iedereen je route ziet.
 - (1) Bijvoorbeeld: de keuze staat uit, en na een rondje vraagt de app: "Wil je deze route delen? Iedereen ziet dan waar je loopt."
 
 ## UX2.1-1 (T2, havo en vwo)
@@ -219,11 +219,11 @@ Een ontwerper zegt: "Ik neem een paarse knop, want paars is mooi." Beoordeel dez
 
 ## UX2.1-3 (T1, havo en vwo)
 
-Een scenario luidt: "Lars gebruikt de app van de sportclub. Hij vindt die handig." Welke twee dingen ontbreken? Schrijf een beter scenario van drie zinnen.
+Een scenario luidt: "Lars gebruikt de app van de sportclub. Hij vindt die handig." Noem twee dingen die ontbreken. Schrijf een beter scenario van drie zinnen.
 
 ### Antwoord
 
-- (1) Een aanleiding en een hindernis.
+- (1) Twee van: een aanleiding, een taak, een hindernis en een afloop.
 - (1) Bijvoorbeeld: "Lars fietst naar huis en krijgt buikpijn. Hij wil zijn trainer laten weten dat hij niet komt. Hij heeft maar één hand vrij."
 
 ## UX2.2-1 (T1, havo en vwo)
@@ -255,11 +255,11 @@ Wat schrijf je bij elke stap in de reis van een gebruiker op?
 
 ## UX2.2-4 (T1, havo en vwo)
 
-Een reis heeft vijf stappen met gevoel 4, 3, 5, 2 en 4. Welke stap is het dalpunt? In welke rij van de reis zoek je de oorzaak: doet, denkt of voelt?
+Een reis heeft vijf stappen met gevoel 3, 4, 2, 5 en 3. Welke stap is het dalpunt? In welke rij van de reis zoek je de oorzaak: doet, denkt of voelt?
 
 ### Antwoord
 
-- (1) Stap 4.
+- (1) Stap 3.
 - (1) In de rij "denkt".
 
 ## UX2.2-5 (I, havo en vwo)
@@ -345,7 +345,7 @@ In een verslag staat: "Ik zette de knop onderaan. Mijn verwachting was 3 tikken,
 ### Antwoord
 
 - (1) Als de verwachting niet klopt, zegt dat iets over het ontwerp, niet over de tester.
-- (1) Voor wie en waar de keuze is, en wat het bewijs betekent.
+- (1) Voor wie en waar de keuze is, en wat het bewijs betekent. Ook goed als een van de twee: het effect op denken, doen of voelen.
 - (1) Bijvoorbeeld: "De knop is voor Bep, bij de stap waarin ze een afspraak bevestigt."
 
 ## UX2.5-2 (R, havo en vwo)

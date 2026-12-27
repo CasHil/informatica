@@ -129,13 +129,13 @@ Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de d
 
 ## C4.1-1 (T1, havo en vwo)
 
-Reken `01011010` om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt.
+Reken `01011010` om naar decimaal. Schrijf ook 41 als byte. Laat zien hoe je eraan komt.
 
 ### Antwoord
 
 - (1) 64 + 16 + 8 + 2
 - (1) 90
-- (1) 37 = 32 + 4 + 1, dus `00100101`.
+- (1) 41 = 32 + 8 + 1, dus `00101001`.
 
 ## C4.1-2 (T2, havo en vwo)
 
@@ -149,12 +149,12 @@ Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 
 
 ## C4.1-3 (I, havo en vwo)
 
-Niels zegt: "`00000111` is groter dan `00001000`, want er staan meer enen in." Beoordeel dat met een berekening en leg uit wat de waarde wel bepaalt.
+Niels zegt: "Zet je een 0 achter een binair getal, dan wordt het tien keer zo groot." Beoordeel dat met een berekening voor `110` en leg uit wat er met de waarde van elke 1 gebeurt.
 
 ### Antwoord
 
-- (1) Niet waar: `00000111` is 4 + 2 + 1 = 7 en `00001000` is 8.
-- (1) De plek van een 1 bepaalt hoeveel die telt, niet het aantal enen.
+- (1) Niet waar: `110` is 4 + 2 = 6 en `1100` is 8 + 4 = 12. Het wordt twee keer zo groot.
+- (1) Elke 1 schuift één plek naar links, en die plek telt twee keer zoveel.
 
 ## C4.1-4 (R, havo en vwo)
 
@@ -181,13 +181,13 @@ Schrijf `11010011` hexadecimaal. Reken daarna `3E` om naar decimaal.
 
 ## C4.2-2 (T2, havo en vwo)
 
-Een pagina heeft de kleur `#FF8000`. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?
+Een pagina heeft de kleur `#FFA000`. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?
 
 ### Antwoord
 
 - (1) Rood is 255 en blauw is 0.
-- (1) Groen is 8 × 16 = 128.
-- (1) De helft is 64, en dat is `40`. De code wordt `#FF4000`.
+- (1) Groen is 10 × 16 = 160.
+- (1) De helft is 80, en dat is `50`. De code wordt `#FF5000`.
 
 ## C4.2-3 (R, havo en vwo)
 
@@ -202,22 +202,22 @@ Waarom past één hexadecimaal teken precies bij vier bits?
 
 Een byte is geschreven in twee-complement.
 
-1. Welk getal is `11111011`?
-2. Schrijf −9 als byte. Laat je stappen zien.
+1. Welk getal is `11110101`?
+2. Schrijf −13 als byte. Laat je stappen zien.
 
 ### Antwoord
 
-- (1) 1: −128 + 64 + 32 + 16 + 8 + 2 + 1 = −5.
-- (1) 2: 9 is `00001001`, en omgedraaid is dat `11110110`.
-- (1) 2: plus 1 geeft `11110111`.
+- (1) 1: −128 + 64 + 32 + 16 + 4 + 1 = −11.
+- (1) 2: 13 is `00001101`, en omgedraaid is dat `11110010`.
+- (1) 2: plus 1 geeft `11110011`.
 
-**Veelgemaakte fout.** De 1 vergeten op te tellen, of alleen de eerste bit van 9 op 1 zetten.
+**Veelgemaakte fout.** De 1 vergeten op te tellen, of alleen de eerste bit van 13 op 1 zetten.
 
 ## C4.3-2 (I, havo en vwo)
 
 ```python
-bedrag = 0.1 + 0.2
-if bedrag == 0.3:
+bedrag = 0.7 + 0.1
+if bedrag == 0.8:
     print("gepast")
 else:
     print("niet gepast")
@@ -227,9 +227,9 @@ Er komt `niet gepast` op het scherm. Een klasgenoot zegt: "De computer kan niet 
 
 ### Antwoord
 
-- (1) De computer bewaart een kommagetal in een vast aantal bits. 0,1 en 0,2 passen daar niet precies in.
-- (1) De som wijkt daardoor een heel klein beetje af van 0.3, en `==` kijkt of het precies gelijk is.
-- (1) `if round(bedrag, 2) == round(0.3, 2):`. Ook goed: vergelijken met een kleine marge.
+- (1) De computer bewaart een kommagetal in een vast aantal bits. 0,7 en 0,1 passen daar niet precies in.
+- (1) De som wijkt daardoor een heel klein beetje af van 0.8, en `==` kijkt of het precies gelijk is.
+- (1) `if round(bedrag, 2) == round(0.8, 2):`. Ook goed: vergelijken met een kleine marge.
 
 ## C4.3-3 (T2, vwo)
 
@@ -238,8 +238,8 @@ Een spel bewaart de score in één byte met twee-complement. Een speler heeft 12
 ### Antwoord
 
 - (1) Het bereik is −128 tot en met 127, dus 130 past niet.
-- (1) De bits van 130 zijn `10000010`.
-- (1) In twee-complement is dat −128 + 2 = −126. Dit heet overloop.
+- (1) De bits van 130 zijn `10000010`. Ook goed: na 127 telt de byte verder vanaf −128, of 130 − 256.
+- (1) Er staat −126, want −128 + 2 = −126. Dit heet overloop.
 
 ## C4.4-1 (T1, havo en vwo)
 
@@ -261,7 +261,7 @@ Een plaatje is 5 pixels breed: 1 is zwart en 0 is wit. De bits zijn `01110100010
 
 ## C4.4-3 (T2, havo en vwo)
 
-Een e-reader laat grijze beelden zien van 600 bij 800 pixels. De maker gaat van 4 naar 8 bits per pixel. Hoeveel tinten waren er en hoeveel worden het er? Wat gebeurt er met de grootte van een beeld?
+Een e-reader laat grijze beelden zien van 600 bij 800 pixels. De maker gaat van 4 naar 8 bits per pixel. Hoeveel tinten waren er en hoeveel worden het er? Hoeveel keer zo groot wordt een beeld? Reken ook de oude en de nieuwe grootte in bytes uit.
 
 ### Antwoord
 
@@ -319,7 +319,7 @@ Een app verstuurt berichten met deze code: `ja` is 0, `nee` is 10, `later` is 11
 
 ## C4.6-3 (I, havo en vwo)
 
-Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, "want dat wordt het kleinst". Beoordeel die keuze. Noem ook een bestand waarbij verlies wel kan, met een reden.
+Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, "want dat wordt het kleinst". Beoordeel die keuze en zeg welke compressie wel past. Noem ook een bestand waarbij verlies wel kan, met een reden.
 
 ### Antwoord
 
@@ -402,7 +402,7 @@ Schrijf het resultaat op. Wat komt eruit als je `AND hoogte > 2800` weghaalt?
 - (1) Eén rij: Zugspitze.
 - (1) Twee rijen: Zugspitze en Watzmann. Zonder `AND` hoeft een rij aan minder te voldoen.
 
-## C5.2-2 (T2, havo en vwo)
+## C5.2-2 (T1, havo en vwo)
 
 De tabel `fietsen` heeft de kolommen `fiets_id`, `merk`, `kleur` en `prijs`. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro.
 

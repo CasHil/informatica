@@ -176,7 +176,7 @@ Welk getal komt er ongeveer uit? Waarom staat er niet elke keer precies hetzelfd
 - (1) Ongeveer 0,7.
 - (1) `random.random()` geeft elke keer andere getallen: het aantal schommelt door toeval.
 
-## R1.5-1 (T2, vwo)
+## R1.5-1 (T1, vwo)
 
 Een model rekent winst = aantal · prijs - kosten. Het aantal is 200, de prijs 5 euro en de kosten zijn 600 euro. Maak de prijs 10 procent hoger en bereken hoeveel procent de winst verandert. Doe daarna hetzelfde met de kosten, met de oude prijs. Voor welke instelling is het model gevoeliger?
 
@@ -224,21 +224,21 @@ De besmetkans in een model is 0,3. Een besmet persoon heeft contact met vier vat
 
 ## R2.2-1 (T2, havo en vwo)
 
-Een levende cel blijft leven met 2 of 3 levende buren. Een dode cel wordt levend met precies 3. Anders is de cel dood. In een rooster van 5 bij 5 leven alleen (2,1), (2,2) en (2,3), geschreven als (rij, kolom) vanaf 0. Welke cellen leven in de volgende generatie? Leg uit wat er met (2,1) gebeurt.
+Een levende cel blijft leven met 2 of 3 levende buren. Een dode cel wordt levend met precies 3. Anders is de cel dood. In een rooster van 5 bij 5 leven alleen (2,1), (2,2) en (2,3), geschreven als (rij, kolom) vanaf 0. Welke cellen leven in de volgende generatie? Leg uit wat er met (2,1) en met (1,2) gebeurt.
 
 ### Antwoord
 
 - (1) (1,2), (2,2) en (3,2).
 - (1) (2,1) heeft maar 1 levende buur en gaat dood.
-- (1) (1,2) en (3,2) hebben precies 3 levende buren en worden levend.
+- (1) (1,2) heeft precies 3 levende buren en wordt levend.
 
 ## R2.2-2 (I, havo en vwo)
 
-In het spel met levende en dode cellen schuift een figuur over het scherm. Iemand zegt: "Ergens in de code staat een regel die deze figuur laat bewegen." Beoordeel dat. Komt er elke keer iets anders uit?
+In een simulatie kijkt elke vis alleen naar de vissen naast zich. Toch zwemt de hele school in een cirkel. Iemand zegt: "Ergens in de code staat een regel voor die cirkel." Beoordeel dat. De code gebruikt geen `random`. Komt er bij hetzelfde begin elke keer iets anders uit?
 
 ### Antwoord
 
-- (1) Niet waar: de regels gaan alleen over één cel en de buren. Het bewegen volgt daaruit.
+- (1) Niet waar: de regels gaan alleen over één vis en de buren. De cirkel volgt daaruit.
 - (1) Nee, er is geen toeval: hetzelfde begin geeft altijd hetzelfde verloop.
 
 ## R2.2-3 (T1, havo en vwo)
@@ -391,15 +391,15 @@ Een model van kroos groeit elke dag met 10 procent. Bij een vijver van 100 m² d
 ```python
 t = 0
 rondes = 0
-while t < 1.0:
+while t < 1.6:
     rondes = rondes + 1
-    t = t + 0.1
+    t = t + 0.2
 ```
 
-Je verwacht 10 rondes, maar het zijn er 11. Leg uit hoe dat komt. Herschrijf de lus met een stapteller, zodat er precies 10 rondes zijn en `t` in elke ronde klopt.
+Je verwacht 8 rondes, maar het zijn er 9. Leg uit hoe dat komt. Herschrijf de lus met een stapteller, zodat er precies 8 rondes zijn en `t` in elke ronde klopt.
 
 ### Antwoord
 
-- (1) 0.1 is niet precies op te slaan. Na 10 keer optellen is `t` een heel klein beetje kleiner dan 1.0, dus de lus draait nog een keer.
-- (1) `for stap in range(10):`
-- (1) `t = stap * 0.1`, of `(stap + 1) * 0.1`.
+- (1) 0.2 is niet precies op te slaan. Na 8 keer optellen is `t` een heel klein beetje kleiner dan 1.6, dus de lus draait nog een keer.
+- (1) `for stap in range(8):`
+- (1) `t = stap * 0.2`, of `(stap + 1) * 0.2`.
