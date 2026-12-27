@@ -26,12 +26,12 @@ Wat is een protocol?
 
 ## L1.1-3 (I, havo en vwo)
 
-Een fabrikant maakt een eigen geheim protocol voor zijn lampen. "Dat is veiliger en het werkt prima." Beoordeel dat. Wat merkt iemand die ook lampen van een ander merk heeft?
+Een fabrikant maakt een eigen geheim protocol voor zijn lampen. "Het werkt prima, dus een openbare standaard is niet nodig." Beoordeel dat. Wat merkt iemand die ook lampen van een ander merk heeft?
 
 ### Antwoord
 
-- (1) Alleen apparaten van deze fabrikant kunnen dan met de lampen praten.
-- (1) Een ander merk kent de afspraken niet. Met een openbare standaard werken verschillende merken samen.
+- (1) Het werkt alleen zolang alles van deze fabrikant is. Met een openbare standaard werken verschillende merken samen.
+- (1) De lampen van het andere merk kennen de afspraken niet, dus ze werken niet samen met deze lampen.
 
 ## L1.2-1 (T1, havo en vwo)
 
@@ -50,7 +50,7 @@ Zet deze protocollen in de volgorde van de lagen, van buiten naar binnen: TCP, H
 
 - (1) Wifi, IP, TCP, HTTP.
 
-## L1.2-3 (I, havo en vwo)
+## L1.2-3 (T2, havo en vwo)
 
 Een school vervangt alle wifi door kabels. Iemand vraagt: "Moeten de makers van alle websites dan hun site aanpassen?" Leg uit waarom dat niet hoeft.
 
@@ -73,7 +73,7 @@ Een zender stuurt een bestand in 6 stukken. Hij stuurt steeds één stuk en wach
 Kies TCP of UDP, met een reden:
 
 1. een videogesprek met je oma
-2. een bestand met je profielwerkstuk inleveren
+2. een update van een app downloaden
 3. een spel dat 30 keer per seconde de plek van alle spelers stuurt
 
 ### Antwoord
@@ -140,12 +140,12 @@ Protocol P wacht na elk stuk op een bevestiging. Protocol Q stuurt hoogstens 4 s
 
 ## L2.1-1 (T1, havo en vwo)
 
-Een camping wil een eigen netwerk voor 200 apparaten. Wat is de grootste n in /n waarbij dat nog past? Hoeveel adressen zijn er dan? Hoeveel adressen heeft een /26?
+Een camping wil een eigen netwerk voor 100 apparaten. Wat is de grootste n in /n waarbij dat nog past? Hoeveel adressen zijn er dan? Hoeveel adressen heeft een /28?
 
 ### Antwoord
 
-- (1) /24, want dat geeft 2 tot de macht 8 = 256 adressen. Een /25 heeft er maar 128.
-- (1) 64
+- (1) /25, want dat geeft 2 tot de macht 7 = 128 adressen. Een /26 heeft er maar 64.
+- (1) 16
 
 ## L2.1-2 (T1, havo en vwo)
 
@@ -159,7 +159,7 @@ Een laptop heeft adres 10.2.5.14/24. Gaat een bericht rechtstreeks of via de rou
 - (1) 1: rechtstreeks, want de eerste 24 bits (10.2.5) zijn gelijk.
 - (1) 2: via de router, want 10.2.6 is een ander netwerk.
 
-## L2.1-3 (T2, havo en vwo)
+## L2.1-3 (T1, havo en vwo)
 
 Een router heeft drie regels: `0.0.0.0/0 → A`, `10.2.0.0/16 → B` en `10.2.6.0/24 → C`. Waar gaan 10.2.6.9, 10.2.7.9 en 192.168.1.1 heen? Geef bij elk een reden.
 
@@ -178,7 +178,7 @@ Om 9.00 uur vraagt een resolver het adres van een site op. Het antwoord is 192.0
 - (1) 9.45 uur: 192.0.2.5, want de resolver onthoudt het antwoord tot 10.00 uur.
 - (1) 10.30 uur: 192.0.2.80, want de TTL is voorbij en de resolver vraagt opnieuw.
 
-## L2.2-2 (R, havo en vwo)
+## L2.2-2 (T1, havo en vwo)
 
 Een resolver weet nog niets en zoekt `bieb.voorbeeld.nl` op. Welke drie servers vraagt hij, in volgorde? Welke geeft het adres?
 
@@ -197,6 +197,15 @@ Een webwinkel verhuist zaterdag naar een server met een nieuw adres. De TTL staa
 - (1) Minstens 24 uur voor de verhuizing, want zo lang mogen resolvers het oude antwoord onthouden.
 - (1) Resolvers moeten vaker opnieuw vragen.
 
+## L2.2-4 (I, havo en vwo)
+
+Iemand zegt: "Als de wortelservers een uur uitvallen, werkt meteen geen enkele site meer." Beoordeel dat. Welke sites werken nog, en welke niet?
+
+### Antwoord
+
+- (1) Niet waar: resolvers onthouden adressen en verwijzingen. Zolang de TTL loopt, hebben ze de wortelserver daarvoor niet nodig.
+- (1) Het gaat mis bij een naam waarvan de resolver het adres en de verwijzingen niet of niet meer weet.
+
 ## L3.1-1 (T1, havo en vwo)
 
 Een vriendengroep deelt muziek. Alle nummers staan op één computer, en iedereen haalt ze daar op. Welke vorm is dit? Wat gebeurt er als die computer uitvalt? Hoe heet zo'n computer in een ontwerp?
@@ -214,7 +223,7 @@ Vier vrienden willen samen foto's delen, ook als één laptop uitstaat. Ze wille
 
 - (1) Peer-to-peer.
 - (1) Elke foto staat op minstens twee laptops.
-- (1) Bij twee uitgevallen laptops zijn de foto's weg die alleen op die twee stonden. Met drie kopieën niet.
+- (1) Staan er twee laptops uit, dan kun je even niet bij de foto's die alleen op die twee staan. Met drie kopieën wel.
 
 ## L3.1-3 (I, havo en vwo)
 
@@ -242,14 +251,14 @@ Zes computers beslissen samen met een meerderheid van alle zes. Door een storing
 ### Antwoord
 
 - (1) Niets: een meerderheid is 4 van 6.
-- (1) Anders kan hetzelfde kaartje twee keer verkocht worden.
+- (1) Anders kunnen de groepen verschillende besluiten nemen, bijvoorbeeld hetzelfde kaartje twee keer verkopen.
 - (1) Allebei 2.
 
 ## L4.1-1 (T1, havo en vwo)
 
 Welke eigenschap raakt de aanval, en is de aanvaller passief of actief?
 
-1. Iemand leest op de wifi van een café mee welke pagina's anderen bezoeken.
+1. Een medewerker van een provider kijkt stiekem mee welke sites een klant bezoekt.
 2. Iemand stuurt zoveel verzoeken naar de site van een ticketwinkel dat niemand meer kan kopen.
 
 ### Antwoord
@@ -319,8 +328,8 @@ Een fietsenmaker heeft een kassa en gratis wifi voor klanten, op hetzelfde netwe
 ### Antwoord
 
 - (1) Bijvoorbeeld: een klant op de wifi leest mee met de kassa. Dat raakt de geheimhouding.
-- (1) Een apart netwerk voor gasten.
-- (1) Een grens, bijvoorbeeld: dat helpt niet als de kassa zelf besmet is.
+- (1) Een maatregel die bij de dreiging past, bijvoorbeeld een apart netwerk voor gasten of het verkeer van de kassa versleutelen (TLS).
+- (1) Een grens van die maatregel, bijvoorbeeld: dat helpt niet als de kassa zelf besmet is.
 
 ## L4.3-2 (R, havo en vwo)
 

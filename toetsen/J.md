@@ -4,13 +4,13 @@
 
 Zegt de regel vooral hoe of vooral wat? Geef bij elke regel een reden.
 
-1. `totaal = totaal + prijs`
-2. `kleinste = min(prijzen)`
+1. `levens = levens - 1`
+2. `hoogste = max(scores)`
 
 ### Antwoord
 
-- (1) 1: hoe. Jij schrijft een stap op en de toestand van `totaal` verandert.
-- (1) 2: wat. Je zegt dat je de kleinste wilt, niet hoe die gevonden wordt.
+- (1) 1: hoe. Jij schrijft een stap op en de toestand van `levens` verandert.
+- (1) 2: wat. Je zegt dat je de hoogste wilt, niet hoe die gevonden wordt.
 
 ## J1.1-2 (R, havo en vwo)
 
@@ -60,15 +60,15 @@ Welke functie is zuiver? Leg uit waarom de andere dat niet is.
 
 ### Antwoord
 
-- (1) `a`: dezelfde invoer geeft altijd dezelfde uitkomst, en er verandert niets buiten de functie.
+- (1) `a`. Een reden hoeft niet: dezelfde invoer geeft altijd dezelfde uitkomst, en er verandert niets buiten de functie.
 - (1) `b` verandert `stand` buiten de functie. Bij dezelfde invoer komt er de tweede keer iets anders uit.
 
 ## J1.2-2 (T2, havo en vwo)
 
 ```python
-def verdubbel(getallen):
+def halveer(getallen):
     for i in range(len(getallen)):
-        getallen[i] = getallen[i] * 2
+        getallen[i] = getallen[i] / 2
     return getallen
 ```
 
@@ -78,7 +78,7 @@ Leg uit wat de bijwerking van deze functie is. Schrijf een zuivere versie.
 
 - (1) De functie verandert de lijst van degene die de functie aanroept.
 - (1) De zuivere versie maakt een nieuwe lijst en laat de oude met rust.
-- (1) Bijvoorbeeld `return [g * 2 for g in getallen]`.
+- (1) Bijvoorbeeld `return [g / 2 for g in getallen]`.
 
 ## J1.2-3 (I, havo en vwo)
 
@@ -110,13 +110,13 @@ Schrijf de uitvoer op.
 - (1) `[15, 25, 35]`
 - (1) `[25]`
 
-## J1.3-2 (T2, havo en vwo)
+## J1.3-2 (T1, havo en vwo)
 
 Gegeven is `woorden = ["ui", "banaan", "kiwi", "citroen"]`. Schrijf code met `filter` die alleen woorden van meer dan 4 letters overhoudt. Een hulpfunctie erbij mag. Wat is de uitkomst?
 
 ### Antwoord
 
-- (1) Een hulpfunctie die True of False geeft, bijvoorbeeld `def lang(w): return len(w) > 4`.
+- (1) Een hulpfunctie die True of False geeft, bijvoorbeeld `def lang(w): return len(w) > 4`. Ook goed: een `lambda` in de `filter`.
 - (1) `list(filter(lang, woorden))`, met `lang` zonder haakjes.
 - (1) `['banaan', 'citroen']`
 
@@ -176,7 +176,7 @@ def grootste(lijst):
 - (1) `rest = grootste(lijst[1:])`
 - (1) `return rest`
 
-## J1.4-3 (I, havo en vwo)
+## J1.4-3 (T1, havo en vwo)
 
 In een recursieve functie staat per ongeluk `som(lijst)` in plaats van `som(lijst[1:])`. Er is wel een basisgeval voor de lege lijst. Wat gebeurt er, en waarom helpt het basisgeval niet?
 
@@ -256,12 +256,12 @@ Wat is het verschil tussen een klasse en een object?
 
 ## J1.5-4 (I, havo en vwo)
 
-Een spel bewaart de levens van elke speler in losse variabelen: `levens1`, `levens2` en `levens3`. Er komen misschien honderd spelers. Leg uit waarom een klasse `Speler` beter past. Noem ook een geval waarin een klasse overdreven is.
+Een spel bewaart de levens van elke speler in losse variabelen: `levens1`, `levens2` en `levens3`. Er komen misschien honderd spelers. Geef twee redenen waarom een klasse `Speler` beter past. Noem ook een geval waarin een klasse overdreven is.
 
 ### Antwoord
 
 - (1) Elke speler wordt een object met eigen gegevens. Honderd spelers zijn dan honderd objecten uit dezelfde mal.
-- (1) De methoden die bij een speler horen, staan op één plek.
+- (1) De methoden die bij een speler horen, staan op één plek. Ook goed: een andere juiste tweede reden, bijvoorbeeld dat je alle spelers in één lijst zet en met een lus langsgaat.
 - (1) Bijvoorbeeld bij een kort script dat één keer een getal uitrekent en niets hoeft te onthouden.
 
 ## J1.6-1 (T1, havo en vwo)
@@ -328,7 +328,7 @@ Wat geeft `Leeuw().eet()` en wat geeft `Koe().eet()`? Hoe heet het dat dezelfde 
 ### Antwoord
 
 - (1) `"vlees"` en `"gras"`.
-- (1) Polymorfie.
+- (1) Polymorfie. Ook goed: polymorfisme.
 
 ## J1.7-1 (T1, havo en vwo)
 
@@ -349,7 +349,7 @@ Een programma dat woorden telt, bestaat in een versie met een lus en in een func
 
 ### Antwoord
 
-- (1) In de lus verandert de voorwaarde in de `if`. In de functionele versie verandert alleen de hulpfunctie, of er komt een `filter` bij.
+- (1) In de lus komt er een `if` bij, of verandert de voorwaarde van de `if` die er al staat. In de functionele versie verandert alleen de hulpfunctie, of er komt een `filter` bij.
 - (1) Een keuze met een reden, bijvoorbeeld: de functionele versie, want de hulpfunctie kun je los testen. Ook goed: weinig verschil, want beide programma's zijn heel kort.
 
 ## J1.7-3 (T2, havo en vwo)
@@ -396,13 +396,13 @@ Wat komt er op het scherm? Leg uit waarom dit programma niet eeuwig doorgaat.
 - (1) `filter` is lui: die vraagt pas een volgend getal als dat nodig is.
 - (1) `next` vraagt om één element. Na de 3 wordt er niets meer gevraagd.
 
-## J2.1-1 (T2, havo en vwo)
+## J2.1-1 (T1, havo en vwo)
 
 Kies bij elk probleem het paradigma dat het best past: functioneel, objectgeoriënteerd of imperatief. Geef bij elk een reden.
 
-1. Een spel met vijftig monsters die elk leven, een plek en een humeur hebben.
-2. Uit een lijst metingen de fouten weghalen, omrekenen en het gemiddelde geven.
-3. Een script dat elke nacht vijf vaste stappen achter elkaar doet.
+1. Een app voor een dierentuin met honderd dieren. Elk dier heeft een verblijf, een gewicht en een gezondheid die veranderen.
+2. Uit een lijst looptijden de ongeldige weghalen, de rest omzetten in seconden en de snelste geven.
+3. Een programma dat een nieuwe laptop klaarmaakt met zes vaste stappen achter elkaar.
 
 ### Antwoord
 
@@ -412,7 +412,7 @@ Kies bij elk probleem het paradigma dat het best past: functioneel, objectgeori�
 
 ## J2.1-2 (I, havo en vwo)
 
-Een ontwikkelaar schrijft: "Ik kies functioneel, want dat is modern en ik vind het mooi." Beoordeel dit argument. Schrijf een beter argument voor een programma dat kassabonnen optelt.
+Een ontwikkelaar schrijft: "Ik kies functioneel, want dat is modern en ik vind het mooi." Beoordeel dit argument. Schrijf een beter argument voor een programma dat kassabonnen optelt. Gebruik daarin ook een criterium.
 
 ### Antwoord
 
@@ -444,7 +444,7 @@ Zet deze functie om naar een functionele versie. Een hulpfunctie erbij mag. Welk
 
 ### Antwoord
 
-- (1) Een hulpfunctie, bijvoorbeeld `def warm(g): return g >= 25`.
+- (1) Een hulpfunctie, bijvoorbeeld `def warm(g): return g >= 25`. Ook goed: een `lambda` in de `filter`.
 - (1) `return len(list(filter(warm, dagen)))`
 - (1) Een dag van precies 25 graden, want op de grens gaat het bij omzetten het makkelijkst mis. Ook goed: een lege lijst, met een reden.
 
@@ -465,7 +465,7 @@ Waar zoek je als de uitvoer opeens niet meer klopt?
 
 ## J2.3-1 (I, havo en vwo)
 
-Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen van het gekozen paradigma. Wat ontbreekt er? Leg uit waarom dat de verantwoording minder sterk maakt.
+Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen van het gekozen paradigma. Welke twee dingen ontbreken er? Leg uit waarom dat de verantwoording minder sterk maakt.
 
 ### Antwoord
 
@@ -474,9 +474,9 @@ Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen 
 
 ## J2.3-2 (T1, havo en vwo)
 
-Je bouwt als eindopdracht een systeem voor een bibliotheek, waarin boeken worden uitgeleend en teruggebracht. Welk paradigma past daarbij? Geef een reden die uit het probleem volgt.
+Je bouwt als eindopdracht een systeem voor laadpalen. Een paal is vrij, bezet of kapot, en dat verandert de hele dag. Welk paradigma past daarbij? Geef een reden die uit het probleem volgt.
 
 ### Antwoord
 
 - (1) Objectgeoriënteerd.
-- (1) Een boek blijft bestaan en verandert: het is uitgeleend of niet, en het onthoudt aan wie.
+- (1) Een laadpaal blijft bestaan en verandert: hij is vrij, bezet of kapot, en hij onthoudt dat zelf.

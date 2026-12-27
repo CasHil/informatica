@@ -4,7 +4,7 @@
 
 Vaste regels of kunstmatige intelligentie? Geef bij elk een reden.
 
-1. Een thermostaat zet de verwarming aan onder de 18 graden.
+1. Een straatlantaarn gaat aan zodra een sensor te weinig licht meet.
 2. Een app herkent op foto's vogels die de makers nooit zelf hebben ingevoerd.
 
 ### Antwoord
@@ -227,7 +227,7 @@ Een taalmodel kiest altijd het woord dat het vaakst volgt. In de trainingstekst 
 
 - (1) `ik denk dat ik denk dat ik ...`
 - (1) Het model komt in een kringetje en schrijft steeds hetzelfde.
-- (1) Soms een ander woord kiezen, met de kansen uit de tabel.
+- (1) Bijvoorbeeld soms een ander woord kiezen, met de kansen uit de tabel. Of naar meer vorige woorden kijken.
 
 ## I2.5-3 (I, havo en vwo)
 
@@ -238,12 +238,12 @@ Een chatbot geeft een citaat van een schrijver, met een paginanummer. Het citaat
 - (1) Liegen is het niet: de chatbot weet niet wat waar is.
 - (1) Een taalmodel kiest steeds een waarschijnlijk volgend woord. Een zin die op een echt citaat lijkt, is waarschijnlijk, ook als het citaat niet bestaat.
 
-## I2.6-1 (T2, havo en vwo)
+## I2.6-1 (T1, havo en vwo)
 
 Kies bij elk probleem: vaste regels, een model of een mens die beslist. Geef bij elk een reden.
 
-1. Uitrekenen hoeveel btw er op een bon komt.
-2. Op miljoenen foto's katten herkennen.
+1. Uitrekenen hoeveel graden Celsius een temperatuur in Fahrenheit is.
+2. In miljoenen geluidsopnamen horen welke vogel er zingt.
 3. Bepalen of een kind uit huis geplaatst wordt.
 
 ### Antwoord
@@ -310,7 +310,7 @@ Twee leerlingen trainen een model dat een L van een T onderscheidt, op een raste
 
 ## I3.1-2 (I, havo en vwo)
 
-Een tweetal heeft een score van 100 procent op de eigen tekeningen. Een ander tweetal heeft 85 procent op tekeningen van klasgenoten. Wie heeft het beste model? Leg uit.
+Een tweetal heeft een score van 100 procent op de eigen tekeningen. Een ander tweetal heeft 85 procent op tekeningen van klasgenoten. Weet je nu wie het beste model heeft? Leg uit, en zeg hoe je het eerlijk kunt vergelijken.
 
 ### Antwoord
 
@@ -352,9 +352,9 @@ Een groep wil een eigen model bouwen dat voorspelt welke leerling blijft zitten.
 ### Antwoord
 
 - (1) Twintig voorbeelden is veel te weinig om van te leren en ook nog te testen.
-- (1) Een verkeerde uitkomst heeft grote gevolgen voor een leerling. Dat past niet bij een model dat je zelf in een paar lessen maakt.
+- (1) Een verkeerde uitkomst heeft grote gevolgen voor een leerling. Dat past niet bij een model dat je zelf in een paar lessen maakt. Een andere goede reden telt ook, zoals: het zijn gevoelige gegevens, of het model leert oude oneerlijke besluiten na.
 
-## I3.3-1 (T2, vwo)
+## I3.3-1 (T1, vwo)
 
 Een model heeft één knop a. Bij a = 2,00 is de fout 10,00 en bij a = 2,01 is de fout 10,03. Bereken de helling. Moet a omhoog of omlaag? Bereken de nieuwe a met stapgrootte 0,1.
 
