@@ -22,6 +22,8 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | `curriculum.md`, `lesmodel.md` | Map and lesson model |
 | `lessen/<domein>/<unit>/<code>-<naam>/` | One lesson: `slides.md`, `lesplan.md`, `werkblad.md`, `antwoorden.md`, `verkennen.json` (its visualisation pages, see Public site), optional `components/` |
 | `lessen/<domein>/domein.md` | The opening of a domain page: introduction, "Voor je begint" (what a teacher arranges first) and a text per unit |
+| `toetsen/` | Test questions per domain (`B.md`), the practice tests and the figures. Read [`toetsen/AGENTS.md`](toetsen/AGENTS.md) before you write a question |
+| `scripts/toets/` | Reads and checks the questions, builds `/toetsen/`, and the test maker that runs in the browser: `maker.ts`, with the question picker (`kiezer.ts`), dragging (`slepen.ts`) and the choices without a page (`keuze.ts`) |
 | `eindtermen.json` | Every eindterm in SLO's own words with the SLO page it comes from. Never paraphrase here; what a lesson does with an eindterm goes in its lesson plan header, between brackets |
 | `scripts/eindtermen.ts` | Turns the lesson plan header into lists: eindtermen with a link to SLO, prior knowledge with a link to each lesson |
 | `scripts/intro-basis.json` | Lessons and domains whose introduction still has to be written. `check_lessen.py` fails when a lesson that isn't listed has none; the list only gets shorter |
