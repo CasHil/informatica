@@ -177,7 +177,19 @@ Een programma wil weten of twee getallen gelijk zijn. De rekeneenheid kan optell
 
 ## K3.1-1 (T1, havo en vwo)
 
-Gebruik de instructiekaart. Een getal in het geheugen is een instructie. Wat betekenen 112, 803 en 415 in woorden? Schrijf `TEL 14` als getal.
+Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is `STOP`, nn is een celnummer en ww is een getal.
+
+| getal | instructie | wat gebeurt er |
+| --- | --- | --- |
+| 1nn | `LAAD n` | A wordt de inhoud van cel n |
+| 2nn | `TEL n` | A wordt A plus de inhoud van cel n |
+| 3nn | `AFTREK n` | A wordt A min de inhoud van cel n |
+| 4nn | `BEWAAR n` | cel n krijgt de inhoud van A |
+| 6ww | `LAAD #w` | A wordt het getal w |
+| 7ww | `TEL #w` | A wordt A plus het getal w |
+| 8ww | `AFTREK #w` | A wordt A min het getal w |
+
+Wat betekenen 112, 803 en 415 in woorden? Schrijf `TEL 14` als getal.
 
 ### Antwoord
 
@@ -186,7 +198,16 @@ Gebruik de instructiekaart. Een getal in het geheugen is een instructie. Wat bet
 
 ## K3.1-2 (T1, havo en vwo)
 
-Gebruik de instructiekaart. In het geheugen staan vanaf cel 0 de getallen 110, 210, 705, 411 en 0. Cel 10 bevat 6. Wat staat er na elke instructie in A? Wat staat er aan het eind in cel 11?
+Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is `STOP`, nn is een celnummer en ww is een getal.
+
+| getal | instructie | wat gebeurt er |
+| --- | --- | --- |
+| 1nn | `LAAD n` | A wordt de inhoud van cel n |
+| 2nn | `TEL n` | A wordt A plus de inhoud van cel n |
+| 4nn | `BEWAAR n` | cel n krijgt de inhoud van A |
+| 7ww | `TEL #w` | A wordt A plus het getal w |
+
+In het geheugen staan vanaf cel 0 de getallen 110, 210, 705, 411 en 0. Cel 10 bevat 6. Wat staat er na elke instructie in A? Wat staat er aan het eind in cel 11?
 
 ### Antwoord
 
@@ -195,7 +216,19 @@ Gebruik de instructiekaart. In het geheugen staan vanaf cel 0 de getallen 110, 2
 
 ## K3.1-3 (T2, havo en vwo)
 
-Gebruik de instructiekaart. Een machine heeft geen instructie die het getal in een cel verdubbelt. Schrijf een programma dat het getal in cel 10 verdubbelt en weer in cel 10 zet. Schrijf het ook als getallen.
+Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is `STOP`, nn is een celnummer en ww is een getal.
+
+| getal | instructie | wat gebeurt er |
+| --- | --- | --- |
+| 1nn | `LAAD n` | A wordt de inhoud van cel n |
+| 2nn | `TEL n` | A wordt A plus de inhoud van cel n |
+| 3nn | `AFTREK n` | A wordt A min de inhoud van cel n |
+| 4nn | `BEWAAR n` | cel n krijgt de inhoud van A |
+| 6ww | `LAAD #w` | A wordt het getal w |
+| 7ww | `TEL #w` | A wordt A plus het getal w |
+| 8ww | `AFTREK #w` | A wordt A min het getal w |
+
+Er is geen instructie die het getal in een cel verdubbelt. Schrijf een programma dat het getal in cel 10 verdubbelt en weer in cel 10 zet. Schrijf het ook als getallen.
 
 ### Antwoord
 
@@ -214,7 +247,19 @@ Een instructie is 207. Welk deel is de opcode en welk deel is de operand?
 
 ## K3.2-1 (T2, havo en vwo)
 
-Gebruik de instructiekaart. In cel 10 staat x en in cel 11 staat y. Schrijf een programma dat 2 · x - y + 3 in cel 12 zet. Test het met x = 5 en y = 4.
+Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is `STOP`, nn is een celnummer en ww is een getal.
+
+| getal | instructie | wat gebeurt er |
+| --- | --- | --- |
+| 1nn | `LAAD n` | A wordt de inhoud van cel n |
+| 2nn | `TEL n` | A wordt A plus de inhoud van cel n |
+| 3nn | `AFTREK n` | A wordt A min de inhoud van cel n |
+| 4nn | `BEWAAR n` | cel n krijgt de inhoud van A |
+| 6ww | `LAAD #w` | A wordt het getal w |
+| 7ww | `TEL #w` | A wordt A plus het getal w |
+| 8ww | `AFTREK #w` | A wordt A min het getal w |
+
+In cel 10 staat x en in cel 11 staat y. Schrijf een programma dat 2 · x - y + 3 in cel 12 zet. Test het met x = 5 en y = 4.
 
 ### Antwoord
 
@@ -224,7 +269,7 @@ Gebruik de instructiekaart. In cel 10 staat x en in cel 11 staat y. Schrijf een 
 
 ## K3.2-2 (T2, havo en vwo)
 
-Gebruik de instructiekaart. Een programma moet cel 10 en cel 11 omwisselen: `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma.
+`LAAD n` zet de inhoud van cel n in A en `BEWAAR n` zet A in cel n. Een programma moet cel 10 en cel 11 omwisselen: `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma.
 
 ### Antwoord
 
@@ -234,7 +279,7 @@ Gebruik de instructiekaart. Een programma moet cel 10 en cel 11 omwisselen: `LAA
 
 ## K3.2-3 (T1, havo en vwo)
 
-Gebruik de instructiekaart. Een programma doet `LAAD 10`, `TEL 11`, `LAAD 12`, `BEWAAR 13`. De cellen 10, 11 en 12 bevatten 4, 5 en 6. Wat staat er na afloop in cel 13? Waar is de som van 4 en 5 gebleven?
+`LAAD n` zet de inhoud van cel n in A, `TEL n` telt die bij A op en `BEWAAR n` zet A in cel n. Een programma doet `LAAD 10`, `TEL 11`, `LAAD 12`, `BEWAAR 13`. De cellen 10, 11 en 12 bevatten 4, 5 en 6. Wat staat er na afloop in cel 13? Waar is de som van 4 en 5 gebleven?
 
 ### Antwoord
 
@@ -252,7 +297,7 @@ Een programma moet x + y uitrekenen. De maker test het met x = 2 en y = 2 en kri
 
 ## K3.3-1 (T1, vwo)
 
-Gebruik de instructiekaart. In cel 5 staat 1009 (`SPRING0 9`). Welke cel voert de machine hierna uit als A = 0? En als A = 4?
+`SPRING0 n` betekent: als A nul is, gaat de machine naar cel n. In cel 5 staat 1009 (`SPRING0 9`). Welke cel voert de machine hierna uit als A = 0? En als A = 4?
 
 ### Antwoord
 
@@ -261,7 +306,7 @@ Gebruik de instructiekaart. In cel 5 staat 1009 (`SPRING0 9`). Welke cel voert d
 
 ## K3.3-2 (T2, vwo)
 
-Gebruik de instructiekaart, met `SPRING0 n` erbij: als A nul is, gaat de machine naar cel n. Dit programma telt af. Cel 12 bevat 3 en cel 13 bevat 0.
+`LAAD n` zet de inhoud van cel n in A, `TEL n` telt die bij A op en `BEWAAR n` zet A in cel n. `TEL #5` telt 5 bij A op en `AFTREK #1` haalt 1 van A af. `SPRING n` gaat altijd naar cel n en `SPRING0 n` alleen als A nul is. Dit programma telt af. Cel 12 bevat 3 en cel 13 bevat 0.
 
 | cel | instructie |
 | --- | --- |

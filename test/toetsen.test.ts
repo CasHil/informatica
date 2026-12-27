@@ -37,6 +37,10 @@ test('de bank meldt elke fout bij de vraag', () => {
   assert.match(fouten(blok('B1.3-1 (R, havo)'), blok('B1.3-1 (I, vwo)')).join(), /twee keer/)
 })
 
+test('een vraag verwijst niet naar iets wat niet bij de toets ligt', () => {
+  assert.match(fouten(blok('B1.3-1 (T1, havo)', 'Gebruik de instructiekaart. Wat doet 112?')).join(), /B1\.3-1: "instructiekaart" ligt niet bij de toets/)
+})
+
 test('een meerkeuzevraag heeft drie keuzes en één goed antwoord', () => {
   const keuzes = '- A. Een\n- B. Twee\n- C. Drie'
   assert.deepEqual(fouten(blok('B1.3-1 (R, havo)', keuzes, '- (1) B')), [])
