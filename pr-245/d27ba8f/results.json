@@ -1,7 +1,7 @@
 {
   "version": 3,
   "sha": "d27ba8fb7447176b9bee53bcfa81af045903ccfc",
-  "baseSha": "9fc960527a778e0498e992ee699cac2793f608d1",
+  "baseSha": "900dd07184aed9fb68d0560fb6147ac074542f78",
   "preview": "https://pr-245.informatica-3ym.pages.dev",
   "problems": [],
   "none": null,
@@ -40,6 +40,18 @@
         {
           "before": "page-1-spot-2-before.png",
           "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
         }
       ],
       "moreSpots": 0,
@@ -65,7 +77,7 @@
           "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/domein/k/",
+      "path": "/domein/c/",
       "options": {},
       "look": "different",
       "reason": null,
@@ -81,6 +93,14 @@
         {
           "before": "page-2-spot-2-before.png",
           "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
         }
       ],
       "moreSpots": 0,
@@ -106,7 +126,7 @@
           "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/domein/k/",
+      "path": "/domein/c/",
       "options": {
         "phone": true
       },
@@ -120,13 +140,25 @@
         {
           "before": "page-3-spot-1-before.png",
           "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
         }
       ],
       "moreSpots": 0,
       "words": [
         {
           "kind": "added",
-          "text": "K Computerarchitectuur"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
@@ -145,7 +177,7 @@
           "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/",
+      "path": "/domein/e/",
       "options": {},
       "look": "different",
       "reason": null,
@@ -163,7 +195,7 @@
       "words": [
         {
           "kind": "added",
-          "text": "K Computerarchitectuur"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
@@ -182,7 +214,7 @@
           "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/",
+      "path": "/domein/e/",
       "options": {
         "phone": true
       },
@@ -204,384 +236,32 @@
         {
           "before": "page-5-spot-3-before.png",
           "after": "page-5-spot-3-after.png"
-        },
-        {
-          "before": "page-5-spot-4-before.png",
-          "after": "page-5-spot-4-after.png"
-        },
-        {
-          "before": "page-5-spot-5-before.png",
-          "after": "page-5-spot-5-after.png"
-        },
-        {
-          "before": "page-5-spot-6-before.png",
-          "after": "page-5-spot-6-after.png"
-        },
-        {
-          "before": "page-5-spot-7-before.png",
-          "after": "page-5-spot-7-after.png"
         }
       ],
       "moreSpots": 0,
       "words": [
         {
-          "kind": "removed",
-          "text": "Deze pagina bestaat niet"
-        },
-        {
-          "kind": "removed",
-          "text": "Naar alle lessen"
-        },
-        {
-          "kind": "added",
-          "text": "Alle toetsen"
-        },
-        {
-          "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 1"
-        },
-        {
-          "kind": "added",
-          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 1"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de waarheidstabel van NOT (A OR B), met een tussenkolom voor A OR B."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 2"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Iemand vergelijkt twee formules met drie variabelen, vult vier rijen in en vindt overal hetzelfde. \"Dus ze zijn gelijk.\" Beoordeel dat. Hoeveel rijen zijn genoeg om te bewijzen dat ze gelijk zijn, en hoeveel om te bewijzen dat ze niet gelijk zijn?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 3"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een lamp L brandt volgens L = (A AND B) OR NOT C. Welke poorten heb je nodig, en welke draden gaan naar de laatste poort? Reken ook L uit voor A = 1, B = 0 en C = 0."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 4"
-        },
-        {
-          "kind": "added",
-          "text": "1 punt"
-        },
-        {
-          "kind": "added",
-          "text": "Een poort heeft twee ingangen. De uitgang is alleen 1 als beide ingangen 1 zijn. Welke poort is dit?"
-        },
-        {
-          "kind": "added",
-          "text": "A. AND"
-        },
-        {
-          "kind": "added",
-          "text": "B. OR"
-        },
-        {
-          "kind": "added",
-          "text": "C. NOT"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 5"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Geef de som en de overdracht:"
-        },
-        {
-          "kind": "added",
-          "text": "een halve opteller met A = 1 en B = 0"
-        },
-        {
-          "kind": "added",
-          "text": "een volledige opteller met A = 1, B = 1 en Oin = 1"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 6"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Hoeveel flipflops heb je minstens nodig om elk getal van 0 tot en met 100 te kunnen bewaren? Schrijf 77 op in acht flipflops."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 7"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Reken 0101 + 0011 uit met vier volledige optellers. Schrijf per kolom, van rechts naar links, de som en de overdracht op. Wat is de nul-vlag?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 8"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "3nn AFTREK n A wordt A min de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "6ww LAAD #w A wordt het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "8ww AFTREK #w A wordt A min het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "Er is geen instructie die het getal in een cel verdubbelt. Schrijf een programma dat het getal in cel 10 verdubbelt en weer in cel 10 zet. Schrijf het ook als getallen."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 9"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een instructie is 207. Welk deel is de opcode en welk deel is de operand?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 10"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A en BEWAAR n zet A in cel n. Een programma moet cel 10 en cel 11 omwisselen: LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 11"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een programma moet x + y uitrekenen. De maker test het met x = 2 en y = 2 en krijgt 4. \"Het klopt.\" In het programma staat LAAD 10, TEL 10, BEWAAR 12. x staat in cel 10 en y in cel 11. Leg uit waarom de test de fout niet vindt. Geef een betere test."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 12"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Kies een chip voor een fitnesshorloge dat een week op één lading werkt, en voor een computer die 's nachts duizenden losse foto's bewerkt. Zeg bij elk iets over het aantal kernen en de klok, met een reden. Wat begrenst de klok van de tweede chip?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 13"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Chip A heeft een instructie MAAL. Chip B heeft die niet. Vergelijk de chips: noem een voordeel en een nadeel van MAAL. Welke chip kies je voor een rookmelder, en waarom?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 14"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een schakeling geeft een alarm als precies één van de twee sensoren A en B 1 is. Welke tests schrijf je op voordat je gaat bouwen? Geef bij elke test de uitkomst die je verwacht."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Verdeling van de punten"
-        },
-        {
-          "kind": "added",
-          "text": "R"
-        },
-        {
-          "kind": "added",
-          "text": "Reproductie: herhalen wat in de les is behandeld"
-        },
-        {
-          "kind": "added",
-          "text": "10%"
-        },
-        {
-          "kind": "added",
-          "text": "T1"
-        },
-        {
-          "kind": "added",
-          "text": "Toepassen zoals geoefend in de les"
-        },
-        {
-          "kind": "added",
-          "text": "40%"
-        },
-        {
-          "kind": "added",
-          "text": "T2"
-        },
-        {
           "kind": "added",
-          "text": "Toepassen in een nieuwe situatie"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
-          "text": "30%"
+          "text": "Oefentoets 1 voor havo"
         },
         {
           "kind": "added",
-          "text": "I"
+          "text": "Oefentoets 2 voor havo"
         },
         {
           "kind": "added",
-          "text": "Inzicht: beredeneren en beoordelen"
+          "text": "Oefentoets 1 voor vwo"
         },
         {
           "kind": "added",
-          "text": "20%"
+          "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/k/havo-1/",
+      "path": "/domein/f/",
       "options": {},
       "look": "different",
       "reason": null,
@@ -601,388 +281,32 @@
         {
           "before": "page-6-spot-3-before.png",
           "after": "page-6-spot-3-after.png"
-        },
-        {
-          "before": "page-6-spot-4-before.png",
-          "after": "page-6-spot-4-after.png"
-        },
-        {
-          "before": "page-6-spot-5-before.png",
-          "after": "page-6-spot-5-after.png"
-        },
-        {
-          "before": "page-6-spot-6-before.png",
-          "after": "page-6-spot-6-after.png"
-        },
-        {
-          "before": "page-6-spot-7-before.png",
-          "after": "page-6-spot-7-after.png"
-        },
-        {
-          "before": "page-6-spot-8-before.png",
-          "after": "page-6-spot-8-after.png"
         }
       ],
       "moreSpots": 0,
       "words": [
         {
-          "kind": "removed",
-          "text": "Deze pagina bestaat niet"
-        },
-        {
-          "kind": "removed",
-          "text": "Naar alle lessen"
-        },
-        {
-          "kind": "added",
-          "text": "Alle toetsen"
-        },
-        {
-          "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 1"
-        },
-        {
-          "kind": "added",
-          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 1"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de waarheidstabel van NOT (A OR B), met een tussenkolom voor A OR B."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 2"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Iemand vergelijkt twee formules met drie variabelen, vult vier rijen in en vindt overal hetzelfde. \"Dus ze zijn gelijk.\" Beoordeel dat. Hoeveel rijen zijn genoeg om te bewijzen dat ze gelijk zijn, en hoeveel om te bewijzen dat ze niet gelijk zijn?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 3"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een lamp L brandt volgens L = (A AND B) OR NOT C. Welke poorten heb je nodig, en welke draden gaan naar de laatste poort? Reken ook L uit voor A = 1, B = 0 en C = 0."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 4"
-        },
-        {
-          "kind": "added",
-          "text": "1 punt"
-        },
-        {
-          "kind": "added",
-          "text": "Een poort heeft twee ingangen. De uitgang is alleen 1 als beide ingangen 1 zijn. Welke poort is dit?"
-        },
-        {
-          "kind": "added",
-          "text": "A. AND"
-        },
-        {
-          "kind": "added",
-          "text": "B. OR"
-        },
-        {
-          "kind": "added",
-          "text": "C. NOT"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 5"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Geef de som en de overdracht:"
-        },
-        {
-          "kind": "added",
-          "text": "een halve opteller met A = 1 en B = 0"
-        },
-        {
-          "kind": "added",
-          "text": "een volledige opteller met A = 1, B = 1 en Oin = 1"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 6"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Hoeveel flipflops heb je minstens nodig om elk getal van 0 tot en met 100 te kunnen bewaren? Schrijf 77 op in acht flipflops."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 7"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Reken 0101 + 0011 uit met vier volledige optellers. Schrijf per kolom, van rechts naar links, de som en de overdracht op. Wat is de nul-vlag?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 8"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "3nn AFTREK n A wordt A min de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "6ww LAAD #w A wordt het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "8ww AFTREK #w A wordt A min het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "Er is geen instructie die het getal in een cel verdubbelt. Schrijf een programma dat het getal in cel 10 verdubbelt en weer in cel 10 zet. Schrijf het ook als getallen."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 9"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een instructie is 207. Welk deel is de opcode en welk deel is de operand?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 10"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A en BEWAAR n zet A in cel n. Een programma moet cel 10 en cel 11 omwisselen: LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 11"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een programma moet x + y uitrekenen. De maker test het met x = 2 en y = 2 en krijgt 4. \"Het klopt.\" In het programma staat LAAD 10, TEL 10, BEWAAR 12. x staat in cel 10 en y in cel 11. Leg uit waarom de test de fout niet vindt. Geef een betere test."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 12"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Kies een chip voor een fitnesshorloge dat een week op één lading werkt, en voor een computer die 's nachts duizenden losse foto's bewerkt. Zeg bij elk iets over het aantal kernen en de klok, met een reden. Wat begrenst de klok van de tweede chip?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 13"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Chip A heeft een instructie MAAL. Chip B heeft die niet. Vergelijk de chips: noem een voordeel en een nadeel van MAAL. Welke chip kies je voor een rookmelder, en waarom?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 14"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een schakeling geeft een alarm als precies één van de twee sensoren A en B 1 is. Welke tests schrijf je op voordat je gaat bouwen? Geef bij elke test de uitkomst die je verwacht."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Verdeling van de punten"
-        },
-        {
-          "kind": "added",
-          "text": "R"
-        },
-        {
-          "kind": "added",
-          "text": "Reproductie: herhalen wat in de les is behandeld"
-        },
-        {
-          "kind": "added",
-          "text": "10%"
-        },
-        {
-          "kind": "added",
-          "text": "T1"
-        },
-        {
-          "kind": "added",
-          "text": "Toepassen zoals geoefend in de les"
-        },
-        {
-          "kind": "added",
-          "text": "40%"
-        },
-        {
-          "kind": "added",
-          "text": "T2"
-        },
-        {
           "kind": "added",
-          "text": "Toepassen in een nieuwe situatie"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
-          "text": "30%"
+          "text": "Oefentoets 1 voor havo"
         },
         {
           "kind": "added",
-          "text": "I"
+          "text": "Oefentoets 2 voor havo"
         },
         {
           "kind": "added",
-          "text": "Inzicht: beredeneren en beoordelen"
+          "text": "Oefentoets 1 voor vwo"
         },
         {
           "kind": "added",
-          "text": "20%"
+          "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/k/havo-1/",
+      "path": "/domein/f/",
       "options": {
         "phone": true
       },
@@ -1004,376 +328,32 @@
         {
           "before": "page-7-spot-3-before.png",
           "after": "page-7-spot-3-after.png"
-        },
-        {
-          "before": "page-7-spot-4-before.png",
-          "after": "page-7-spot-4-after.png"
-        },
-        {
-          "before": "page-7-spot-5-before.png",
-          "after": "page-7-spot-5-after.png"
-        },
-        {
-          "before": "page-7-spot-6-before.png",
-          "after": "page-7-spot-6-after.png"
         }
       ],
       "moreSpots": 0,
       "words": [
         {
-          "kind": "removed",
-          "text": "Deze pagina bestaat niet"
-        },
-        {
-          "kind": "removed",
-          "text": "Naar alle lessen"
-        },
-        {
-          "kind": "added",
-          "text": "Alle toetsen"
-        },
-        {
-          "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 2"
-        },
-        {
-          "kind": "added",
-          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 1"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "In een kas gaat de sproeier aan volgens S = NOT R AND (D OR H). R betekent: het regent. D betekent: de grond is droog. H betekent: het is heet. Reken S uit, met tussenstappen:"
-        },
-        {
-          "kind": "added",
-          "text": "R = 0, D = 0, H = 1"
-        },
-        {
-          "kind": "added",
-          "text": "R = 1, D = 1, H = 1"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 2"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Vereenvoudig NOT (a OR NOT b). Noem bij elke stap de regel."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 3"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Zijn a OR (b AND c) en (a OR b) AND c gelijk? Laat het zien met een waarheidstabel. Hoeveel rijen heeft die tabel?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 4"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een alarm A gaat af als de knop K is ingedrukt, of als het raam open is (R = 1) terwijl er niemand thuis is. T = 1 betekent: er is iemand thuis. Schrijf de formule. Welke poorten heb je nodig? Reken A uit voor K = 0, R = 1, T = 0."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 5"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Uit welke twee poorten bestaat een halve opteller, en wat maakt elke poort?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 6"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een flipflop heeft S (instellen) en R (wissen). In het begin is Q = 0. De standen (S, R) zijn achter elkaar (0, 0), (1, 0), (0, 0), (0, 1). Wat is Q na elke stap?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 7"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Reken 0111 - 0010 uit zoals een rekeneenheid dat doet. Wat gebeurt er met B, wat is Oin en wat komt eruit? De overdracht uit de laatste kolom telt niet mee."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 8"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "3nn AFTREK n A wordt A min de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "6ww LAAD #w A wordt het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "8ww AFTREK #w A wordt A min het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "Wat betekenen 112, 803 en 415 in woorden? Schrijf TEL 14 als getal."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 9"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "In het geheugen staan vanaf cel 0 de getallen 110, 210, 705, 411 en 0. Cel 10 bevat 6. Wat staat er na elke instructie in A? Wat staat er aan het eind in cel 11?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 10"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A, TEL n telt die bij A op en BEWAAR n zet A in cel n. Een programma doet LAAD 10, TEL 11, LAAD 12, BEWAAR 13. De cellen 10, 11 en 12 bevatten 4, 5 en 6. Wat staat er na afloop in cel 13? Waar is de som van 4 en 5 gebleven?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 11"
-        },
-        {
-          "kind": "added",
-          "text": "1 punt"
-        },
-        {
-          "kind": "added",
-          "text": "Waarom kregen chips sinds ongeveer 2005 meer kernen, en geen hogere klok?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 12"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een advertentie zegt: \"Deze laptop heeft 16 kernen, dus alles gaat vier keer zo snel als op een laptop met 4 kernen.\" Beoordeel dat. Noem een taak waarbij het ongeveer klopt en een taak waarbij het niet klopt."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 13"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een leerling bouwt eerst de schakeling, kijkt wat eruit komt en schrijft dat op als \"verwachte uitkomst\". Alle tests slagen. Leg uit waarom deze test niets bewijst."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Verdeling van de punten"
-        },
-        {
-          "kind": "added",
-          "text": "R"
-        },
-        {
-          "kind": "added",
-          "text": "Reproductie: herhalen wat in de les is behandeld"
-        },
-        {
-          "kind": "added",
-          "text": "10%"
-        },
-        {
-          "kind": "added",
-          "text": "T1"
-        },
-        {
-          "kind": "added",
-          "text": "Toepassen zoals geoefend in de les"
-        },
-        {
-          "kind": "added",
-          "text": "41%"
-        },
-        {
-          "kind": "added",
-          "text": "T2"
-        },
-        {
           "kind": "added",
-          "text": "Toepassen in een nieuwe situatie"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
-          "text": "31%"
+          "text": "Oefentoets 1 voor havo"
         },
         {
           "kind": "added",
-          "text": "I"
+          "text": "Oefentoets 2 voor havo"
         },
         {
           "kind": "added",
-          "text": "Inzicht: beredeneren en beoordelen"
+          "text": "Oefentoets 1 voor vwo"
         },
         {
           "kind": "added",
-          "text": "17%"
+          "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/k/havo-2/",
+      "path": "/domein/g/",
       "options": {},
       "look": "different",
       "reason": null,
@@ -1389,388 +369,32 @@
         {
           "before": "page-8-spot-2-before.png",
           "after": "page-8-spot-2-after.png"
-        },
-        {
-          "before": "page-8-spot-3-before.png",
-          "after": "page-8-spot-3-after.png"
-        },
-        {
-          "before": "page-8-spot-4-before.png",
-          "after": "page-8-spot-4-after.png"
-        },
-        {
-          "before": "page-8-spot-5-before.png",
-          "after": "page-8-spot-5-after.png"
-        },
-        {
-          "before": "page-8-spot-6-before.png",
-          "after": "page-8-spot-6-after.png"
-        },
-        {
-          "before": "page-8-spot-7-before.png",
-          "after": "page-8-spot-7-after.png"
-        },
-        {
-          "before": "page-8-spot-8-before.png",
-          "after": "page-8-spot-8-after.png"
         }
       ],
       "moreSpots": 0,
       "words": [
         {
-          "kind": "removed",
-          "text": "Deze pagina bestaat niet"
-        },
-        {
-          "kind": "removed",
-          "text": "Naar alle lessen"
-        },
-        {
-          "kind": "added",
-          "text": "Alle toetsen"
-        },
-        {
-          "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 2"
-        },
-        {
-          "kind": "added",
-          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 1"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "In een kas gaat de sproeier aan volgens S = NOT R AND (D OR H). R betekent: het regent. D betekent: de grond is droog. H betekent: het is heet. Reken S uit, met tussenstappen:"
-        },
-        {
-          "kind": "added",
-          "text": "R = 0, D = 0, H = 1"
-        },
-        {
-          "kind": "added",
-          "text": "R = 1, D = 1, H = 1"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 2"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Vereenvoudig NOT (a OR NOT b). Noem bij elke stap de regel."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 3"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Zijn a OR (b AND c) en (a OR b) AND c gelijk? Laat het zien met een waarheidstabel. Hoeveel rijen heeft die tabel?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 4"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een alarm A gaat af als de knop K is ingedrukt, of als het raam open is (R = 1) terwijl er niemand thuis is. T = 1 betekent: er is iemand thuis. Schrijf de formule. Welke poorten heb je nodig? Reken A uit voor K = 0, R = 1, T = 0."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 5"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Uit welke twee poorten bestaat een halve opteller, en wat maakt elke poort?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 6"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een flipflop heeft S (instellen) en R (wissen). In het begin is Q = 0. De standen (S, R) zijn achter elkaar (0, 0), (1, 0), (0, 0), (0, 1). Wat is Q na elke stap?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 7"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Reken 0111 - 0010 uit zoals een rekeneenheid dat doet. Wat gebeurt er met B, wat is Oin en wat komt eruit? De overdracht uit de laatste kolom telt niet mee."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 8"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "3nn AFTREK n A wordt A min de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "6ww LAAD #w A wordt het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "8ww AFTREK #w A wordt A min het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "Wat betekenen 112, 803 en 415 in woorden? Schrijf TEL 14 als getal."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 9"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "In het geheugen staan vanaf cel 0 de getallen 110, 210, 705, 411 en 0. Cel 10 bevat 6. Wat staat er na elke instructie in A? Wat staat er aan het eind in cel 11?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 10"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A, TEL n telt die bij A op en BEWAAR n zet A in cel n. Een programma doet LAAD 10, TEL 11, LAAD 12, BEWAAR 13. De cellen 10, 11 en 12 bevatten 4, 5 en 6. Wat staat er na afloop in cel 13? Waar is de som van 4 en 5 gebleven?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 11"
-        },
-        {
-          "kind": "added",
-          "text": "1 punt"
-        },
-        {
-          "kind": "added",
-          "text": "Waarom kregen chips sinds ongeveer 2005 meer kernen, en geen hogere klok?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 12"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een advertentie zegt: \"Deze laptop heeft 16 kernen, dus alles gaat vier keer zo snel als op een laptop met 4 kernen.\" Beoordeel dat. Noem een taak waarbij het ongeveer klopt en een taak waarbij het niet klopt."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 13"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een leerling bouwt eerst de schakeling, kijkt wat eruit komt en schrijft dat op als \"verwachte uitkomst\". Alle tests slagen. Leg uit waarom deze test niets bewijst."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Verdeling van de punten"
-        },
-        {
-          "kind": "added",
-          "text": "R"
-        },
-        {
-          "kind": "added",
-          "text": "Reproductie: herhalen wat in de les is behandeld"
-        },
-        {
-          "kind": "added",
-          "text": "10%"
-        },
-        {
-          "kind": "added",
-          "text": "T1"
-        },
-        {
-          "kind": "added",
-          "text": "Toepassen zoals geoefend in de les"
-        },
-        {
-          "kind": "added",
-          "text": "41%"
-        },
-        {
-          "kind": "added",
-          "text": "T2"
-        },
-        {
           "kind": "added",
-          "text": "Toepassen in een nieuwe situatie"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
-          "text": "31%"
+          "text": "Oefentoets 1 voor havo"
         },
         {
           "kind": "added",
-          "text": "I"
+          "text": "Oefentoets 2 voor havo"
         },
         {
           "kind": "added",
-          "text": "Inzicht: beredeneren en beoordelen"
+          "text": "Oefentoets 1 voor vwo"
         },
         {
           "kind": "added",
-          "text": "17%"
+          "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/k/havo-2/",
+      "path": "/domein/g/",
       "options": {
         "phone": true
       },
@@ -1788,356 +412,32 @@
         {
           "before": "page-9-spot-2-before.png",
           "after": "page-9-spot-2-after.png"
-        },
-        {
-          "before": "page-9-spot-3-before.png",
-          "after": "page-9-spot-3-after.png"
-        },
-        {
-          "before": "page-9-spot-4-before.png",
-          "after": "page-9-spot-4-after.png"
-        },
-        {
-          "before": "page-9-spot-5-before.png",
-          "after": "page-9-spot-5-after.png"
-        },
-        {
-          "before": "page-9-spot-6-before.png",
-          "after": "page-9-spot-6-after.png"
         }
       ],
       "moreSpots": 0,
       "words": [
         {
-          "kind": "removed",
-          "text": "Deze pagina bestaat niet"
-        },
-        {
-          "kind": "removed",
-          "text": "Naar alle lessen"
-        },
-        {
-          "kind": "added",
-          "text": "Alle toetsen"
-        },
-        {
-          "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 1"
-        },
-        {
-          "kind": "added",
-          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 1"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Maak de waarheidstabel van NOT (A OR B), met een tussenkolom voor A OR B."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 2"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Vereenvoudig NOT (a OR NOT b). Noem bij elke stap de regel."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 3"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Iemand vergelijkt twee formules met drie variabelen, vult vier rijen in en vindt overal hetzelfde. \"Dus ze zijn gelijk.\" Beoordeel dat. Hoeveel rijen zijn genoeg om te bewijzen dat ze gelijk zijn, en hoeveel om te bewijzen dat ze niet gelijk zijn?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 4"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een alarm A gaat af als de knop K is ingedrukt, of als het raam open is (R = 1) terwijl er niemand thuis is. T = 1 betekent: er is iemand thuis. Schrijf de formule. Welke poorten heb je nodig? Reken A uit voor K = 0, R = 1, T = 0."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 5"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Iemand bouwt een schakeling voor getallen van vier bits met vier halve optellers. De som 0001 + 0001 gaat fout. Leg uit waarom. Waar mag wel een halve opteller staan?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 6"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Hoeveel flipflops heb je minstens nodig om elk getal van 0 tot en met 100 te kunnen bewaren? Schrijf 77 op in acht flipflops."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 7"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een programma wil weten of twee getallen gelijk zijn. De rekeneenheid kan optellen, aftrekken, AND en OR, en heeft een nul-vlag. Hoe doe je het? Laat het zien met 0110 en 0110, en met 0110 en 0111."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 8"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een instructie is 207. Welk deel is de opcode en welk deel is de operand?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 9"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A en BEWAAR n zet A in cel n. Een programma moet cel 10 en cel 11 omwisselen: LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 10"
-        },
-        {
-          "kind": "added",
-          "text": "3 punten"
-        },
-        {
-          "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A, TEL n telt die bij A op en BEWAAR n zet A in cel n. TEL #5 telt 5 bij A op en AFTREK #1 haalt 1 van A af. SPRING n gaat altijd naar cel n en SPRING0 n alleen als A nul is. Dit programma telt af. Cel 12 bevat 3 en cel 13 bevat 0."
-        },
-        {
-          "kind": "added",
-          "text": "cel instructie"
-        },
-        {
-          "kind": "added",
-          "text": "0 LAAD 12"
-        },
-        {
-          "kind": "added",
-          "text": "1 SPRING0 8"
-        },
-        {
-          "kind": "added",
-          "text": "2 AFTREK #1"
-        },
-        {
-          "kind": "added",
-          "text": "3 BEWAAR 12"
-        },
-        {
-          "kind": "added",
-          "text": "4 LAAD 13"
-        },
-        {
-          "kind": "added",
-          "text": "5 TEL #5"
-        },
-        {
-          "kind": "added",
-          "text": "6 BEWAAR 13"
-        },
-        {
-          "kind": "added",
-          "text": "7 SPRING 0"
-        },
-        {
-          "kind": "added",
-          "text": "8 STOP"
-        },
-        {
-          "kind": "added",
-          "text": "Wijs aan waar de test staat, waar het aftellen en waar het werk. Wat staat er na afloop in cel 13?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 11"
-        },
-        {
-          "kind": "added",
-          "text": "1 punt"
-        },
-        {
-          "kind": "added",
-          "text": "Waarom kregen chips sinds ongeveer 2005 meer kernen, en geen hogere klok?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 12"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Chip A heeft een instructie MAAL. Chip B heeft die niet. Vergelijk de chips: noem een voordeel en een nadeel van MAAL. Welke chip kies je voor een rookmelder, en waarom?"
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Vraag 13"
-        },
-        {
-          "kind": "added",
-          "text": "2 punten"
-        },
-        {
-          "kind": "added",
-          "text": "Een leerling bouwt eerst de schakeling, kijkt wat eruit komt en schrijft dat op als \"verwachte uitkomst\". Alle tests slagen. Leg uit waarom deze test niets bewijst."
-        },
-        {
-          "kind": "added",
-          "text": "Antwoord"
-        },
-        {
-          "kind": "added",
-          "text": "Verdeling van de punten"
-        },
-        {
-          "kind": "added",
-          "text": "R"
-        },
-        {
-          "kind": "added",
-          "text": "Reproductie: herhalen wat in de les is behandeld"
-        },
-        {
-          "kind": "added",
-          "text": "10%"
-        },
-        {
-          "kind": "added",
-          "text": "T1"
-        },
-        {
-          "kind": "added",
-          "text": "Toepassen zoals geoefend in de les"
-        },
-        {
-          "kind": "added",
-          "text": "21%"
-        },
-        {
-          "kind": "added",
-          "text": "T2"
-        },
-        {
           "kind": "added",
-          "text": "Toepassen in een nieuwe situatie"
+          "text": "Toetsen"
         },
         {
           "kind": "added",
-          "text": "41%"
+          "text": "Oefentoets 1 voor havo"
         },
         {
           "kind": "added",
-          "text": "I"
+          "text": "Oefentoets 2 voor havo"
         },
         {
           "kind": "added",
-          "text": "Inzicht: beredeneren en beoordelen"
+          "text": "Oefentoets 1 voor vwo"
         },
         {
           "kind": "added",
-          "text": "28%"
+          "text": "Oefentoets 2 voor vwo"
         }
       ],
-      "path": "/toetsen/k/vwo-1/",
+      "path": "/domein/h/",
       "options": {},
       "look": "different",
       "reason": null,
@@ -2161,22 +461,325 @@
         {
           "before": "page-10-spot-4-before.png",
           "after": "page-10-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
         },
         {
-          "before": "page-10-spot-5-before.png",
-          "after": "page-10-spot-5-after.png"
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
         },
         {
-          "before": "page-10-spot-6-before.png",
-          "after": "page-10-spot-6-after.png"
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
         },
         {
-          "before": "page-10-spot-7-before.png",
-          "after": "page-10-spot-7-after.png"
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
         },
         {
-          "before": "page-10-spot-8-before.png",
-          "after": "page-10-spot-8-after.png"
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/j/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/j/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/k/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/k/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
         }
       ],
       "moreSpots": 0,
@@ -2195,11 +798,11 @@
         },
         {
           "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 1"
+          "text": "Oefentoets Informatie 1"
         },
         {
           "kind": "added",
-          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
         },
         {
           "kind": "added",
@@ -2215,7 +818,19 @@
         },
         {
           "kind": "added",
-          "text": "Maak de waarheidstabel van NOT (A OR B), met een tussenkolom voor A OR B."
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
         },
         {
           "kind": "added",
@@ -2231,7 +846,7 @@
         },
         {
           "kind": "added",
-          "text": "Vereenvoudig NOT (a OR NOT b). Noem bij elke stap de regel."
+          "text": "Een kapper bewaart: Joost, 14 mei, 10.30 uur, wassen en knippen, 06-12345678, 28 euro. Joost is een klant. Bij welke twee dingen horen deze gegevens? Zet elk gegeven bij het goede ding."
         },
         {
           "kind": "added",
@@ -2243,11 +858,11 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Iemand vergelijkt twee formules met drie variabelen, vult vier rijen in en vindt overal hetzelfde. \"Dus ze zijn gelijk.\" Beoordeel dat. Hoeveel rijen zijn genoeg om te bewijzen dat ze gelijk zijn, en hoeveel om te bewijzen dat ze niet gelijk zijn?"
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
         },
         {
           "kind": "added",
@@ -2259,11 +874,11 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Een alarm A gaat af als de knop K is ingedrukt, of als het raam open is (R = 1) terwijl er niemand thuis is. T = 1 betekent: er is iemand thuis. Schrijf de formule. Welke poorten heb je nodig? Reken A uit voor K = 0, R = 1, T = 0."
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
         },
         {
           "kind": "added",
@@ -2279,7 +894,7 @@
         },
         {
           "kind": "added",
-          "text": "Iemand bouwt een schakeling voor getallen van vier bits met vier halve optellers. De som 0001 + 0001 gaat fout. Leg uit waarom. Waar mag wel een halve opteller staan?"
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
         },
         {
           "kind": "added",
@@ -2291,11 +906,31 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Hoeveel flipflops heb je minstens nodig om elk getal van 0 tot en met 100 te kunnen bewaren? Schrijf 77 op in acht flipflops."
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
         },
         {
           "kind": "added",
@@ -2307,11 +942,11 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Een programma wil weten of twee getallen gelijk zijn. De rekeneenheid kan optellen, aftrekken, AND en OR, en heeft een nul-vlag. Hoe doe je het? Laat het zien met 0110 en 0110, en met 0110 en 0111."
+          "text": "Een foto is 200 pixels breed en 150 pixels hoog. Elke pixel heeft drie bytes, zonder compressie. Hoeveel bytes is de foto? Wat betekenen de drie bytes?"
         },
         {
           "kind": "added",
@@ -2327,7 +962,7 @@
         },
         {
           "kind": "added",
-          "text": "Een instructie is 207. Welk deel is de opcode en welk deel is de operand?"
+          "text": "Een rij pixels wordt opgeslagen als stukken: om en om wit en zwart, altijd beginnend met wit. Wat staat er bij 3 5 1 3? En hoe schrijf je ZZZZWWWWWWZZ als stukken?"
         },
         {
           "kind": "added",
@@ -2343,7 +978,7 @@
         },
         {
           "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A en BEWAAR n zet A in cel n. Een programma moet cel 10 en cel 11 omwisselen: LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma."
+          "text": "Een zangschool bewaart alles in één tabel: per les de datum, de naam van de leerling en het telefoonnummer van de leerling. Een leerling krijgt een nieuw nummer. Leg uit wat er mis kan gaan en hoe twee tabellen dat oplossen."
         },
         {
           "kind": "added",
@@ -2355,55 +990,47 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "LAAD n zet de inhoud van cel n in A, TEL n telt die bij A op en BEWAAR n zet A in cel n. TEL #5 telt 5 bij A op en AFTREK #1 haalt 1 van A af. SPRING n gaat altijd naar cel n en SPRING0 n alleen als A nul is. Dit programma telt af. Cel 12 bevat 3 en cel 13 bevat 0."
+          "text": "bergen"
         },
         {
           "kind": "added",
-          "text": "cel instructie"
+          "text": "naam land hoogte"
         },
         {
           "kind": "added",
-          "text": "0 LAAD 12"
+          "text": "Zugspitze Duitsland 2962"
         },
         {
           "kind": "added",
-          "text": "1 SPRING0 8"
+          "text": "Eiger Zwitserland 3967"
         },
         {
           "kind": "added",
-          "text": "2 AFTREK #1"
+          "text": "Matterhorn Zwitserland 4478"
         },
         {
           "kind": "added",
-          "text": "3 BEWAAR 12"
+          "text": "Watzmann Duitsland 2713"
         },
         {
           "kind": "added",
-          "text": "4 LAAD 13"
+          "text": "SELECT naam"
         },
         {
           "kind": "added",
-          "text": "5 TEL #5"
+          "text": "FROM bergen"
         },
         {
           "kind": "added",
-          "text": "6 BEWAAR 13"
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
         },
         {
           "kind": "added",
-          "text": "7 SPRING 0"
-        },
-        {
-          "kind": "added",
-          "text": "8 STOP"
-        },
-        {
-          "kind": "added",
-          "text": "Wijs aan waar de test staat, waar het aftellen en waar het werk. Wat staat er na afloop in cel 13?"
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
         },
         {
           "kind": "added",
@@ -2415,11 +1042,11 @@
         },
         {
           "kind": "added",
-          "text": "1 punt"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Waarom kregen chips sinds ongeveer 2005 meer kernen, en geen hogere klok?"
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
         },
         {
           "kind": "added",
@@ -2431,11 +1058,11 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Chip A heeft een instructie MAAL. Chip B heeft die niet. Vergelijk de chips: noem een voordeel en een nadeel van MAAL. Welke chip kies je voor een rookmelder, en waarom?"
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
         },
         {
           "kind": "added",
@@ -2447,11 +1074,23 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "1 punt"
         },
         {
           "kind": "added",
-          "text": "Een leerling bouwt eerst de schakeling, kijkt wat eruit komt en schrijft dat op als \"verwachte uitkomst\". Alle tests slagen. Leg uit waarom deze test niets bewijst."
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "added",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "added",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "added",
+          "text": "C. XML"
         },
         {
           "kind": "added",
@@ -2483,7 +1122,7 @@
         },
         {
           "kind": "added",
-          "text": "21%"
+          "text": "40%"
         },
         {
           "kind": "added",
@@ -2495,7 +1134,7 @@
         },
         {
           "kind": "added",
-          "text": "41%"
+          "text": "30%"
         },
         {
           "kind": "added",
@@ -2507,39 +1146,49 @@
         },
         {
           "kind": "added",
-          "text": "28%"
+          "text": "20%"
         }
       ],
-      "path": "/toetsen/k/vwo-1/",
-      "options": {
-        "phone": true
-      },
+      "path": "/toetsen/c/havo-1/",
+      "options": {},
       "look": "different",
       "reason": null,
-      "before": "page-10-before.png",
-      "after": "page-10-after.png"
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
     },
     {
       "spots": [
         {
-          "before": "page-11-spot-1-before.png",
-          "after": "page-11-spot-1-after.png"
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
         },
         {
-          "before": "page-11-spot-2-before.png",
-          "after": "page-11-spot-2-after.png"
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
         },
         {
-          "before": "page-11-spot-3-before.png",
-          "after": "page-11-spot-3-after.png"
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
         },
         {
-          "before": "page-11-spot-4-before.png",
-          "after": "page-11-spot-4-after.png"
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
         },
         {
-          "before": "page-11-spot-5-before.png",
-          "after": "page-11-spot-5-after.png"
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
         }
       ],
       "moreSpots": 0,
@@ -2558,11 +1207,11 @@
         },
         {
           "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 2"
+          "text": "Oefentoets Informatie 1"
         },
         {
           "kind": "added",
-          "text": "vwo, 12 vragen, 28 punten, ongeveer 40 minuten"
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
         },
         {
           "kind": "added",
@@ -2578,15 +1227,19 @@
         },
         {
           "kind": "added",
-          "text": "In een kas gaat de sproeier aan volgens S = NOT R AND (D OR H). R betekent: het regent. D betekent: de grond is droog. H betekent: het is heet. Reken S uit, met tussenstappen:"
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
         },
         {
           "kind": "added",
-          "text": "R = 0, D = 0, H = 1"
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
         },
         {
           "kind": "added",
-          "text": "R = 1, D = 1, H = 1"
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
         },
         {
           "kind": "added",
@@ -2598,11 +1251,11 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Zijn a OR (b AND c) en (a OR b) AND c gelijk? Laat het zien met een waarheidstabel. Hoeveel rijen heeft die tabel?"
+          "text": "Een kapper bewaart: Joost, 14 mei, 10.30 uur, wassen en knippen, 06-12345678, 28 euro. Joost is een klant. Bij welke twee dingen horen deze gegevens? Zet elk gegeven bij het goede ding."
         },
         {
           "kind": "added",
@@ -2614,23 +1267,11 @@
         },
         {
           "kind": "added",
-          "text": "1 punt"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Een poort heeft twee ingangen. De uitgang is alleen 1 als beide ingangen 1 zijn. Welke poort is dit?"
-        },
-        {
-          "kind": "added",
-          "text": "A. AND"
-        },
-        {
-          "kind": "added",
-          "text": "B. OR"
-        },
-        {
-          "kind": "added",
-          "text": "C. NOT"
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
         },
         {
           "kind": "added",
@@ -2646,7 +1287,7 @@
         },
         {
           "kind": "added",
-          "text": "Uit welke twee poorten bestaat een halve opteller, en wat maakt elke poort?"
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
         },
         {
           "kind": "added",
@@ -2662,7 +1303,7 @@
         },
         {
           "kind": "added",
-          "text": "Een opteller en een flipflop bestaan allebei uit poorten. Toch onthoudt alleen de flipflop iets. Leg uit hoe dat komt."
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
         },
         {
           "kind": "added",
@@ -2678,7 +1319,27 @@
         },
         {
           "kind": "added",
-          "text": "Reken 0111 - 0010 uit zoals een rekeneenheid dat doet. Wat gebeurt er met B, wat is Oin en wat komt eruit? De overdracht uit de laatste kolom telt niet mee."
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
         },
         {
           "kind": "added",
@@ -2690,47 +1351,11 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
-        },
-        {
-          "kind": "added",
-          "text": "getal instructie wat gebeurt er"
-        },
-        {
-          "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "3nn AFTREK n A wordt A min de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "6ww LAAD #w A wordt het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "8ww AFTREK #w A wordt A min het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "Er is geen instructie die het getal in een cel verdubbelt. Schrijf een programma dat het getal in cel 10 verdubbelt en weer in cel 10 zet. Schrijf het ook als getallen."
+          "text": "Een foto is 200 pixels breed en 150 pixels hoog. Elke pixel heeft drie bytes, zonder compressie. Hoeveel bytes is de foto? Wat betekenen de drie bytes?"
         },
         {
           "kind": "added",
@@ -2746,7 +1371,7 @@
         },
         {
           "kind": "added",
-          "text": "Een programma moet x + y uitrekenen. De maker test het met x = 2 en y = 2 en krijgt 4. \"Het klopt.\" In het programma staat LAAD 10, TEL 10, BEWAAR 12. x staat in cel 10 en y in cel 11. Leg uit waarom de test de fout niet vindt. Geef een betere test."
+          "text": "Een rij pixels wordt opgeslagen als stukken: om en om wit en zwart, altijd beginnend met wit. Wat staat er bij 3 5 1 3? En hoe schrijf je ZZZZWWWWWWZZ als stukken?"
         },
         {
           "kind": "added",
@@ -2758,11 +1383,11 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "SPRING0 n betekent: als A nul is, gaat de machine naar cel n. In cel 5 staat 1009 (SPRING0 9). Welke cel voert de machine hierna uit als A = 0? En als A = 4?"
+          "text": "Een zangschool bewaart alles in één tabel: per les de datum, de naam van de leerling en het telefoonnummer van de leerling. Een leerling krijgt een nieuw nummer. Leg uit wat er mis kan gaan en hoe twee tabellen dat oplossen."
         },
         {
           "kind": "added",
@@ -2774,11 +1399,47 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Een advertentie zegt: \"Deze laptop heeft 16 kernen, dus alles gaat vier keer zo snel als op een laptop met 4 kernen.\" Beoordeel dat. Noem een taak waarbij het ongeveer klopt en een taak waarbij het niet klopt."
+          "text": "bergen"
+        },
+        {
+          "kind": "added",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "added",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "added",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "added",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "added",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "added",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "added",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
         },
         {
           "kind": "added",
@@ -2790,11 +1451,11 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Een schakeling geeft een alarm als precies één van de twee sensoren A en B 1 is. Welke tests schrijf je op voordat je gaat bouwen? Geef bij elke test de uitkomst die je verwacht."
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
         },
         {
           "kind": "added",
@@ -2810,7 +1471,35 @@
         },
         {
           "kind": "added",
-          "text": "Een processor heeft een pijplijn van drie stappen. Een genomen sprong kost 2 klokslagen extra. Een programma voert 12 instructies uit, waarvan 2 genomen sprongen. Hoeveel klokslagen kost dat met en zonder pijplijn? Waarom kost een genomen sprong extra?"
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "added",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "added",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "added",
+          "text": "C. XML"
         },
         {
           "kind": "added",
@@ -2830,7 +1519,7 @@
         },
         {
           "kind": "added",
-          "text": "11%"
+          "text": "10%"
         },
         {
           "kind": "added",
@@ -2842,7 +1531,7 @@
         },
         {
           "kind": "added",
-          "text": "21%"
+          "text": "40%"
         },
         {
           "kind": "added",
@@ -2854,7 +1543,7 @@
         },
         {
           "kind": "added",
-          "text": "43%"
+          "text": "30%"
         },
         {
           "kind": "added",
@@ -2866,49 +1555,43 @@
         },
         {
           "kind": "added",
-          "text": "25%"
+          "text": "20%"
         }
       ],
-      "path": "/toetsen/k/vwo-2/",
-      "options": {},
+      "path": "/toetsen/c/havo-1/",
+      "options": {
+        "phone": true
+      },
       "look": "different",
       "reason": null,
-      "before": "page-11-before.png",
-      "after": "page-11-after.png"
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
     },
     {
       "spots": [
         {
-          "before": "page-12-spot-1-before.png",
-          "after": "page-12-spot-1-after.png"
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
         },
         {
-          "before": "page-12-spot-2-before.png",
-          "after": "page-12-spot-2-after.png"
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
         },
         {
-          "before": "page-12-spot-3-before.png",
-          "after": "page-12-spot-3-after.png"
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
         },
         {
-          "before": "page-12-spot-4-before.png",
-          "after": "page-12-spot-4-after.png"
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
         },
         {
-          "before": "page-12-spot-5-before.png",
-          "after": "page-12-spot-5-after.png"
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
         },
         {
-          "before": "page-12-spot-6-before.png",
-          "after": "page-12-spot-6-after.png"
-        },
-        {
-          "before": "page-12-spot-7-before.png",
-          "after": "page-12-spot-7-after.png"
-        },
-        {
-          "before": "page-12-spot-8-before.png",
-          "after": "page-12-spot-8-after.png"
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
         }
       ],
       "moreSpots": 0,
@@ -2927,11 +1610,11 @@
         },
         {
           "kind": "added",
-          "text": "Oefentoets Computerarchitectuur 2"
+          "text": "Oefentoets Informatie 2"
         },
         {
           "kind": "added",
-          "text": "vwo, 12 vragen, 28 punten, ongeveer 40 minuten"
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
         },
         {
           "kind": "added",
@@ -2947,15 +1630,7 @@
         },
         {
           "kind": "added",
-          "text": "In een kas gaat de sproeier aan volgens S = NOT R AND (D OR H). R betekent: het regent. D betekent: de grond is droog. H betekent: het is heet. Reken S uit, met tussenstappen:"
-        },
-        {
-          "kind": "added",
-          "text": "R = 0, D = 0, H = 1"
-        },
-        {
-          "kind": "added",
-          "text": "R = 1, D = 1, H = 1"
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
         },
         {
           "kind": "added",
@@ -2971,7 +1646,7 @@
         },
         {
           "kind": "added",
-          "text": "Zijn a OR (b AND c) en (a OR b) AND c gelijk? Laat het zien met een waarheidstabel. Hoeveel rijen heeft die tabel?"
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
         },
         {
           "kind": "added",
@@ -2983,23 +1658,47 @@
         },
         {
           "kind": "added",
-          "text": "1 punt"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Een poort heeft twee ingangen. De uitgang is alleen 1 als beide ingangen 1 zijn. Welke poort is dit?"
+          "text": "planten = ["
         },
         {
           "kind": "added",
-          "text": "A. AND"
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
         },
         {
           "kind": "added",
-          "text": "B. OR"
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
         },
         {
           "kind": "added",
-          "text": "C. NOT"
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "added",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "added",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
         },
         {
           "kind": "added",
@@ -3015,7 +1714,7 @@
         },
         {
           "kind": "added",
-          "text": "Uit welke twee poorten bestaat een halve opteller, en wat maakt elke poort?"
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
         },
         {
           "kind": "added",
@@ -3027,11 +1726,11 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "3 punten"
         },
         {
           "kind": "added",
-          "text": "Een opteller en een flipflop bestaan allebei uit poorten. Toch onthoudt alleen de flipflop iets. Leg uit hoe dat komt."
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt."
         },
         {
           "kind": "added",
@@ -3047,7 +1746,7 @@
         },
         {
           "kind": "added",
-          "text": "Reken 0111 - 0010 uit zoals een rekeneenheid dat doet. Wat gebeurt er met B, wat is Oin en wat komt eruit? De overdracht uit de laatste kolom telt niet mee."
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
         },
         {
           "kind": "added",
@@ -3063,43 +1762,15 @@
         },
         {
           "kind": "added",
-          "text": "Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is STOP, nn is een celnummer en ww is een getal."
+          "text": "Een byte is geschreven in twee-complement."
         },
         {
           "kind": "added",
-          "text": "getal instructie wat gebeurt er"
+          "text": "Welk getal is 11111011?"
         },
         {
           "kind": "added",
-          "text": "1nn LAAD n A wordt de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "2nn TEL n A wordt A plus de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "3nn AFTREK n A wordt A min de inhoud van cel n"
-        },
-        {
-          "kind": "added",
-          "text": "4nn BEWAAR n cel n krijgt de inhoud van A"
-        },
-        {
-          "kind": "added",
-          "text": "6ww LAAD #w A wordt het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "7ww TEL #w A wordt A plus het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "8ww AFTREK #w A wordt A min het getal w"
-        },
-        {
-          "kind": "added",
-          "text": "Er is geen instructie die het getal in een cel verdubbelt. Schrijf een programma dat het getal in cel 10 verdubbelt en weer in cel 10 zet. Schrijf het ook als getallen."
+          "text": "Schrijf −9 als byte. Laat je stappen zien."
         },
         {
           "kind": "added",
@@ -3115,7 +1786,7 @@
         },
         {
           "kind": "added",
-          "text": "Een programma moet x + y uitrekenen. De maker test het met x = 2 en y = 2 en krijgt 4. \"Het klopt.\" In het programma staat LAAD 10, TEL 10, BEWAAR 12. x staat in cel 10 en y in cel 11. Leg uit waarom de test de fout niet vindt. Geef een betere test."
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
         },
         {
           "kind": "added",
@@ -3127,11 +1798,11 @@
         },
         {
           "kind": "added",
-          "text": "2 punten"
+          "text": "1 punt"
         },
         {
           "kind": "added",
-          "text": "SPRING0 n betekent: als A nul is, gaat de machine naar cel n. In cel 5 staat 1009 (SPRING0 9). Welke cel voert de machine hierna uit als A = 0? En als A = 4?"
+          "text": "Wat is een primaire sleutel?"
         },
         {
           "kind": "added",
@@ -3147,7 +1818,7 @@
         },
         {
           "kind": "added",
-          "text": "Een advertentie zegt: \"Deze laptop heeft 16 kernen, dus alles gaat vier keer zo snel als op een laptop met 4 kernen.\" Beoordeel dat. Noem een taak waarbij het ongeveer klopt en een taak waarbij het niet klopt."
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
         },
         {
           "kind": "added",
@@ -3163,7 +1834,7 @@
         },
         {
           "kind": "added",
-          "text": "Een schakeling geeft een alarm als precies één van de twee sensoren A en B 1 is. Welke tests schrijf je op voordat je gaat bouwen? Geef bij elke test de uitkomst die je verwacht."
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
         },
         {
           "kind": "added",
@@ -3175,11 +1846,27 @@
         },
         {
           "kind": "added",
-          "text": "3 punten"
+          "text": "2 punten"
         },
         {
           "kind": "added",
-          "text": "Een processor heeft een pijplijn van drie stappen. Een genomen sprong kost 2 klokslagen extra. Een programma voert 12 instructies uit, waarvan 2 genomen sprongen. Hoeveel klokslagen kost dat met en zonder pijplijn? Waarom kost een genomen sprong extra?"
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
         },
         {
           "kind": "added",
@@ -3199,7 +1886,7 @@
         },
         {
           "kind": "added",
-          "text": "11%"
+          "text": "10%"
         },
         {
           "kind": "added",
@@ -3211,7 +1898,7 @@
         },
         {
           "kind": "added",
-          "text": "21%"
+          "text": "40%"
         },
         {
           "kind": "added",
@@ -3223,7 +1910,7 @@
         },
         {
           "kind": "added",
-          "text": "43%"
+          "text": "30%"
         },
         {
           "kind": "added",
@@ -3235,115 +1922,386 @@
         },
         {
           "kind": "added",
-          "text": "25%"
+          "text": "20%"
         }
       ],
-      "path": "/toetsen/k/vwo-2/",
+      "path": "/toetsen/c/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "planten = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "added",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "added",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een byte is geschreven in twee-complement."
+        },
+        {
+          "kind": "added",
+          "text": "Welk getal is 11111011?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf −9 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een primaire sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/c/havo-2/",
       "options": {
         "phone": true
       },
       "look": "different",
       "reason": null,
-      "before": "page-12-before.png",
-      "after": "page-12-after.png"
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/toetsen/maken/",
-      "options": {},
-      "look": "unchecked",
-      "reason": "It looks different on every visit, so it could not be compared.",
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/toetsen/maken/",
-      "options": {
-        "phone": true
-      },
-      "look": "unchecked",
-      "reason": "It looks different on every visit, so it could not be compared.",
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/",
-      "options": {},
-      "look": "same",
-      "reason": null,
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/",
-      "options": {
-        "dark": true
-      },
-      "look": "same",
-      "reason": null,
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/",
-      "options": {
-        "phone": true
-      },
-      "look": "same",
-      "reason": null,
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/domein/s/",
-      "options": {},
-      "look": "same",
-      "reason": null,
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/domein/s/",
-      "options": {
-        "dark": true
-      },
-      "look": "same",
-      "reason": null,
-      "before": null,
-      "after": null
-    },
-    {
-      "spots": [],
-      "moreSpots": 0,
-      "words": [],
-      "path": "/domein/s/",
-      "options": {
-        "phone": true
-      },
-      "look": "same",
-      "reason": null,
-      "before": null,
-      "after": null
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
     }
   ]
 }
