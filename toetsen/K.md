@@ -14,12 +14,12 @@ In een kas gaat de sproeier aan volgens `S = NOT R AND (D OR H)`. R betekent: he
 
 ## K1.1-2 (T1, havo en vwo)
 
-Maak de waarheidstabel van `NOT (A OR B)`, met een tussenkolom voor `A OR B`.
+Maak de waarheidstabel van `NOT A OR B`, met een tussenkolom voor `NOT A`.
 
 ### Antwoord
 
-- (1) Tussenkolom voor (0,0), (0,1), (1,0), (1,1): 0, 1, 1, 1.
-- (1) Uitkomst: 1, 0, 0, 0.
+- (1) Tussenkolom voor (0,0), (0,1), (1,0), (1,1): 1, 1, 0, 0.
+- (1) Uitkomst: 1, 1, 0, 1.
 
 ## K1.1-3 (R, havo en vwo)
 
@@ -30,14 +30,24 @@ Wanneer is de uitkomst 1 bij AND, bij OR en bij NOT?
 - (1) Twee goed.
 - (1) Alle drie goed: bij AND als beide 1 zijn, bij OR als minstens één van beide 1 is, bij NOT als de invoer 0 is.
 
-## K1.2-1 (T1, havo en vwo)
+## K1.1-4 (T2, havo en vwo)
 
-Vereenvoudig `NOT (a OR NOT b)`. Noem bij elke stap de regel.
+Op een bord staat: "Gratis voor leden of studenten onder de 18." L betekent: je bent lid. S betekent: je bent student. J betekent: je bent onder de 18. Je kunt de zin op twee manieren lezen. Schrijf bij elke manier een formule. Beschrijf daarna één persoon die bij de ene formule gratis naar binnen mag en bij de andere niet.
 
 ### Antwoord
 
-- (1) De Morgan: `NOT a AND NOT NOT b`.
-- (1) Dubbele ontkenning: `NOT a AND b`.
+- (1) `L OR (S AND J)`: "onder de 18" hoort alleen bij studenten. Zonder haakjes is ook goed, want AND gaat voor OR.
+- (1) `(L OR S) AND J`: "onder de 18" hoort bij allebei.
+- (1) Een lid van 18 of ouder: bij de eerste formule 1, bij de tweede 0.
+
+## K1.2-1 (T1, havo en vwo)
+
+Vereenvoudig `NOT (NOT a OR NOT b)`. Noem bij elke stap de regel.
+
+### Antwoord
+
+- (1) De Morgan: `NOT NOT a AND NOT NOT b`.
+- (1) Dubbele ontkenning, twee keer: `a AND b`.
 
 ## K1.2-2 (T2, havo en vwo)
 
@@ -60,12 +70,12 @@ Iemand vergelijkt twee formules met drie variabelen, vult vier rijen in en vindt
 
 ## K2.1-1 (T1, havo en vwo)
 
-Een lamp L brandt volgens `L = (A AND B) OR NOT C`. Welke poorten heb je nodig, en welke draden gaan naar de laatste poort? Reken ook L uit voor A = 1, B = 0 en C = 0.
+Een lamp L brandt volgens `L = (A OR B) AND NOT C`. Welke poorten heb je nodig, en welke draden gaan naar de laatste poort? Reken ook L uit voor A = 1, B = 0 en C = 0.
 
 ### Antwoord
 
-- (1) Een AND, een NOT en een OR. Naar de OR gaan de uitgang van de AND en die van de NOT.
-- (1) AND geeft 0 en NOT geeft 1, dus L = 1.
+- (1) Een OR, een NOT en een AND. Naar de AND gaan de uitgang van de OR en die van de NOT.
+- (1) OR geeft 1 en NOT geeft 1, dus L = 1.
 
 ## K2.1-2 (T2, havo en vwo)
 
@@ -130,11 +140,11 @@ Een flipflop heeft S (instellen) en R (wissen). In het begin is Q = 0. De stande
 
 ## K2.3-2 (T1, havo en vwo)
 
-Hoeveel flipflops heb je minstens nodig om elk getal van 0 tot en met 100 te kunnen bewaren? Schrijf 77 op in acht flipflops.
+Hoeveel flipflops heb je minstens nodig om elk getal van 0 tot en met 50 te kunnen bewaren? Schrijf 77 op in acht flipflops.
 
 ### Antwoord
 
-- (1) 7, want 2 tot de macht 7 is 128 en 2 tot de macht 6 is maar 64.
+- (1) 6, want 2 tot de macht 6 is 64 en 2 tot de macht 5 is maar 32.
 - (1) `01001101`
 
 ## K2.3-3 (I, havo en vwo)
@@ -155,15 +165,15 @@ Reken 0101 + 0011 uit met vier volledige optellers. Schrijf per kolom, van recht
 - (1) Van rechts naar links: som 0 en overdracht 1, som 0 en overdracht 1, som 0 en overdracht 1, som 1 en overdracht 0.
 - (1) De uitkomst is 1000 en de nul-vlag is 0.
 
-## K2.4-2 (T2, havo en vwo)
+## K2.4-2 (T1, havo en vwo)
 
-Reken 0111 - 0010 uit zoals een rekeneenheid dat doet. Wat gebeurt er met B, wat is Oin en wat komt eruit? De overdracht uit de laatste kolom telt niet mee.
+Reken 0110 - 0001 uit zoals een rekeneenheid dat doet. Wat gebeurt er met B, wat is Oin en wat komt eruit? De overdracht uit de laatste kolom telt niet mee.
 
 ### Antwoord
 
-- (1) B wordt omgedraaid: 1101.
+- (1) B wordt omgedraaid: 1110.
 - (1) Oin is 1.
-- (1) 0111 + 1101 + 1 geeft 0101, en dat is 5.
+- (1) 0110 + 1110 + 1 geeft 0101, en dat is 5.
 
 ## K2.4-3 (T2, havo en vwo)
 
@@ -189,12 +199,12 @@ Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is `STOP
 | 7ww | `TEL #w` | A wordt A plus het getal w |
 | 8ww | `AFTREK #w` | A wordt A min het getal w |
 
-Wat betekenen 112, 803 en 415 in woorden? Schrijf `TEL 14` als getal.
+Wat betekenen 112, 804 en 415 in woorden? Schrijf `TEL 17` als getal.
 
 ### Antwoord
 
-- (1) `LAAD 12`, `AFTREK #3` en `BEWAAR 15`.
-- (1) 214
+- (1) `LAAD 12`, `AFTREK #4` en `BEWAAR 15`.
+- (1) 217
 
 ## K3.1-2 (T1, havo en vwo)
 
@@ -245,7 +255,7 @@ Een instructie is 207. Welk deel is de opcode en welk deel is de operand?
 - (1) De opcode is 2.
 - (1) De operand is 07.
 
-## K3.2-1 (T2, havo en vwo)
+## K3.2-1 (T1, havo en vwo)
 
 Een machine heeft één rekenvakje, A, en deze instructies. Het getal 0 is `STOP`, nn is een celnummer en ww is een getal.
 
@@ -269,13 +279,13 @@ In cel 10 staat x en in cel 11 staat y. Schrijf een programma dat 2 · x - y + 3
 
 ## K3.2-2 (T2, havo en vwo)
 
-`LAAD n` zet de inhoud van cel n in A en `BEWAAR n` zet A in cel n. Een programma moet cel 10 en cel 11 omwisselen: `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`. Cel 10 bevat 8 en cel 11 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma.
+`LAAD n` zet de inhoud van cel n in A en `BEWAAR n` zet A in cel n. Een programma moet cel 14 en cel 15 omwisselen: `LAAD 14`, `BEWAAR 15`, `LAAD 15`, `BEWAAR 14`. Cel 14 bevat 8 en cel 15 bevat 3. Wat staat er na afloop in beide cellen? Verbeter het programma.
 
 ### Antwoord
 
-- (1) In allebei staat 3: de 8 is overschreven voordat die bewaard was.
-- (1) Eerst een van de twee in een tijdelijke cel zetten, bijvoorbeeld `LAAD 10`, `BEWAAR 13`.
-- (1) Dan `LAAD 11`, `BEWAAR 10`, `LAAD 13`, `BEWAAR 11`.
+- (1) In allebei staat 8: de 3 is overschreven voordat die bewaard was.
+- (1) Eerst een van de twee in een tijdelijke cel zetten, bijvoorbeeld `LAAD 15`, `BEWAAR 13`.
+- (1) Dan `LAAD 14`, `BEWAAR 15`, `LAAD 13`, `BEWAAR 14`.
 
 ## K3.2-3 (T1, havo en vwo)
 
@@ -297,14 +307,14 @@ Een programma moet x + y uitrekenen. De maker test het met x = 2 en y = 2 en kri
 
 ## K3.3-1 (T1, vwo)
 
-`SPRING0 n` betekent: als A nul is, gaat de machine naar cel n. In cel 5 staat 1009 (`SPRING0 9`). Welke cel voert de machine hierna uit als A = 0? En als A = 4?
+`SPRING0 n` betekent: als A nul is, gaat de machine naar cel n. In cel 6 staat 1011 (`SPRING0 11`). Welke cel voert de machine hierna uit als A = 0? En als A = 4?
 
 ### Antwoord
 
-- (1) A = 0: cel 9.
-- (1) A = 4: cel 6.
+- (1) A = 0: cel 11.
+- (1) A = 4: cel 7.
 
-## K3.3-2 (T2, vwo)
+## K3.3-2 (T1, vwo)
 
 `LAAD n` zet de inhoud van cel n in A, `TEL n` telt die bij A op en `BEWAAR n` zet A in cel n. `TEL #5` telt 5 bij A op en `AFTREK #1` haalt 1 van A af. `SPRING n` gaat altijd naar cel n en `SPRING0 n` alleen als A nul is. Dit programma telt af. Cel 12 bevat 3 en cel 13 bevat 0.
 
@@ -335,7 +345,7 @@ Kies een chip voor een fitnesshorloge dat een week op één lading werkt, en voo
 ### Antwoord
 
 - (1) Horloge: weinig kernen en een lage klok, want de batterij is de grens.
-- (1) Computer: veel kernen, want losse foto's kun je verdelen.
+- (1) Computer: veel kernen, want losse foto's kun je verdelen. De klok mag hoger dan bij het horloge, want er is stroom genoeg.
 - (1) Warmte: hoe hoger de klok, hoe warmer de chip.
 
 ## K4.1-2 (R, havo en vwo)
@@ -383,7 +393,7 @@ Een leerling bouwt eerst de schakeling, kijkt wat eruit komt en schrijft dat op 
 - (1) De verwachte uitkomst komt uit de schakeling zelf, dus de test slaagt altijd, ook als er een fout in zit.
 - (1) De verwachte uitkomst moet je vooraf zelf uitrekenen, uit de opdracht.
 
-## K4.3-1 (T2, vwo)
+## K4.3-1 (T1, vwo)
 
 Een processor heeft een pijplijn van drie stappen. Een genomen sprong kost 2 klokslagen extra. Een programma voert 12 instructies uit, waarvan 2 genomen sprongen. Hoeveel klokslagen kost dat met en zonder pijplijn? Waarom kost een genomen sprong extra?
 

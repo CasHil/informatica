@@ -9,7 +9,7 @@ Een handdroger blaast warme lucht zodra je je handen eronder houdt. Wat is de se
 - (1) Sensor: het onderdeel dat de handen merkt. Actuator: de blazer (de motor of het verwarmingselement).
 - (1) De microcontroller.
 
-## M1.1-2 (T2, havo en vwo)
+## M1.1-2 (T1, havo en vwo)
 
 Schrijf een programma voor de micro:bit. Zolang knop A is ingedrukt, staat er een hartje op het display. Anders is het display leeg.
 
@@ -41,12 +41,12 @@ Is dit op een micro:bit een sensor of een actuator: knop A, het display, de lich
 
 ## M1.2-1 (T1, havo en vwo)
 
-Een vochtsensor in een plantenbak geeft een waarde van 0 tot en met 1023. Reken 256 om naar een percentage, afgerond op een geheel getal. Schrijf ook de regel Python op.
+Een vochtsensor in een plantenbak geeft een waarde van 0 tot en met 1023. Reken 614 om naar een percentage, afgerond op een geheel getal. Schrijf ook de regel Python op.
 
 ### Antwoord
 
-- (1) 256 · 100 / 1023 = ongeveer 25 procent.
-- (1) `procent = waarde * 100 / 1023`
+- (1) 614 · 100 / 1023 = ongeveer 60 procent.
+- (1) `procent = round(waarde * 100 / 1023)`. Zonder `round` is ook goed.
 
 ## M1.2-2 (T1, havo en vwo)
 
@@ -75,31 +75,31 @@ Een deur heeft een schakelaar die alleen "open" of "dicht" kan melden. Een licht
 
 ## M1.2-4 (I, havo en vwo)
 
-Een buitenlamp gaat aan als het licht onder 100 komt, en uit als het licht 100 of hoger is. Rond zonsondergang schommelt de waarde tussen 98 en 103 en knippert de lamp. Leg uit hoe dat komt. Bedenk een verbetering.
+Een ventilator gaat aan als een temperatuursensor boven 400 komt, en uit als de waarde 400 of lager is. De waarde schommelt tussen 397 en 404, en de ventilator gaat steeds aan en uit. Leg uit hoe dat komt. Bedenk een verbetering.
 
 ### Antwoord
 
 - (1) Door ruis gaat de waarde steeds over de drempel heen en weer terug.
-- (1) Bijvoorbeeld twee drempels: aan onder 90 en uit boven 110. Ook goed: het gemiddelde van meer metingen nemen.
+- (1) Bijvoorbeeld twee drempels: aan boven 410 en uit onder 390. Ook goed: het gemiddelde van meer metingen nemen.
 
 ## M1.3-1 (T1, havo en vwo)
 
-Een lampje op pin 1 moet op 25 procent branden. Welk getal geef je aan `write_analog`? Schrijf de berekening op. Hoeveel procent van de tijd staat de pin dan uit?
+Een lampje op pin 1 moet op 35 procent branden. Welk getal geef je aan `write_analog`? Schrijf de berekening op. Hoeveel procent van de tijd staat de pin dan uit?
 
 ### Antwoord
 
-- (1) 25 · 1023 / 100 = 255,75, dus 255 of 256.
-- (1) 75 procent.
+- (1) 35 · 1023 / 100 = 358,05, dus 358.
+- (1) 65 procent.
 
 ## M1.3-2 (T2, havo en vwo)
 
-Een lampje moet feller branden als het in de kamer donkerder wordt. `display.read_light_level()` geeft 0 (donker) tot en met 255 (licht). Schrijf de regel die de waarde voor `write_analog` uitrekent. Welke waarde komt eruit bij licht 0 en bij licht 255?
+Een verwarming moet harder werken als het kouder wordt. De variabele `warmte` gaat van 0 (koud) tot en met 100 (warm). Schrijf de regel die de waarde voor `write_analog` uitrekent, van 0 tot en met 1023. Welke waarde komt eruit bij warmte 0 en bij warmte 100?
 
 ### Antwoord
 
-- (1) Het bereik omrekenen: keer 1023 en gedeeld door 255.
-- (1) Omdraaien, bijvoorbeeld `waarde = 1023 - licht * 1023 // 255`.
-- (1) Bij 0 komt er 1023 uit, en bij 255 komt er 0 uit.
+- (1) Het bereik omrekenen: keer 1023 en gedeeld door 100.
+- (1) Omdraaien, bijvoorbeeld `waarde = 1023 - warmte * 1023 // 100`.
+- (1) Bij 0 komt er 1023 uit, en bij 100 komt er 0 uit.
 
 ## M1.3-3 (I, havo en vwo)
 
@@ -178,9 +178,9 @@ Een lamp heeft de toestanden UIT en AAN. Met knop A wissel je tussen de twee toe
 
 - (1) Een variabele die onthoudt waar het systeem is, bijvoorbeeld `toestand = "UIT"` voor de lus.
 - (1) `if toestand == "UIT":` met daarbinnen `if button_a.was_pressed(): toestand = "AAN"`.
-- (1) `elif toestand == "AAN":` met daarbinnen de weg terug naar `"UIT"`.
+- (1) `elif toestand == "AAN":` met daarbinnen de weg terug naar `"UIT"`. Ook goed: één `if button_a.was_pressed():` met daarbinnen de keuze tussen de twee toestanden.
 
-**Veelgemaakte fout.** Twee losse `if`'s in plaats van `elif`: dan kan de lamp in één ronde aan en meteen weer uit gaan.
+**Veelgemaakte fout.** `is_pressed()` in plaats van `was_pressed()`: dan wisselt de lamp in elke ronde zolang de knop is ingedrukt.
 
 ## M2.1-3 (R, havo en vwo)
 
@@ -227,7 +227,7 @@ Een aquarium wordt warm gehouden. Een thermometer meet het water, een programma 
 
 - (1) Sensor: de thermometer. Actuator: de verwarming.
 - (1) Regelaar: het programma, met als doel 25 graden. Proces: het water in het aquarium.
-- (1) De verwarming kan alleen aan of uit, en schakelt pas om als het water al onder of boven het doel is.
+- (1) De verwarming reageert traag: na het uitzetten wordt het water nog even warmer, na het aanzetten koelt het nog even af. Ook goed: de verwarming kan alleen aan of uit, en schakelt pas om als het water al onder of boven het doel is.
 
 ## M2.2-3 (I, havo en vwo)
 
@@ -268,7 +268,7 @@ Een noodstop moet een machine binnen 400 ms stilzetten. Het afremmen duurt 150 m
 
 ## M2.3-3 (T1, havo en vwo)
 
-Vul de lege plekken in. Het programma print elke 2000 ms `piep`, zonder de lus stil te zetten.
+Vul de lege plekken in. Het programma print elke 800 ms `piep`, zonder de lus stil te zetten.
 
 ```python
 laatste = running_time()
@@ -280,7 +280,7 @@ while True:
 
 ### Antwoord
 
-- (1) `2000`
+- (1) `800`
 - (1) `running_time()`
 
 ## M2.3-4 (I, havo en vwo)
@@ -346,7 +346,7 @@ Een kachel gaat aan onder de 18 graden. Een leerling test met 10 graden: de kach
 
 ### Antwoord
 
-- (1) 18 graden: de kachel blijft uit.
+- (1) 18 graden: de kachel blijft uit. Ook goed: 17,9 graden, de kachel gaat aan.
 - (1) Bijvoorbeeld -300 graden, of een losse sensor.
 
 ## M2.6-1 (I, havo en vwo)
@@ -355,9 +355,9 @@ Een automatische plantenbewatering werkte gisteren de hele les goed. In het vers
 
 ### Antwoord
 
-- (1) Op een andere dag zijn het licht, de temperatuur en de grond anders.
-- (1) Een proef op een andere dag of met andere grond.
-- (1) Een proef met een storing, bijvoorbeeld een losse sensor of een leeg reservoir.
+- (1) Op een andere dag zijn het licht, de temperatuur en de grond anders. Ook goed: er kan iets stukgaan.
+- (1) Eén goede proef, bijvoorbeeld op een andere dag of met andere grond.
+- (1) Nog een goede proef, bijvoorbeeld met een losse sensor of een leeg reservoir.
 
 ## M2.6-2 (R, havo en vwo)
 
@@ -367,7 +367,7 @@ Wanneer noem je een besturing robuust?
 
 - (1) Als de eisen ook gehaald worden op een andere dag en bij een storing.
 
-## M2.7-1 (T2, vwo)
+## M2.7-1 (T1, vwo)
 
 Een proportionele regelaar verwarmt een kas. Het doel is 25 graden en KP is 10 procent per graad. Het vermogen blijft tussen 0 en 100 procent. Bereken het vermogen bij 22, bij 12 en bij 27 graden.
 
@@ -394,5 +394,5 @@ Een lus kijkt met `is_pressed()` naar knop A, zet een lampje om en doet dan `sle
 ### Antwoord
 
 - (1) De druk wordt gemist, want tijdens `sleep` kijkt niemand naar de knop.
-- (1) Een eigen `laatste`-variabele voor elke taak, met `running_time()`.
-- (1) Elke taak heeft een eigen `if` met een eigen periode, 500 en 20, en er is geen lange `sleep` meer.
+- (1) Een `laatste`-variabele voor de lamp, met `running_time()` en een `if` met 500.
+- (1) De knop wordt elke 20 ms bekeken: met `sleep(20)` in de lus, of met een eigen `laatste`-variabele en een `if` met 20. Er is geen lange `sleep` meer.

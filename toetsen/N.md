@@ -28,7 +28,7 @@ Een zwembad heeft een app om banen te reserveren. De beheerpagina heeft als wach
 - (1) Kwetsbaarheid: het wachtwoord is makkelijk te raden.
 - (1) Bedreiging: iemand logt in en verandert of wist reserveringen van anderen.
 
-## N1.1-3 (I, havo en vwo)
+## N1.1-3 (T1, havo en vwo)
 
 Je ziet dat de site van je sportclub ledennummers in het adres zet. Je vermoedt dat je de gegevens van anderen ziet als je het nummer verandert. Een vriend zegt: "Probeer het even, dan weet je het zeker." Beoordeel dat. Wat doe je wel?
 
@@ -51,21 +51,21 @@ Is dit een kwetsbaarheid of een bedreiging?
 
 ## N1.2-1 (T1, havo en vwo)
 
-Een systeem is 99 procent van de tijd beschikbaar. Hoeveel uur per jaar ligt het eruit? En hoeveel uur bij 99,9 procent? Een jaar heeft 8760 uur.
+Een systeem is 98 procent van de tijd beschikbaar. Hoeveel uur per jaar ligt het eruit? En hoeveel uur bij 99,5 procent? Een jaar heeft 8760 uur.
 
 ### Antwoord
 
-- (1) 0,01 · 8760 = 87,6 uur.
-- (1) 0,001 · 8760 = 8,76 uur.
+- (1) 0,02 · 8760 = 175,2 uur.
+- (1) 0,005 · 8760 = 43,8 uur.
 
 ## N1.2-2 (T2, havo en vwo)
 
-Een huisarts laat iedereen na één minuut opnieuw inloggen in het dossier van patiënten. Welke eigenschap gaat omhoog en welke kan omlaag? Leg allebei uit. Bedenk een verandering die het nadeel kleiner maakt.
+Een meldkamer van de brandweer laat iedereen na één minuut opnieuw inloggen in het systeem met meldingen. Welke eigenschap gaat omhoog en welke kan omlaag? Leg allebei uit. Bedenk een verandering die het nadeel kleiner maakt.
 
 ### Antwoord
 
 - (1) Vertrouwelijk gaat omhoog: niemand kan meekijken op een scherm dat openstaat.
-- (1) Beschikbaar kan omlaag: bij spoed duurt het langer voor het dossier open is.
+- (1) Beschikbaar kan omlaag: bij spoed duurt het langer voor de melding open is.
 - (1) Bijvoorbeeld inloggen met een pasje, of pas na tien minuten.
 
 ## N1.2-3 (R, havo en vwo)
@@ -80,8 +80,8 @@ Welke drie eigenschappen van gegevens wil je beveiligen? Zeg bij elk kort wat he
 ## N1.3-1 (T1, havo en vwo)
 
 ```python
-aantal = int(input("Hoeveel broodjes? "))
-print("Te betalen:", aantal * 3)
+uren = int(input("Hoeveel uur huur je de fiets? "))
+print("Te betalen:", uren * 3)
 ```
 
 Geef een invoer die het programma laat stoppen met een foutmelding. Geef ook een invoer die een raar bedrag geeft. Welke eigenschap wordt bij elk geraakt?
@@ -93,13 +93,13 @@ Geef een invoer die het programma laat stoppen met een foutmelding. Geef ook een
 
 ## N1.3-2 (T2, havo en vwo)
 
-Een programma vraagt hoeveel tickets iemand wil. Per persoon mogen het er 1 tot en met 4 zijn. Ga ervan uit dat `aantal` een heel getal is. Schrijf een controle in Python. Geef een gewone, een ongeldige en twee randwaarden om mee te testen.
+Een programma vraagt hoeveel tickets iemand wil. Per persoon mogen het er 1 tot en met 8 zijn. Ga ervan uit dat `aantal` een heel getal is. Schrijf een controle in Python. Geef een gewone, een ongeldige en twee randwaarden om mee te testen.
 
 ### Antwoord
 
-- (1) Bijvoorbeeld `if aantal < 1 or aantal > 4: print("Dat kan niet")`.
+- (1) Bijvoorbeeld `if aantal < 1 or aantal > 8: print("Dat kan niet")`.
 - (1) Gewoon: bijvoorbeeld 2. Ongeldig: bijvoorbeeld -3 of 100.
-- (1) Rand: twee van 0, 1, 4 en 5.
+- (1) Rand: twee van 0, 1, 8 en 9.
 
 ## N1.3-3 (I, havo en vwo)
 
@@ -112,14 +112,14 @@ Een maker controleert in de app of een bedrag klopt, maar op de server niet. "Ee
 
 ## N1.4-1 (T1, havo en vwo)
 
-De kans dat één medewerker op een nepmail klikt is 2 procent. Er werken 50 mensen. Hoe groot is de kans dat minstens één van hen klikt? Rond af op hele procenten.
+De kans dat één medewerker op een nepmail klikt is 3 procent. Er werken 40 mensen. Hoe groot is de kans dat minstens één van hen klikt? Rond af op hele procenten.
 
 ### Antwoord
 
-- (1) 1 - 0,98 tot de macht 50
-- (1) Ongeveer 64 procent.
+- (1) 1 - 0,97 tot de macht 40
+- (1) Ongeveer 70 procent.
 
-**Veelgemaakte fout.** 50 · 2 = 100 procent. Kansen mag je hier niet optellen.
+**Veelgemaakte fout.** 40 · 3 = 120 procent. Kansen mag je hier niet optellen.
 
 ## N1.4-2 (T1, havo en vwo)
 
@@ -135,7 +135,7 @@ Is dit misleiding, een vergissing of een omweg?
 
 ## N1.4-3 (I, havo en vwo)
 
-Verpleegkundigen plakken het wachtwoord op het scherm, want ze moeten het dertig keer per dag intypen. De directeur wil een strengere regel en een boete. Beoordeel dat plan. Geef een maatregel die beter past.
+Verpleegkundigen plakken het wachtwoord op het scherm, want ze moeten het dertig keer per dag intypen. De directeur wil een strengere regel en een boete. Beoordeel dat plan en zeg wat mensen door de boete gaan doen. Geef een maatregel die beter past.
 
 ### Antwoord
 
@@ -185,30 +185,30 @@ Verkleinen, vermijden, overdragen of accepteren?
 
 ## N1.6-1 (T2, vwo)
 
-In je eigen oefenkluis kan een probe zo vaak raden als die wil. Je verandert de code: na 5 foute pogingen gaat de kluis op slot. Hoe bewijs je dat het gat dicht is en dat er niets anders kapotging? Noem een nadeel van deze oplossing.
+In je eigen testwinkel kan een probe kortingscodes blijven raden. Je verandert de code: na 5 foute codes kan die klant geen code meer invullen. Hoe bewijs je dat het gat dicht is en dat er niets anders kapotging? Noem een nadeel van deze oplossing.
 
 ### Antwoord
 
 - (1) Dezelfde probe opnieuw draaien: die moet na 5 pogingen stoppen.
 - (1) Alle gewone tests opnieuw draaien: die moeten nog slagen.
-- (1) Een nadeel, bijvoorbeeld: iemand kan de echte eigenaar buitensluiten door expres 5 keer fout te raden.
+- (1) Een nadeel, bijvoorbeeld: een klant die zich 5 keer vertypt, kan ook zijn goede code niet meer gebruiken.
 
 ## N1.6-2 (T1, vwo)
 
-Een inlogscherm zegt bij een onbekende naam `naam bestaat niet` en bij een fout wachtwoord `wachtwoord fout`. Wat verraadt dit scherm? Schrijf een betere melding op.
+Op de pagina 'wachtwoord vergeten' vul je een mailadres in. Bij een onbekend adres staat er `dit adres heeft geen account`, bij een bekend adres `we sturen je een mail`. Wat verraadt dit scherm? Schrijf een betere melding op.
 
 ### Antwoord
 
-- (1) Welke namen bestaan.
-- (1) Eén melding voor allebei, bijvoorbeeld `naam of wachtwoord fout`.
+- (1) Welke mailadressen een account hebben.
+- (1) Eén melding voor allebei, bijvoorbeeld `als dit adres een account heeft, sturen we een mail`.
 
 ## N2.1-1 (T1, havo en vwo)
 
-Versleutel `KAT` met het sleutelwoord `BED`. De letter A schuift 0 plekken, B schuift 1 plek, enzovoort. Hoe krijgt de ontvanger het woord terug?
+Versleutel `HOK` met het sleutelwoord `DEF`. De letter A schuift 0 plekken, B schuift 1 plek, enzovoort. Hoe krijgt de ontvanger het woord terug?
 
 ### Antwoord
 
-- (1) K + 1 = L, A + 4 = E en T + 3 = W, dus `LEW`.
+- (1) H + 3 = K, O + 4 = S en K + 5 = P, dus `KSP`.
 - (1) Elke letter evenveel plekken terugschuiven, met hetzelfde sleutelwoord.
 
 ## N2.1-2 (I, havo en vwo)
@@ -243,13 +243,13 @@ Een groep van 15 mensen wil onderling geheime berichten sturen. Hoeveel gedeelde
 
 ## N2.2-2 (T2, havo en vwo)
 
-Je wilt een film van 4 GB geheim sturen naar iemand die je nog nooit hebt ontmoet. Kies een gedeelde sleutel, een sleutelpaar of hybride. Leg uit hoe het gaat en noem een grens.
+Je wilt een map van 3 GB met bouwtekeningen geheim sturen naar een architect die je nog nooit hebt ontmoet. Kies een gedeelde sleutel, een sleutelpaar of hybride. Leg uit hoe het gaat en noem een grens.
 
 ### Antwoord
 
 - (1) Hybride.
-- (1) Je stuurt met het open slot van de ander een nieuwe gedeelde sleutel. Daarmee versleutel je de film, want dat gaat snel.
-- (1) Een grens, bijvoorbeeld: je moet zeker weten dat het open slot echt van die ander is.
+- (1) Je stuurt met het open slot van de ander een nieuwe gedeelde sleutel. Daarmee versleutel je de map, want dat gaat snel.
+- (1) Een grens, bijvoorbeeld: je moet zeker weten dat het open slot echt van de architect is.
 
 ## N2.2-3 (R, havo en vwo)
 
@@ -261,12 +261,21 @@ Welke van de twee sleutels van een sleutelpaar mag iedereen hebben? Wie heeft de
 
 ## N2.2-4 (T1, havo en vwo)
 
-In een bedrijf werken 20 mensen. Elk tweetal heeft een eigen gedeelde sleutel. Er komt één collega bij. Hoeveel sleutels waren er, en hoeveel nieuwe zijn er nodig?
+In een bedrijf werken 18 mensen. Elk tweetal heeft een eigen gedeelde sleutel. Er komt één collega bij. Hoeveel sleutels waren er, en hoeveel nieuwe zijn er nodig?
 
 ### Antwoord
 
-- (1) 20 · 19 / 2 = 190
-- (1) 20, een voor elke oude collega.
+- (1) 18 · 17 / 2 = 153
+- (1) 18, een voor elke oude collega.
+
+## N2.2-5 (I, havo en vwo)
+
+Een club van 40 leden wil onderling geheime berichten sturen. Iemand zegt: "We geven iedereen hetzelfde sleutelpaar. Dan hebben we er één nodig in plaats van 40." Beoordeel dat. Wat gebeurt er als een lid de club verlaat?
+
+### Antwoord
+
+- (1) Geen goed idee: iedereen heeft dan dezelfde private sleutel, dus elk lid kan elk bericht lezen, ook een bericht voor één ander lid.
+- (1) Wie weggaat, heeft de private sleutel nog en kan blijven meelezen, tot iedereen een nieuwe krijgt.
 
 ## N2.3-1 (T2, havo en vwo)
 
@@ -322,7 +331,7 @@ Een school maakt al drie jaar elke nacht een back-up. Niemand heeft ooit geprobe
 ### Antwoord
 
 - (1) Dat is niet zeker: de back-up kan kapot zijn, of niemand weet hoe terugzetten moet.
-- (1) Een draaiboek maken en het terugzetten elk jaar oefenen.
+- (1) Het terugzetten regelmatig oefenen, bijvoorbeeld elk jaar. Een draaiboek erbij is ook goed, maar niet nodig.
 
 ## N2.5-1 (T2, havo en vwo)
 
@@ -343,15 +352,15 @@ Een risico heeft kans 3 en gevolg 3. Na een maatregel is de kans 1 en het gevolg
 - (1) 9 en 3.
 - (1) Het restrisico.
 
-## N2.6-1 (T2, vwo)
+## N2.6-1 (T1, vwo)
 
-Neem p = 3, q = 11 en e = 7. Bereken n en phi. Laat zien dat d = 3 klopt. Versleutel m = 4.
+Neem p = 3, q = 17 en e = 3. Bereken n en phi. Laat zien dat d = 11 klopt. Versleutel m = 5.
 
 ### Antwoord
 
-- (1) n = 33 en phi = 2 · 10 = 20.
-- (1) 7 · 3 = 21 en 21 % 20 = 1.
-- (1) 4 tot de macht 7 is 16384, en 16384 % 33 = 16.
+- (1) n = 51 en phi = 2 · 16 = 32.
+- (1) 3 · 11 = 33 en 33 % 32 = 1.
+- (1) 5 tot de macht 3 is 125, en 125 % 51 = 23.
 
 ## N2.6-2 (T2, vwo)
 
