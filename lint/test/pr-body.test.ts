@@ -50,8 +50,8 @@ test("a criterion with a page and known steps passes", () => {
 
 test("a criterion needs a page, steps and a path starting with a slash", () => {
   const steps = '   - Then see "Work"';
-  assert.match(criteriaProblems(criterion(steps, "Given work")).join(), /should be a path on the site/);
-  assert.match(criteriaProblems("## Criteria\n\n1. **No page**\n   - Then see \"x\"\n").join(), /No "Page:" line/);
+  assert.match(criteriaProblems(criterion(steps, "Given work")).join(), /should be a path in the app/);
+  assert.match(criteriaProblems("## Criteria\n\n1. **No page**\n   - Then see \"x\"\n").join(), /No "Given" line/);
   assert.match(criteriaProblems(criterion("")).join(), /No steps/);
 });
 
@@ -66,7 +66,7 @@ test("steps are checked: unknown verb, missing quotes, bad wait, unknown page op
 test("more than three criteria means split, unless allowed", () => {
   const four = [1, 2, 3, 4].map((n) => `${n}. **c${n}**\n   Given /\n   - Then see "x"\n`).join("\n");
   assert.match(criteriaProblems(`## Criteria\n\n${four}`).join(), /4 criteria/);
-  assert.deepEqual(criteriaProblems(`## Criteria\n\n${four}\n<!-- proof: allow-more -->\n`), []);
+  assert.deepEqual(criteriaProblems(`## Criteria\n\n${four}\n<!-- doubletake: allow-more -->\n`), []);
 });
 
 test("an empty Criteria section is a problem", () => {
