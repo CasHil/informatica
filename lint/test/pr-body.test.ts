@@ -72,3 +72,19 @@ test("more than three criteria means split, unless allowed", () => {
 test("an empty Criteria section is a problem", () => {
   assert.match(criteriaProblems("## Criteria\n\n").join(), /has no numbered criteria/);
 });
+
+const VISIBLE = criterion('   - Then see "Menu"');
+const looked = (line: string, criteria = VISIBLE) =>
+  problems(body("Phone menu.", criteria).replace("ok", line), { criteria: true });
+
+test("a change visitors see needs a look that calls it ready", () => {
+  const refused = ["ok", "**Fresh eyes:** looks good", "**Fresh eyes:** not ready: the menu opens late on a phone.", "**Fresh eyes:** ready.",
+    "**Fresh eyes:** ready. <what was looked at, what it found, what changed>"];
+  assert.deepEqual(refused.map((line) => looked(line).filter((problem) => problem.includes("called it ready yet")).length), refused.map(() => 1));
+});
+
+test("a filled look passes, also with a < in it, and a change nobody sees needs none", () => {
+  assert.deepEqual(looked("**Fresh eyes:** ready. Opened the menu on a phone, nothing found."), []);
+  assert.deepEqual(looked("**Fresh eyes:** ready. Looked at widths <400px, found nothing to change."), []);
+  assert.deepEqual(looked("ok", "## Criteria\n\nNone: only tests.\n\n"), []);
+});
