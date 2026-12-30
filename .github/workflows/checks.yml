@@ -51,7 +51,7 @@ jobs:
       # Every lesson has its deck, lesson plan, worksheet and answers, the lesson plan
       # follows the lesson model, and no word comes before the lesson that explains it.
       - name: Lessons
-        run: python3 scripts/check_lessen.py
+        run: npm run lessen
 
       # Oxlint and jscpd: a file may never gain findings over lint/baseline.json.
       - name: Lint ratchet
@@ -67,8 +67,8 @@ jobs:
         env:
           CHROMIUM_PATH: /usr/bin/google-chrome
         run: |
-          node --test "test/**/*.test.{mjs,ts,mts}"
-          (cd lint && node --test "test/**/*.test.{mjs,ts,mts}")
+          npm test
+          pnpm --dir lint test
 
       - name: Scan for secrets
         env:

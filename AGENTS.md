@@ -57,7 +57,8 @@ npm install                              # once
 npm run les -- B1.3                      # dev server for one lesson
 npm run bouw -- B1.3                     # static site in dist/B1.3/
 npm run pdf -- B1.3                      # PDF in dist/B1.3.pdf
-npm run check                            # structure check
+npm run check                            # before every push: lessons, lint and tests, as in CI (needs pnpm)
+npm run lessen                           # only the structure of the lessons
 node scripts/kiek.mjs B1.3               # screenshot every slide (click 0 and last click) into dist/shots/B1.3/, report errors
 ```
 

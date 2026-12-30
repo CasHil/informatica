@@ -5,6 +5,7 @@
   "description": "Oxlint and jscpd ratchet for the code in tooling/projects (blog, informatica). See README.md.",
   "scripts": {
     "ratchet": "node ratchet.mjs",
+    "test": "node --test \"test/**/*.test.{mjs,ts,mts}\"",
     "mutate": "node mutate.mjs"
   },
   "devDependencies": {
