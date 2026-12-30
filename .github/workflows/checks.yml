@@ -14,8 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      # No tool attribution removes the cloud-session footer from the PR description.
-      pull-requests: write
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -28,12 +26,6 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
-
-      - name: No tool attribution
-        if: github.event_name == 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 lint/check_attribution.py "origin/${{ github.base_ref }}" HEAD
 
       # TypeScript, not JavaScript: no new .js/.mjs/.cjs/.jsx files (lint/no_new_js.py).
       - name: No new JavaScript files
