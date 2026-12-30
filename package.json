@@ -7,7 +7,8 @@
     "les": "node scripts/les.mjs dev",
     "bouw": "node scripts/les.mjs build",
     "pdf": "node scripts/les.mjs export",
-    "check": "python3 scripts/check_lessen.py",
+    "check": "npm run lessen && pnpm --dir lint install --frozen-lockfile && pnpm --dir lint run ratchet && npm test && pnpm --dir lint test",
+    "lessen": "python3 scripts/check_lessen.py",
     "test": "node --test \"test/**/*.test.{mjs,ts,mts}\"",
     "site": "node scripts/site.mjs",
     "publiceer": "node scripts/publiceer.mjs"
