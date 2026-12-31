@@ -57,9 +57,9 @@ const stappen = [
 <!--
 ONTDEKKEN (0:03 tot 0:09). Werkblad opdracht 1. Eerst voorspellen, dan kijken.
 Klik 0: de tabel leerlingen. Zeg: "Straks licht er iets op. Dat is het antwoord op een vraag. Jullie bedenken de vraag."
-Klik 1: de gele cellen. In tweetallen 2 minuten: schrijf de vraag in gewone woorden. Laat twee of drie vragen horen. Goed: "Voornaam en klas van de leerlingen uit Zeist."
+Klik 1: de blauwe cellen. In tweetallen 2 minuten: schrijf de vraag in gewone woorden. Laat twee of drie vragen horen. Goed: "Voornaam en klas van de leerlingen uit Zeist."
 Klik 2: de kolommen alleen. Klik 3: de rijen alleen. Vraag: "Waaruit bestaat de vraag? Hoeveel delen heeft ze?" Twee: welke kolommen, welke rijen.
-De klas let op welke cellen geel zijn. Een leerling verklaart waarom de vraag uit twee delen bestaat.
+De klas let op welke cellen blauw zijn. Een leerling verklaart waarom de vraag uit twee delen bestaat.
 Noem nog geen SELECT of WHERE. Vraag die helpt: "Wat staat er in de vraag over kolommen, en wat over rijen?"
 -->
 
@@ -199,7 +199,7 @@ clicks: 3
 <script setup lang="ts">
 import { cijfers } from './schooldata'
 const stappen = [
-  { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], zeg: 'Hoeveel rijen worden geel? Tel eerst zelf.' },
+  { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], zeg: 'Hoeveel rijen worden blauw? Tel eerst zelf.' },
   { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], rij: [6, 11, 16, 23], zeg: 'Een getal staat zonder aanhalingstekens. Hier: 4 rijen.' },
   { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer >= 8'], regel: [2], rij: [2, 3, 4, 10, 14, 15, 21, 22], zeg: '8 of hoger: 8 rijen. Ook <= en > bestaan.' },
   { sql: ['SELECT *', 'FROM cijfers', 'WHERE vak_id <> 1'], regel: [2], rij: [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 17, 22, 23], zeg: '<> betekent: is niet gelijk aan. 14 rijen.' },
@@ -210,10 +210,10 @@ const stappen = [
 
 <!--
 UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: de voorwaarde mag ook een getal vergelijken, met = < > <= >= en <>.
-Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel?" Voorspel eerst in tweetallen. Klik 1: de gele rijen. Klik 2: "8 of hoger." Klik 3: "<> is: niet gelijk aan." (SQLite begrijpt ook !=.)
+Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel?" Voorspel eerst in tweetallen. Klik 1: de blauwe rijen. Klik 2: "8 of hoger." Klik 3: "<> is: niet gelijk aan." (SQLite begrijpt ook !=.)
 Regel om op te schrijven: tekst tussen enkele aanhalingstekens, getallen zonder. Vraag: "Waarom 'Zeist' met aanhalingstekens en 5.5 zonder?" Tekst is geen getal.
 De tabel cijfers heeft vijf kolommen; hier zie je er drie (leerling_id en datum vallen weg om ruimte te maken). De cijfers hebben een punt als decimaalteken, geen komma.
-De klas let op de gele rijen. Een leerling verklaart waarom een getal geen aanhalingstekens krijgt.
+De klas let op de blauwe rijen. Een leerling verklaart waarom een getal geen aanhalingstekens krijgt.
 CONTROLE 3 op het wisbordje: "Hoeveel rijen geeft WHERE cijfer > 9?" (1 rij: cijfer 11 met 9.5; wie 3 schrijft, telt de twee negens mee.)
 Niet erbij: AND, OR, NOT, LIKE, BETWEEN.
 -->
@@ -239,8 +239,8 @@ const stappen = [
 
 <!--
 UITLEG stap 4 (0:20 tot 0:23). Eén nieuw idee: AND voegt een voorwaarde toe; de rij moet aan beide voldoen.
-Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als erbij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
-De klas let op welke rij uit de gele groep verdwijnt. Een leerling verklaart waarom Fenna afvalt.
+Klik 0: de blauwe rijen van Zeist. Voorspel: "Welke van de drie valt af als erbij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
+De klas let op welke rij uit de blauwe groep verdwijnt. Een leerling verklaart waarom Fenna afvalt.
 Zeg: "Een AND erbij geeft nooit meer rijen."
 Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 5).
 -->

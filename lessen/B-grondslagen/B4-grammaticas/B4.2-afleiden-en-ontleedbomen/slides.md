@@ -216,10 +216,10 @@ clicks: 8
 
 <!--
 Vóór klik 1: "Stel, je vervangt steeds het meest rechtse hoofdletterwoord. Krijg je dan een andere boom?" Na klik 8: nee, de stappen staan in een andere volgorde, de boom is dezelfde.
-UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinderen onder één knoop. Klik per stap; de gele knoop is de plek die net is vervangen.
+UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinderen onder één knoop. Klik per stap; de blauwe knoop is de plek die net is vervangen.
 Per klik zeg ik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
-Voor elke klik voorspelt de klas welke knoop opengaat. Ze letten op wat er onder de gele knoop komt te hangen, en een leerling verklaart waarom de boom na klik 8 het woord geeft.
+Voor elke klik voorspelt de klas welke knoop opengaat. Ze letten op wat er onder de blauwe knoop komt te hangen, en een leerling verklaart waarom de boom na klik 8 het woord geeft.
 Verbinding: dezelfde acht stappen als op slide 8, nu als boom (van afleiding naar boom).
 Dan de vraag: "Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
 Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad (een terminal). Nieuw ten opzichte van B2.3: een knoop heeft hier drie kinderen, en hun volgorde is de volgorde van het woord.

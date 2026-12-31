@@ -34,7 +34,7 @@
       "Links staan alle 8 combinaties van p, q en r, met W voor waar en O voor onwaar. De kolommen voor de twee lezingen zijn nog leeg.",
       "Lezing A is (p én q) of r: de deur gaat open als pas en lesuur kloppen, of als het alarm afgaat. Dat is waar in 5 van de 8 rijen. Een alarm is altijd genoeg.",
       "Lezing B is p én (q of r): de pas moet altijd geldig zijn, en daarbij moet het lesuur zijn of het alarm afgaan. Dat is waar in maar 3 van de 8 rijen.",
-      "De gele rijen laten zien waar de lezingen verschillen: 2 van de 8. In allebei is de pas ongeldig (p onwaar) en gaat het alarm af (r waar). A zegt dan open, B zegt dicht."
+      "De blauwe rijen laten zien waar de lezingen verschillen: 2 van de 8. In allebei is de pas ongeldig (p onwaar) en gaat het alarm af (r waar). A zegt dan open, B zegt dicht."
     ]
   },
   {
@@ -42,7 +42,7 @@
     "dia": 12,
     "slug": "als-dan-implicatie",
     "titel": "Als-dan (implicatie)",
-    "intro": "Wanneer breek je een belofte? De belofte is: als het regent, neem ik een paraplu mee. Klik op **Start** en kijk welke rij geel wordt.",
+    "intro": "Wanneer breek je een belofte? De belofte is: als het regent, neem ik een paraplu mee. Klik op **Start** en kijk welke rij blauw wordt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: in hoeveel van de vier rijen breek je je belofte? Klik daarna.",
@@ -68,7 +68,7 @@
       "Vier rijen: het regent of niet (p), ik heb een paraplu of niet (q). W is waar, O is onwaar. De kolommen zijn nog leeg.",
       "De kolom p → q: waar in 3 rijen en onwaar in 1. Onwaar betekent: de belofte is gebroken.",
       "De kolom ¬p ∨ q (niet p, of q) heeft in elke rij dezelfde waarde als p → q. \"Als p, dan q\" betekent dus hetzelfde als \"niet p, of q\".",
-      "De gele rij is de enige waarin de belofte breekt: het regent (p waar) en ik heb geen paraplu (q onwaar). Regent het niet, dan beloofde je niets en is er niets gebroken."
+      "De blauwe rij is de enige waarin de belofte breekt: het regent (p waar) en ik heb geen paraplu (q onwaar). Regent het niet, dan beloofde je niets en is er niets gebroken."
     ]
   },
   {
@@ -76,14 +76,14 @@
     "dia": 15,
     "slug": "een-eis-als-formule",
     "titel": "Een eis als formule",
-    "intro": "Wanneer gaat de bankfunctie de fout in? De eis: een geblokkeerde pas mag nooit geld opnemen (g → ¬m). Klik op **Start** en zoek de gele rij.",
+    "intro": "Wanneer gaat de bankfunctie de fout in? De eis: een geblokkeerde pas mag nooit geld opnemen (g → ¬m). Klik op **Start** en zoek de blauwe rij.",
     "opdrachten": [
       {
         "vraag": "Klik tot de kolom g → ¬m verschijnt. In hoeveel rijen is de eis onwaar?",
         "antwoord": "In één rij: g waar en m waar. Een geblokkeerde pas, en toch geeft de functie True."
       },
       {
-        "vraag": "Welke invoer van de functie hoort bij die gele rij?",
+        "vraag": "Welke invoer van de functie hoort bij die blauwe rij?",
         "antwoord": "Een geblokkeerde pas waarbij de functie toch True geeft. Heet de functie `def mag_opnemen(saldo, bedrag, geblokkeerd): return bedrag <= saldo or not geblokkeerd`, dan geeft `mag_opnemen(50, 20, True)` True. Dat is een fout in het programma."
       },
       {
@@ -102,7 +102,7 @@
       "Vier rijen: de pas is geblokkeerd of niet (g), de functie geeft True of niet (m). W is waar, O is onwaar. De kolommen zijn nog leeg.",
       "De kolom ¬m (niet m) is waar als de functie False geeft. Dat is zo in de rijen waar m onwaar is.",
       "De kolom g → ¬m is de eis. Hij is waar in 3 rijen en onwaar in 1.",
-      "De gele rij breekt de eis: g waar en m waar, dus een geblokkeerde pas waarbij de functie toch True geeft. Zo'n invoer is een fout in het programma."
+      "De blauwe rij breekt de eis: g waar en m waar, dus een geblokkeerde pas waarbij de functie toch True geeft. Zo'n invoer is een fout in het programma."
     ]
   }
 ]

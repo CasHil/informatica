@@ -3,7 +3,7 @@
     "component": "KantineDoelen",
     "slug": "gegevens-en-doelen",
     "titel": "Gegevens en doelen",
-    "intro": "Wat doet ieder van deze vier met dezelfde rijen? Klik op **Start** en daarna op **Volgende**: de rijen die iemand nodig heeft, worden geel.",
+    "intro": "Wat doet ieder van deze vier met dezelfde rijen? Klik op **Start** en daarna op **Volgende**: de rijen die iemand nodig heeft, worden blauw.",
     "begrippen": [
       {
         "term": "Bewaren",

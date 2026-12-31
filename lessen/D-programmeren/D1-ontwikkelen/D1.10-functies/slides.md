@@ -202,7 +202,7 @@ Klik 9: "Dezelfde regels als net, voor de tweede keer."
 Klik 10: "Het blok is weer klaar."
 Klik 11: "Terug naar de bladwijzer, die nu bij regel 8 ligt. Het programma is klaar."
 Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?"
-De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
+De blauwe regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
 Vanaf klik 8 noemt de klas de regelnummers voordat ik klik. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok klaar, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
 CONTROLE 3, wisbordje: "Roept refrein zonder haakjes de functie aan, ja of nee?" (nee: zonder haakjes gebeurt er niets).

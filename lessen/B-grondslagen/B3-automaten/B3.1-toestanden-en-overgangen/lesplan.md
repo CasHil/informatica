@@ -71,7 +71,7 @@ Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken z
 2. Ronde 2 (slide 5): nu mag er maar één woord op het bordje, dat je mag wegvegen. Lees voor: munt, munt, duw, munt, duw, duw, munt, duw, munt, munt, munt, duw. Antwoord: dicht.
 3. Vraag: "Wat had je echt nodig om te onthouden?" Alleen of het hek open of dicht is.
 
-**Slide 6, 2 minuten.** Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 5, in een andere vorm.
+**Slide 6, 2 minuten.** Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de blauwe cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 5, in een andere vorm.
 
 **Slide 15, 4 minuten: dezelfde toestand, dezelfde toekomst.** Vraag: "Maak twee heel verschillende rijen die allebei in half eindigen", bijvoorbeeld B B A A en A. Voer ze in met **Opnieuw** ertussen. De klas voorspelt wat een B daarna doet: beide keren open. Een leerling verklaart waarom het niet uitmaakt hoe de kluis in half kwam.
 
@@ -143,7 +143,7 @@ Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Havo heeft geen huiswerk. Wi
 
 Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin de volgende les dan met een goed antwoord van een leerling en de kluis-demo van slide 15. Is vraag 2 onder de 80%, reken de rij van het rolluik dan samen uit.
 
-**Slide 19, 1 minuut.** Vooruitblik: volgende les tekenen en lezen we het plaatje met de gele cirkel zelf.
+**Slide 19, 1 minuut.** Vooruitblik: volgende les tekenen en lezen we het plaatje met de blauwe cirkel zelf.
 
 ## Differentiatie havo/vwo
 

@@ -3,7 +3,7 @@
     "component": "Gewichtenkaart",
     "slug": "gewichten-leren-op-een-raster",
     "titel": "Gewichten leren op een raster",
-    "intro": "Welke vakjes verraden of het een T of een L is? Het model leert van zes tekeningen: blauw trekt naar T, geel naar L. Klik op **Start** en volg de getallen.",
+    "intro": "Welke vakjes verraden of het een T of een L is? Het model leert van zes tekeningen: zwart trekt naar T, blauw naar L. Klik op **Start** en volg de getallen.",
     "begrippen": [
       {
         "term": "Gewicht",
@@ -20,10 +20,10 @@
     ],
     "onderschriften": [
       "Het begin: alle 25 gewichten zijn 0, de vakjes zijn leeg. Het model heeft 3 van de 6 tekeningen goed, dat is gokken. De gemiddelde fout is 0,50.",
-      "Na 1 ronde zijn alle zes tekeningen goed, maar de gewichten zijn nog klein (rond 0,1). De bovenste rij en de stam worden blauw, de linkerkolom en onderste rij geel. De fout is 0,29: het model kiest goed, maar niet zeker.",
+      "Na 1 ronde zijn alle zes tekeningen goed, maar de gewichten zijn nog klein (rond 0,1). De bovenste rij en de stam worden zwart, de linkerkolom en onderste rij blauw. De fout is 0,29: het model kiest goed, maar niet zeker.",
       "Na 3 rondes is de fout 0,14. De gewichten zijn ongeveer twee keer zo groot als na 1 ronde en de kleuren worden sterker.",
-      "Na 10 rondes is de fout 0,05. Het patroon is al goed te zien: de bovenste rij en de stam blauw, de linkerkolom en onderste rij geel.",
-      "Na 200 rondes is de fout 0,00. De bovenste rij en de stam hebben gewicht rond 0,8 (blauw), de linkerkolom en onderste rij rond −0,9 (geel). De vakjes rechts in het midden blijven 0: die zijn in beide letters leeg, dus ze helpen niet."
+      "Na 10 rondes is de fout 0,05. Het patroon is al goed te zien: de bovenste rij en de stam zwart, de linkerkolom en onderste rij blauw.",
+      "Na 200 rondes is de fout 0,00. De bovenste rij en de stam hebben gewicht rond 0,8 (zwart), de linkerkolom en onderste rij rond −0,9 (blauw). De vakjes rechts in het midden blijven 0: die zijn in beide letters leeg, dus ze helpen niet."
     ],
     "opdrachten": [
       {
@@ -35,8 +35,8 @@
         "antwoord": "Na 1 ronde is de gemiddelde fout nog 0,29: het model kiest goed, maar niet zeker. Na 200 rondes is de fout 0,00."
       },
       {
-        "vraag": "Klik naar het eind (200 rondes). Welke vakjes zijn sterk blauw en welke sterk geel?",
-        "antwoord": "De bovenste rij en de stam van de T zijn blauw (rond 0,8), de linkerkolom en de onderste rij zijn geel (rond −0,9). Dat klopt met de letters: een T heeft een balk bovenaan, een L een balk onderaan en een stam links."
+        "vraag": "Klik naar het eind (200 rondes). Welke vakjes zijn sterk zwart en welke sterk blauw?",
+        "antwoord": "De bovenste rij en de stam van de T zijn zwart (rond 0,8), de linkerkolom en de onderste rij zijn blauw (rond −0,9). Dat klopt met de letters: een T heeft een balk bovenaan, een L een balk onderaan en een stam links."
       },
       {
         "vraag": "De vakjes rechts in het midden zijn bijna 0 (wit). Waarom?",

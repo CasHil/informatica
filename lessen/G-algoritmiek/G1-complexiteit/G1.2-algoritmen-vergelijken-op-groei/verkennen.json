@@ -106,10 +106,10 @@
         "uitleg": "Een sorteermethode die de rij steeds in tweeën deelt en de stukken op volgorde weer samenvoegt. Voor n getallen kost dat ongeveer n · log₂ n vergelijkingen."
       }
     ],
-    "intro": "Hoeveel getallen sorteer je in één seconde? A is selection sort, B is merge sort; de gele lijn is 10⁹ stappen. Klik op **Start** en kijk of de balk over de lijn gaat.",
+    "intro": "Hoeveel getallen sorteer je in één seconde? A is selection sort, B is merge sort; de blauwe lijn is 10⁹ stappen. Klik op **Start** en kijk of de balk over de lijn gaat.",
     "stappen": 7,
     "onderschriften": [
-      "Twee sorteermethoden, nog geen proeven. De gele lijn is 1 seconde: 10⁹ stappen. Elk streepje op de as is 10 keer zoveel.",
+      "Twee sorteermethoden, nog geen proeven. De blauwe lijn is 1 seconde: 10⁹ stappen. Elk streepje op de as is 10 keer zoveel.",
       "A, selection sort, met 10 000 getallen: 49 995 000 stappen, ongeveer 50 miljoen. Dat past ruim in een seconde.",
       "A met 100 000 getallen: bijna 5 miljard stappen. Dat is meer dan 10⁹, dus het past niet in één seconde.",
       "A met 44 000 getallen: 967 978 000 stappen. Net onder de lijn, dus het past nog. Dit is ongeveer de grens van selection sort.",

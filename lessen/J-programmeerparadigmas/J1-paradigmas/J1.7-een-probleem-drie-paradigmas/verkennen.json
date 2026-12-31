@@ -74,7 +74,7 @@
     "intro": "Hoe weet je dat je niets stuk maakt? Links staat de code, rechts drie tests. Klik op **Start** en kijk na elke stap naar de tests.",
     "onderschriften": [
       "De functie telt met een lus hoeveel cijfers 5,5 of hoger zijn. Rechts staan drie tests, alle drie goed.",
-      "Je haalt de voorwaarde uit de lus in een eigen functie is_voldoende. De nieuwe regels zijn geel. Alle drie de tests blijven goed: alleen de vorm is anders.",
+      "Je haalt de voorwaarde uit de lus in een eigen functie is_voldoende. De nieuwe regels zijn blauw. Alle drie de tests blijven goed: alleen de vorm is anders.",
       "Nu vervang je de lus door filter, maar er staat > in plaats van >=. De test met [4, 5.5, 8] faalt: de functie geeft 1 in plaats van 2, want 5,5 is niet groter dan 5,5.",
       "Je zet >= terug. Alle drie de tests zijn weer goed: de functie gebruikt nu filter en doet nog steeds hetzelfde."
     ],

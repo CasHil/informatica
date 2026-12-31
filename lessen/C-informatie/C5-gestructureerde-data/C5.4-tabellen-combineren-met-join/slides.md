@@ -71,8 +71,8 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst een leerling laten zeggen hoe hij zocht, dan klikken. Eén klik per rij van cijfers.
-Voor elke klik: "Wie is de partner van deze rij in leerlingen? En in vakken?" De klas voorspelt en wijst, ik klik, de gele rijen laten het zien.
-Zeg waarop de klas let: de gele rijen delen dezelfde sleutelwaarde. Na elke klik verklaart een leerling waarom juist die rij geel is.
+Voor elke klik: "Wie is de partner van deze rij in leerlingen? En in vakken?" De klas voorspelt en wijst, ik klik, de blauwe rijen laten het zien.
+Zeg waarop de klas let: de blauwe rijen delen dezelfde sleutelwaarde. Na elke klik verklaart een leerling waarom juist die rij blauw is.
 Klik 1: leerling_id 3 is Daan, vak_id 1 is Wiskunde. Klik 2: Milan, Wiskunde. Klik 3: Ravi, Engels. Klik 4: Ravi, Informatica.
 Benoem dat Ravi twee keer in het resultaat staat, omdat hij twee onvoldoendes heeft. Dat is geen fout: er is één resultaatrij per cijfer.
 -->
@@ -127,8 +127,8 @@ UITLEG stap 1 en VOORDOEN (0:12 tot 0:17). Eén nieuw idee: JOIN ... ON. Eén kl
 Bij aankomst (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
 Klik 1 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
 Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden." Ik zeg erbij dat de volgorde aan de twee kanten van = niet uitmaakt.
-Ik loop de query regel voor regel na en zeg de waarden hardop: leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan. Wie afhaakt, ziet eerst de gele rijen van slide 4 terug.
-Verbinding: de gele rijen van slide 4 en de ON-regel zijn twee weergaven van hetzelfde zoeken.
+Ik loop de query regel voor regel na en zeg de waarden hardop: leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan. Wie afhaakt, ziet eerst de blauwe rijen van slide 4 terug.
+Verbinding: de blauwe rijen van slide 4 en de ON-regel zijn twee weergaven van hetzelfde zoeken.
 Klik 3 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
 Klik 4 (regel 5): "WHERE doet wat het al deed: alleen de onvoldoendes."
 Nog niet: de tweede JOIN (volgende stap) en wat er gebeurt met rijen zonder partner.
@@ -152,9 +152,9 @@ JOIN leerlingen
 <!--
 CONTROLE 1 (0:17 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: B. De verwijzing in cijfers is gelijk aan de primaire sleutel in leerlingen.
-Wie A of C kiest, laat de sleutels los en vergelijkt kolommen die niets met elkaar te maken hebben. Terug naar de gele rijen van slide 4: "Waarmee zocht je Daan?"
+Wie A of C kiest, laat de sleutels los en vergelijkt kolommen die niets met elkaar te maken hebben. Terug naar de blauwe rijen van slide 4: "Waarmee zocht je Daan?"
 Wie D kiest, pakt twee sleutels van verschillende dingen: cijfer_id is het nummer van het cijfer, niet van de leerling. Vraag: "Welk nummer zegt wie het cijfer haalde?"
-Minder dan 80% goed: slide 4 nog eens, nu met de vraag "welke twee kolommen hebben dezelfde waarde in de gele rijen?"
+Minder dan 80% goed: slide 4 nog eens, nu met de vraag "welke twee kolommen hebben dezelfde waarde in de blauwe rijen?"
 CONTROLE 1b en 1c op het wisbordje: "Is WHERE cijfers.cijfer < 5.5 de regel die zegt welke rijen bij elkaar horen, ja of nee?" Goed: nee, dat is WHERE en dat kiest rijen; de koppelregel staat na ON. Wie ja zegt, verwart WHERE met ON. Dan: "Verandert een JOIN de tabel cijfers, ja of nee?" Goed: nee, het resultaat is een antwoord en geen nieuwe tabel.
 -->
 

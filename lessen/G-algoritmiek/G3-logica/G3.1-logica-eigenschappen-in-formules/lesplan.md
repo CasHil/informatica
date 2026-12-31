@@ -75,7 +75,7 @@ Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 
 **Slide 4, 3 minuten.** De regel "De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat", met vier situaties. In tweetallen beslissen ze per situatie open of dicht. Zeg niets over haakjes; bij situatie 3 (pas ongeldig, geen lesuur, alarm aan) verschillen de antwoorden.
 
-**Slide 5, 3 minuten.** De tabel met lezing A en B. Laat eerst voorspellen: "In hoeveel van de acht rijen verschillen ze?" (twee). Klik 3 maakt die rijen geel; vraag welke lezing je bij brand wilt.
+**Slide 5, 3 minuten.** De tabel met lezing A en B. Laat eerst voorspellen: "In hoeveel van de acht rijen verschillen ze?" (twee). Klik 3 maakt die rijen blauw; vraag welke lezing je bij brand wilt.
 
 **Slide 6, 1 minuut.** De ontdekking in één zin. Een leerling zegt hem na.
 
@@ -88,7 +88,7 @@ Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 - Rij 3 en 4 (droog): je beloofde alleen iets voor regen, dus je breekt niets.
 - Slide 12: → lees je als "als p, dan q". Er is één onwaar in de kolom, en p → q is hetzelfde als ¬p ∨ q.
 
-**Slide 14 tot en met 16, 6 minuten.** De eis "een geblokkeerde pas mag nooit geld opnemen" wordt g → ¬m. Op slide 15 wordt de rij die de eis breekt geel: g waar, m waar. Op slide 16 voorspelt de klas wat `mag_opnemen` geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8.
+**Slide 14 tot en met 16, 6 minuten.** De eis "een geblokkeerde pas mag nooit geld opnemen" wordt g → ¬m. Op slide 15 wordt de rij die de eis breekt blauw: g waar, m waar. Op slide 16 voorspelt de klas wat `mag_opnemen` geeft; alleen de test uit de blauwe rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8.
 
 ## Voordoen (hardop denken)
 
@@ -182,7 +182,7 @@ Eindterm G3 is voor havo en vwo gelijk, dus de leerdoelen ook. Alleen het zelfst
 | --- | --- | --- | --- | --- |
 | p → q is onwaar als p onwaar is (het geval "p onwaar" telt niet mee) | B bij controle 2 | Slide 11 tot en met 13: de belofte, en de klas voorspelt per rij | De belofte: droog weer breekt niets (slide 12) | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding: leerlingen en volwassenen vinden het moeilijk dat een implicatie het geval met onware aanleiding meetelt |
 | "p alleen als q" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) | d → r bij controle 6 | Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen | "Moet de lift rijden als de deur dicht is? Dat zegt de zin niet." | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig |
-| Een paar voorbeelden nalopen bewijst dat het klopt | "Ik heb drie tests gedaan, dus het is goed" | Slide 16: de klas voorspelt eerst wat `mag_opnemen` geeft | Slide 16: alleen de test uit de gele rij vond de fout | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
+| Een paar voorbeelden nalopen bewijst dat het klopt | "Ik heb drie tests gedaan, dus het is goed" | Slide 16: de klas voorspelt eerst wat `mag_opnemen` geeft | Slide 16: alleen de test uit de blauwe rij vond de fout | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
 
 ## Materiaal
 

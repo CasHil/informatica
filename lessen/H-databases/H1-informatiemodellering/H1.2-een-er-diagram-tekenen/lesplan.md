@@ -68,7 +68,7 @@ Vraag daarna, uit C5.1 (tabellen en sleutels): "Wat is één rij in de tabel `le
 
 **Slide 3, 4 minuten.** Werkblad opdracht 1: zes leden, drie keer Sam, twee keer met alles hetzelfde. Zeg niets over sleutels; luister wie een combinatie probeert en wie een nummer bedenkt.
 
-**Slide 4, 4 minuten.** De test op het scherm. Laat eerst voorspellen: werkt de naam, naam met geboortejaar, alle drie? Klik 1 tot en met 3 maken de rijen geel die gelijk blijven; klik 4 toont `lid_id`. Vraag: "Wat is er anders aan dit gegeven?" (je bedenkt het zelf, en geen twee leden krijgen hetzelfde).
+**Slide 4, 4 minuten.** De test op het scherm. Laat eerst voorspellen: werkt de naam, naam met geboortejaar, alle drie? Klik 1 tot en met 3 maken de rijen blauw die gelijk blijven; klik 4 toont `lid_id`. Vraag: "Wat is er anders aan dit gegeven?" (je bedenkt het zelf, en geen twee leden krijgen hetzelfde).
 
 **Slide 5, 1 minuut.** "Een sleutel is een gegeven dat elke rij uniek maakt." In C5.1 heette dat de primaire sleutel.
 

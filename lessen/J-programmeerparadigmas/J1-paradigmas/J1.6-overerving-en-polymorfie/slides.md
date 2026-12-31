@@ -62,7 +62,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Bij elke klik voorspelt de klas eerst, en daarna zegt ze wat ze ziet.
-Klik 0: drie klassen, elk met init, storten en opnemen. Klik 1: alleen opnemen is anders (geel). Klik 2: de bank verandert storten. Dat moet op drie plekken, en vergeet je er één, dan zijn de rekeningen niet meer gelijk. Klik 3: wat als de twee nieuwe klassen alleen opschrijven wat anders is, en de rest van Rekening overnemen?
+Klik 0: drie klassen, elk met init, storten en opnemen. Klik 1: alleen opnemen is anders (blauw). Klik 2: de bank verandert storten. Dat moet op drie plekken, en vergeet je er één, dan zijn de rekeningen niet meer gelijk. Klik 3: wat als de twee nieuwe klassen alleen opschrijven wat anders is, en de rest van Rekening overnemen?
 Ik vraag de klas: "Wat zou Python moeten kunnen om dat te doen?" Een klasse die zegt: ik ben een Rekening, behalve dat.
 De klas let op welke regels in de drie klassen gelijk zijn. Een leerling verklaart waarom een verbetering in storten op drie plekken moet.
 -->

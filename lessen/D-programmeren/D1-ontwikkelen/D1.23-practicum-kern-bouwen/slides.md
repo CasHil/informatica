@@ -50,7 +50,7 @@ Finn typte alles en voerde één keer uit. Yara voerde uit na elke functie; alle
 "Hoeveel regels moet Finn nalezen? En Yara? Schrijf twee getallen op." Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
 Klik 1: bij Finn alles, 31 regels. Hij weet van geen enkel stuk of het werkt.
 Klik 2: bij Yara alleen tel_spullen, 6 regels.
-De klas let op welke blokken geel zijn: dat is nog niet getest. Voor klik 3 zegt een leerling in eigen woorden waarom. Klik 3: de naam. Het zoekgebied is wat nieuw is sinds de laatste keer dat het werkte.
+De klas let op welke blokken blauw zijn: dat is nog niet getest. Voor klik 3 zegt een leerling in eigen woorden waarom. Klik 3: de naam. Het zoekgebied is wat nieuw is sinds de laatste keer dat het werkte.
 "Wat moet Finn doen om zijn zoekgebied kleiner te maken?"
 -->
 

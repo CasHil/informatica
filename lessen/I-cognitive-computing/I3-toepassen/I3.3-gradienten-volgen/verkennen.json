@@ -215,8 +215,8 @@
         "antwoord": "Het is de fout van de vlakke lijn op hoogte 2,7. Bij a = 0 voorspelt de lijn voor elke leerling het cijfer 2,7."
       },
       {
-        "vraag": "Bij stap 1 rolt de bol langs de gele kromme. Waarom verandert b daar niet?",
-        "antwoord": "Omdat b vast staat op 2,7. De gele kromme is de fout als alleen a verandert; de bol komt uit op a ≈ 0,70 met fout ≈ 2,16."
+        "vraag": "Bij stap 1 rolt de bol langs de blauwe kromme. Waarom verandert b daar niet?",
+        "antwoord": "Omdat b vast staat op 2,7. De blauwe kromme is de fout als alleen a verandert; de bol komt uit op a ≈ 0,70 met fout ≈ 2,16."
       },
       {
         "vraag": "Kijk bij stap 2 naar het spoor. De bol gaat eerst snel en daarna heel langzaam. Waarom?",

@@ -36,7 +36,7 @@
         "antwoord": "1, 15, 1, 13, 5 en 2. Elk groepje van vier bits is een getal van 0 tot en met 15."
       },
       {
-        "vraag": "Klik naar stap 3. Welke getallen worden geel, en wat is het probleem?",
+        "vraag": "Klik naar stap 3. Welke getallen worden blauw, en wat is het probleem?",
         "antwoord": "15 en 13. Ze hebben twee cijfers voor één groepje. Dan weet je niet meer waar het ene groepje ophoudt en het volgende begint."
       },
       {

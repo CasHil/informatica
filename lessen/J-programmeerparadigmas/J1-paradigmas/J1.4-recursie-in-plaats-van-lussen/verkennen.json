@@ -182,7 +182,7 @@
         "uitleg": "Het kleinste geval, waarvan je het antwoord al weet, zoals de lege lijst. Daar stopt de recursie."
       }
     ],
-    "intro": "Welk deel van de lus zie je terug in recursie? Links staat een lus, rechts recursie. Klik op **Start** en kijk welke regels samen geel worden.",
+    "intro": "Welk deel van de lus zie je terug in recursie? Links staat een lus, rechts recursie. Klik op **Start** en kijk welke regels samen blauw worden.",
     "opdrachten": [
       {
         "vraag": "Welke regel in de lus hoort bij het basisgeval van de recursie (regel 2 en 3 rechts)?",

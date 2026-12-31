@@ -186,4 +186,4 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes. De exit-tickets van D1.19 (vraag 2) voor de ophaalvraag.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 6. Opdracht 1, 2 en 5 zijn op papier; 5d mag op de computer.
 - Wie bij opdracht 3 een naam op één plek vergeet, krijgt vanaf Python 3.11 `NameError: name 'd' is not defined. Did you mean: 'id'?`. De suggestie slaat hier nergens op. Oudere versies geven geen suggestie.
-- Slide 3, 4, 7, 9, 11 en 13 tonen hetzelfde programma in zes standen, met geel wat in die stap is veranderd. Voer beide versies eventueel live uit met invoer 12 om te laten zien dat de uitvoer gelijk is.
+- Slide 3, 4, 7, 9, 11 en 13 tonen hetzelfde programma in zes standen, met blauw wat in die stap is veranderd. Voer beide versies eventueel live uit met invoer 12 om te laten zien dat de uitvoer gelijk is.

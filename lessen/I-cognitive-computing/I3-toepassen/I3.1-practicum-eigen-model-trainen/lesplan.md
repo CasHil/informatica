@@ -74,7 +74,7 @@ Brugzin: "Vandaag train je een model op je eigen tekeningen en test je het op di
 
 **Slide 5, 4 minuten.** De gewichtenkaart toont wat een echt model leerde van zes tekeningen. Vraag voor elke klik: "Wat verwacht je nu?" Laat de klas letten op de bovenste rij, de linkerkolom en de gemiddelde fout naast het raster.
 
-Na klik 4 (200 rondes) is de bovenste rij blauw en zijn de linkerkolom en de onderste rij geel: die pleiten voor L. Vraag een leerling (naamstokje) waarom de vakjes rechts in het midden bijna 0 zijn. Zeg tot slide 6 niets over wat een gewicht is.
+Na klik 4 (200 rondes) is de bovenste rij zwart en zijn de linkerkolom en de onderste rij blauw: die pleiten voor L. Vraag een leerling (naamstokje) waarom de vakjes rechts in het midden bijna 0 zijn. Zeg tot slide 6 niets over wat een gewicht is.
 
 **Slides 6 tot 8, 3 minuten.** Slide 6 koppelt de knoppen van I2.3 aan de gewichten van vandaag. Slide 7 noemt de doelen, slide 8 de vier mijlpalen en wat je bij elke mijlpaal wilt zien.
 

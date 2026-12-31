@@ -108,9 +108,9 @@ Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herken
   <div v-for="i in 2" :key="'x' + i" style="width: 60px; height: 60px; background: var(--c-sunflower); border-radius: 6px"></div>
 </div>
 
-Donkerblauw is om te trainen: hiervan leert het model.
+Zwart is om te trainen: hiervan leert het model.
 
-Geel is om te testen: die ziet het model niet tijdens het leren.
+Blauw is om te testen: die ziet het model niet tijdens het leren.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: je bewaart een deel van de voorbeelden voor het testen. Ik zeg het zo: "Net was elke leerling uit de nieuwe groep een testleerling. Ze zaten niet bij de acht." In de praktijk splits je bijvoorbeeld 80 procent trainen en 20 procent testen, vooraf, op toeval.

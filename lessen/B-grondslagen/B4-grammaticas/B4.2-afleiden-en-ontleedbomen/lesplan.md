@@ -75,7 +75,7 @@ Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken z
 2. Slide 4: "De tekens zelf zeggen dat niet." Tweetallen, 3 minuten: teken zonder haakjes een plaatje waarin je ziet dat 3 en 4 eerst samenkomen. Kies er twee uit om te laten zien, liefst een boom.
 3. Slide 5: de ontleedboom van 2 + 3 * 4. "Lees de bladeren van links naar rechts: dat is het woord. Wat onder een symbool hangt, reken je eerst uit." De klas vergelijkt met de eigen tekeningen.
 
-**Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De gele knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?"
+**Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De blauwe knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?"
 
 **Slide 12, 2 minuten.** Het woord `2 + * 3`: "SOM wordt TERM + SOM, TERM wordt 2. Dan moet SOM `* 3` worden. Maar elke SOM begint met een cijfer. Geen boom, dus geen woord: Python zegt SyntaxError." Vraag dan: "Heeft `5*` een boom?" Goed: nee, na het sterretje moet een TERM komen en die begint met een cijfer.
 

@@ -1,6 +1,6 @@
 # Lesplan C5.2: SQL: gegevens opzoeken met SELECT en WHERE
 
-In een tabel lichten een paar vakjes geel op. Dat is het antwoord, maar wat was de vraag? Tweetallen schrijven hem op en merken dat elke vraag twee dingen kiest: kolommen en rijen. Precies dat zeg je in SQL met `SELECT` en `WHERE`. Daarna vertalen de leerlingen gewone vragen in zoekopdrachten, voorspellen ze het resultaat en controleren ze dat in een echte schooldatabase.
+In een tabel lichten een paar vakjes blauw op. Dat is het antwoord, maar wat was de vraag? Tweetallen schrijven hem op en merken dat elke vraag twee dingen kiest: kolommen en rijen. Precies dat zeg je in SQL met `SELECT` en `WHERE`. Daarna vertalen de leerlingen gewone vragen in zoekopdrachten, voorspellen ze het resultaat en controleren ze dat in een echte schooldatabase.
 
 | | |
 | --- | --- |
@@ -78,11 +78,11 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 **Slides 3 en 4, 6 minuten.** Zeg nog niets over SQL.
 
 1. Slide 3, klik 0: "Straks licht er iets op. Dat is het antwoord op een vraag. Jullie bedenken de vraag."
-2. Klik 1 (2,5 minuut): de gele cellen. Tweetallen schrijven de vraag op (werkblad opdracht 1a). Laat er twee of drie horen.
+2. Klik 1 (2,5 minuut): de blauwe cellen. Tweetallen schrijven de vraag op (werkblad opdracht 1a). Laat er twee of drie horen.
 3. Klik 2 en 3: eerst alleen de kolommen, dan alleen de rijen. Vraag: "Uit hoeveel delen bestaat de vraag?"
 4. Slide 4: een leerling zegt de ontdekking in eigen woorden: elke vraag kiest kolommen én rijen.
 
-**Slides 6 tot 12.** Bij slide 10 en 11 voorspelt de klas eerst welke rijen geel blijven. Een leerling legt uit waarom een getal geen aanhalingstekens krijgt (slide 10) en waarom Fenna afvalt (slide 11). Sluit slide 10 af met moment 3 op het wisbordje: "Hoeveel rijen geeft `WHERE cijfer > 9`?" (Eén: cijfer 11 met 9.5; 9.0 telt niet mee bij `>`.)
+**Slides 6 tot 12.** Bij slide 10 en 11 voorspelt de klas eerst welke rijen blauw blijven. Een leerling legt uit waarom een getal geen aanhalingstekens krijgt (slide 10) en waarom Fenna afvalt (slide 11). Sluit slide 10 af met moment 3 op het wisbordje: "Hoeveel rijen geeft `WHERE cijfer > 9`?" (Eén: cijfer 11 met 9.5; 9.0 telt niet mee bij `>`.)
 
 **Verbinding:** op slide 6 en 8 worden de twee delen uit de ontdekking `SELECT` en `WHERE`. Op slide 16 zijn formulier en SQL twee weergaven van dezelfde vraag.
 

@@ -78,7 +78,7 @@
         "uitleg": "`=` is gelijk aan, `<` kleiner dan, `<=` kleiner dan of gelijk aan, `>` groter dan, `>=` groter dan of gelijk aan en `<>` is niet gelijk aan."
       }
     ],
-    "intro": "Welke cijfers passen bij de voorwaarde? Je ziet de tabel cijfers, met drie van de vijf kolommen. Klik op **Start** en tel de gele rijen.",
+    "intro": "Welke cijfers passen bij de voorwaarde? Je ziet de tabel cijfers, met drie van de vijf kolommen. Klik op **Start** en tel de blauwe rijen.",
     "opdrachten": [
       {
         "vraag": "Bij `WHERE cijfer < 5.5`: hoeveel rijen en welke cijfer_id's lichten op?",
@@ -178,7 +178,7 @@
         "uitleg": "De regel achter WHERE. Een rij doet alleen mee als de voorwaarde voor die rij klopt, bijvoorbeeld `klas = '4H'`. Tekst staat tussen enkele aanhalingstekens."
       }
     ],
-    "intro": "Geeft OR meer of minder rijen dan AND? Je ziet de tabel leerlingen met een zoekopdracht. Klik op **Start** en vergelijk de gele rijen.",
+    "intro": "Geeft OR meer of minder rijen dan AND? Je ziet de tabel leerlingen met een zoekopdracht. Klik op **Start** en vergelijk de blauwe rijen.",
     "props": {
       "stappen": [
         {

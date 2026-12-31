@@ -72,7 +72,7 @@ Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken z
 **Slides 3 tot 5, 8 minuten.** Zeg nog niets over ovalen en rechthoeken.
 
 1. Slide 3: het diagram van de Somtaal. Tweetallen, 3 minuten: kom links binnen, volg de pijlen en schrijf op wat je tegenkomt. Maak het kortste woord, een woord met twee plussen, en een woord dat erop lijkt maar niet kan. Vraag: "Wat doet die lus?"
-2. Slide 4: laat voorspellen welk woord je krijgt als je de lus twee keer neemt. Klik: het woord groeit tot 3+4+5. Geel is waar je nu bent.
+2. Slide 4: laat voorspellen welk woord je krijgt als je de lus twee keer neemt. Klik: het woord groeit tot 3+4+5. Blauw is waar je nu bent.
 3. Slide 5: "Een lus kun je schrijven als regel die zichzelf noemt": SOM → CIJFER + SOM uit B4.1, nu als tekening. Noem de tekening een syntaxdiagram.
 
 **Slides 12 en 13, 4 minuten.** Dit is de echte regel voor een geheel getal uit de documentatie van Python, zonder underscores. "Een decinteger is een nonzerodigit gevolgd door nul of meer digits, of een of meer nullen." Loop op slide 13 de weg voor 700, één klik per stap. Laat dan voorspellen: "Welke weg neem ik voor 007?" Er is geen weg, dus Python geeft een SyntaxError. Typ `007`, `700` en `000` eventueel in Python om het te laten zien.

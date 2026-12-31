@@ -88,8 +88,8 @@ p: pas geldig. q: lesuur. r: alarm.
 ONTDEKKEN (0:06 tot 0:09). W betekent waar (ja), O onwaar (nee). Ik bedien de klikken zelf.
 Klik 1: lezing A. "Eerst pas én lesuur, daarna of alarm." Dit is hoe leerlingen die voor situatie 3 open kozen, de zin lazen.
 Klik 2: lezing B. "Pas moet altijd geldig zijn, daarna lesuur of alarm." Zo lazen de leerlingen die dicht kozen.
-Klik 3: de gele rijen. Alleen daar verschillen de lezingen: pas ongeldig en alarm aan. Ik vraag: "Welke lezing wil je bij brand?" en "Zou jij dat aan een programmeur overlaten?"
-Vóór klik 3 laat ik de klas voorspellen: "In hoeveel van de acht rijen verschillen ze?" (twee). Ik zeg waarop de klas let: de gele rijen. Daarna verklaart een leerling waarom de lezingen precies daar verschillen.
+Klik 3: de blauwe rijen. Alleen daar verschillen de lezingen: pas ongeldig en alarm aan. Ik vraag: "Welke lezing wil je bij brand?" en "Zou jij dat aan een programmeur overlaten?"
+Vóór klik 3 laat ik de klas voorspellen: "In hoeveel van de acht rijen verschillen ze?" (twee). Ik zeg waarop de klas let: de blauwe rijen. Daarna verklaart een leerling waarom de lezingen precies daar verschillen.
 -->
 
 ---
@@ -235,7 +235,7 @@ p: het regent. q: ik heb een paraplu.
 UITLEG stap 2 vervolg (0:21 tot 0:23). Het teken → heet een implicatie; je leest het "als p, dan q".
 Klik 1: de kolom p → q. Dezelfde rijen als net: alleen W, O is onwaar. Ik zeg: "Onwaar betekent: de belofte is gebroken."
 Klik 2: de kolom ¬p ∨ q: precies dezelfde waarden. "Niet p, of q" zegt hetzelfde als "als p, dan q". In Python schrijf je dus: not p or q.
-Klik 3: de gele rij, de enige onwaarde. "Als p onwaar is, is p → q waar. Dat voelt vreemd, maar het is de belofte: niets beloofd, niets gebroken."
+Klik 3: de blauwe rij, de enige onwaarde. "Als p onwaar is, is p → q waar. Dat voelt vreemd, maar het is de belofte: niets beloofd, niets gebroken."
 Dit laat ik weg: de ommekeer q → p en de ontkenning van een implicatie (komt in het werkblad voor wie verder wil).
 Nieuw geval om af te sluiten: "Een lift is overbelast, en ik beloof: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij. Is mijn belofte gebroken?" Nee: p is onwaar.
 -->
@@ -296,8 +296,8 @@ clicks: 3
 
 <!--
 UITLEG stap 3 vervolg (0:26 tot 0:28). Ik vul de tabel samen met de klas in.
-Klik 1: ¬m. Klik 2: g → ¬m, in alle rijen behalve één. Klik 3: die rij wordt geel.
-Ik zeg: "De gele rij is een zoekopdracht: vind een invoer waarbij de pas geblokkeerd is, en de functie toch True geeft."
+Klik 1: ¬m. Klik 2: g → ¬m, in alle rijen behalve één. Klik 3: die rij wordt blauw.
+Ik zeg: "De blauwe rij is een zoekopdracht: vind een invoer waarbij de pas geblokkeerd is, en de functie toch True geeft."
 Ik vraag: "Welke invoer?" Bijvoorbeeld saldo 50, bedrag 20, geblokkeerd. Voor de volgende slide laat ik de klas voorspellen: wat geeft de functie? Ik zeg waarop de klas let: de drie tests, en welke de fout vindt. Daarna verklaart een leerling waarom alleen de eerste test de fout vindt.
 -->
 
@@ -305,7 +305,7 @@ Ik vraag: "Welke invoer?" Bijvoorbeeld saldo 50, bedrag 20, geblokkeerd. Voor de
 clicks: 1
 ---
 
-# Van de gele rij maak je een test
+# Van de blauwe rij maak je een test
 
 <Vangnet :maat="20" kolommen="1fr" :standen="[
   {
@@ -327,7 +327,7 @@ clicks: 1
 ]" />
 
 <!--
-UITLEG stap 3 afronding (0:28 tot 0:30). Klik 0: de test uit de gele rij (g waar, m waar) vindt de fout; de andere twee tests vinden niets. Dat is B1.8: één tegenvoorbeeld is genoeg om te zeggen dat het fout is. Verbinding: de gele rij uit de tabel van slide 15 is hetzelfde als het tegenvoorbeeld uit B1.8.
+UITLEG stap 3 afronding (0:28 tot 0:30). Klik 0: de test uit de blauwe rij (g waar, m waar) vindt de fout; de andere twee tests vinden niets. Dat is B1.8: één tegenvoorbeeld is genoeg om te zeggen dat het fout is. Verbinding: de blauwe rij uit de tabel van slide 15 is hetzelfde als het tegenvoorbeeld uit B1.8.
 Klik 1: or wordt and; nu slagen alle drie.
 Ik zeg: "De formule vertelt waar ik moet zoeken. Zonder de tabel had ik misschien alleen de twee andere tests gedaan, en niets gemerkt."
 Ik zeg erbij: "Met drie of vier ja-nee-vragen kun je alle gevallen doen. Dat kon bij sorteren niet."

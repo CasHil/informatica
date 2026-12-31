@@ -101,7 +101,7 @@ const stappenV = [
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Elke klik is één stap. Vóór elke klik vraag ik: "Wat verandert nu?"
-Bij klik 2 zeg ik: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." Geel is een naam die alleen in de functie bestaat.
+Bij klik 2 zeg ik: "Bij een getal krijgt de functie de waarde. Bij een lijst krijgt hij de lijst zelf." Blauw is een naam die alleen in de functie bestaat.
 De klas let op de kaartjes: aan welke rij hangen punten en lijst? Na klik 7 verklaart een leerling waarom ook punten is veranderd.
 -->
 

@@ -215,7 +215,7 @@ clicks: 7
 VOORDOEN, uitleg stap 4 (0:27 tot 0:31). Ik denk hardop, bij elke klik één stap. Het is hetzelfde als wat de zeven leerlingen deden.
 Klik 0 (voor de eerste klik): "Sam kent alleen de naam. Dat is niet genoeg."
 Klik 1: "Dus vraagt hij het aan DNS." Klik 2: "DNS zoekt in het boek en antwoordt: 203.0.113.80."
-Klik 3: "Nu schrijft Sam Aan en Van op het pakketje. Het begin van het adres, 203.0.113, is geel: hierop letten de routers."
+Klik 3: "Nu schrijft Sam Aan en Van op het pakketje. Het begin van het adres, 203.0.113, is blauw: hierop letten de routers."
 Vóór klik 4, 5 en 6 wijst iedereen aan wie het pakketje nu krijgt.
 Klik 4: "R1 leest het begin van het adres. Staat het in de tabel? Ja, tweede regel: geef door aan R2."
 Klik 5: "R2 doet precies hetzelfde: begin lezen, tabel zoeken, doorgeven. Hij weet niet wie Sam is en niet waar de server staat."

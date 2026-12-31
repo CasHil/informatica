@@ -88,7 +88,7 @@ Helpende vragen: "Wat gebeurt er met het getal als er één speler bij komt?" en
 
 **Slides 9 en 10, 3 minuten.** Zeg: "Een algoritme dat alle paren langsloopt, doet n(n − 1)/2 stappen. Een algoritme dat alle teams langsloopt, doet 2ⁿ stappen." Benadruk dat het om het algoritme gaat, niet om het probleem. Stel op slide 9 meteen moment 1 op het wisbordje: "Op mijn laptop duurt dit programma 3 seconden. Is dat de complexiteit, ja of nee?" (Nee: complexiteit gaat over hoe het aantal stappen groeit met n, niet over seconden op één computer.)
 
-**Slide 14, 5 minuten.** De computer doet een miljard stappen per seconde; de gele lijn is één dag. Vraag bij elke klik: "Welke balk haalt de lijn?" Verbind het met slide 6: n = 30 teams, één per seconde, duurt 34 jaar.
+**Slide 14, 5 minuten.** De computer doet een miljard stappen per seconde; de blauwe lijn is één dag. Vraag bij elke klik: "Welke balk haalt de lijn?" Verbind het met slide 6: n = 30 teams, één per seconde, duurt 34 jaar.
 
 ## Voordoen (hardop denken)
 

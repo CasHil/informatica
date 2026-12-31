@@ -99,7 +99,7 @@ clicks: 10
 VOORDOEN, hardop denken (0:09 tot 0:11). Het plan in een plaatje, nog geen code. Ik speel de computer. Eén klik per stap. De zinnen staan op de slide.
 Voor klik 1: "Wat doe ik als eerste?" Voor klik 5: "De speler zat ernaast. Naar welk blokje ga ik nu?" Laat aanwijzen. Niet naar "Kies een geheim getal": dan zou het getal veranderen.
 De klas let op waar de pijl terugkomt; een leerling verklaart waarom hij niet naar het begin gaat.
-Klik 5 en 8: de gele pijl is de lus. Alles tussen "Vraag een gok" en "Zeg Lager of Hoger" wordt herhaald.
+Klik 5 en 8: de blauwe pijl is de lus. Alles tussen "Vraag een gok" en "Zeg Lager of Hoger" wordt herhaald.
 Klik 10: drie gokken. Het geheime getal is één keer gekozen.
 Dit plaatje staat ook op het werkblad. Het is het plan voor fase 2. Fase 1 is hetzelfde plaatje zonder de pijl terug.
 -->

@@ -81,10 +81,10 @@ clicks: 4
 <Gewichtenkaart />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Blauw trekt naar T, geel naar L.
-Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden blauw. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
+ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Zwart trekt naar T, blauw naar L.
+Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden zwart. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
 Ik vraag: "Komt dit overeen met jouw blaadje? Waar zat je ernaast?" Het model heeft het niet geleerd van een regel, maar van voorbeelden.
-Ik wijs erop dat de linkerkolom en de onderste rij geel zijn: die pleiten voor L. De vakjes rechts in het midden zijn bijna nul: die doen er niet toe.
+Ik wijs erop dat de linkerkolom en de onderste rij blauw zijn: die pleiten voor L. De vakjes rechts in het midden zijn bijna nul: die doen er niet toe.
 De klas let op de kleur van de bovenste rij en van de linkerkolom, en op de gemiddelde fout naast het raster. Na klik 4 legt een leerling (naamstokje) waarom de vakjes rechts in het midden bijna nul zijn.
 -->
 

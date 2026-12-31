@@ -70,7 +70,7 @@ Daarna één vraag mondeling, uit S.1 (de les met de wolf, de geit en de kool): 
 
 1. De klas leest de acht rijen (werkblad opdracht 1). Lees de vier mensen voor.
 2. Tweetallen schrijven in 3 minuten bij elke persoon één werkwoord.
-3. Klik per persoon. Vraag eerst wat ze opschreven, klik dan. De gele rijen zijn de rijen die die persoon nodig heeft.
+3. Klik per persoon. Vraag eerst wat ze opschreven, klik dan. De blauwe rijen zijn de rijen die die persoon nodig heeft.
 4. Een leerling zegt in eigen woorden wat de vier mensen anders doen. Pas daarna slide 5.
 
 Helpende vragen: "Heeft de beheerder alle rijen nodig? En Noor?" en "Wat is anders aan de kassa?" (die doet iets zonder dat een mens kijkt).

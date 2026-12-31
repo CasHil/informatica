@@ -76,7 +76,7 @@ Vraag daarna mondeling: "Wat deden we met de knoppen a en b?" (zoeken naar de kl
 
 Helpende vragen: "Wat doet b?" en "Wat gebeurt er met de som als w1 groter wordt?"
 
-**Slide 9, 2 minuten.** Het vierkant: geel moet 1 zijn, licht moet 0 zijn. De lijn is waar de som precies 0 is. Bij EN knipt één lijn één hoek af, bij OF ook. Bij XOR liggen de gele hoeken schuin tegenover elkaar: schuif de lijn en laat zien dat er altijd een hoek aan de verkeerde kant ligt. Zeg erbij dat dit dezelfde soort lijn is als y = a · x + b uit I2.2.
+**Slide 9, 2 minuten.** Het vierkant: blauw moet 1 zijn, licht moet 0 zijn. De lijn is waar de som precies 0 is. Bij EN knipt één lijn één hoek af, bij OF ook. Bij XOR liggen de blauwe hoeken schuin tegenover elkaar: schuif de lijn en laat zien dat er altijd een hoek aan de verkeerde kant ligt. Zeg erbij dat dit dezelfde soort lijn is als y = a · x + b uit I2.2.
 
 **Slide 15, 3 minuten.** Loop de code regel voor regel na bij `netwerk(1, 0)`, met de waarden hardop: "h1: 1 keer 1 plus 1 keer 0 plus 0 is 1, groter dan nul: 1. h2: 1 plus 0 min 1 is 0: niet groter dan nul, dus 0. Het laatste neuron krijgt 1 en 0: uitvoer 1." Vraag bij elke regel welk neuron van slide 11 het is. Haakt iemand af, ga dan terug naar slide 11.
 

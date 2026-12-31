@@ -194,7 +194,7 @@
         "uitleg": "De naam in de methode voor het object waar je hem op aanroept. Wat voor de punt staat, wordt self. Python vult het zelf in."
       }
     ],
-    "intro": "Hoe weet Python welk saldo het moet veranderen? Links staat de code, rechts twee rekeningen. Klik op **Start** en volg het gele kaartje **self**.",
+    "intro": "Hoe weet Python welk saldo het moet veranderen? Links staat de code, rechts twee rekeningen. Klik op **Start** en volg het blauwe kaartje **self**.",
     "opdrachten": [
       {
         "vraag": "Bij `sam.storten(30)` staat er één getal tussen de haakjes, terwijl `storten` twee parameters heeft. Welke kaart krijgt self?",

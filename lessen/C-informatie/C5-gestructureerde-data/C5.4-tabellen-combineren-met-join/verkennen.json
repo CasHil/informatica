@@ -13,18 +13,18 @@
         "uitleg": "In leerlingen heeft elke rij een eigen nummer (leerling_id): de primaire sleutel. In cijfers staat zo'n nummer bij elk cijfer als verwijzing naar die leerling. Voor vakken werkt het hetzelfde met vak_id."
       }
     ],
-    "intro": "Welke naam hoort bij welk nummer? Links staan vier onvoldoendes, rechts de leerlingen en vakken. Klik op **Start** en kijk welke rijen geel worden.",
+    "intro": "Welke naam hoort bij welk nummer? Links staan vier onvoldoendes, rechts de leerlingen en vakken. Klik op **Start** en kijk welke rijen blauw worden.",
     "stappen": 4,
     "onderschriften": [
       "Links de vier onvoldoendes uit cijfers, rechts de tabellen leerlingen en vakken. Het resultaat is nog leeg: daarin komen straks voornaam, vak en cijfer.",
-      "Cijfer 7 heeft leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken (geel). De eerste resultaatrij is Daan, Wiskunde, 4,5.",
+      "Cijfer 7 heeft leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken (blauw). De eerste resultaatrij is Daan, Wiskunde, 4,5.",
       "Cijfer 12 heeft leerling_id 5 en vak_id 1. De partners zijn Milan en Wiskunde. Resultaatrij 2: Milan, Wiskunde, 5,0.",
       "Cijfer 17 heeft leerling_id 7 en vak_id 2. De partners zijn Ravi en Engels. Resultaatrij 3: Ravi, Engels, 4,0.",
       "Cijfer 24 heeft weer leerling_id 7, dus Ravi wordt opnieuw gezocht, nu met vak_id 3 (Informatica). Resultaatrij 4: Ravi, Informatica, 5,0. Het resultaat heeft evenveel rijen als cijfers."
     ],
     "opdrachten": [
       {
-        "vraag": "Klik één keer. Welke rij pak je uit cijfers, en welke partners worden geel?",
+        "vraag": "Klik één keer. Welke rij pak je uit cijfers, en welke partners worden blauw?",
         "antwoord": "Cijfer 7 met leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken. De eerste rij van het resultaat is Daan, Wiskunde, 4,5."
       },
       {

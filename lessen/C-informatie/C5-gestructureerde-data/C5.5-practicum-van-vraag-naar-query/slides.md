@@ -36,7 +36,7 @@ GROUP BY vakken.naam;
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.4 (schooldb): een JOIN houdt alleen rijen met een partner. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: D. Biologie heeft geen cijfers, dus geen partner in cijfers, dus geen rij. Resultaat: Engels 6, Informatica 8, Wiskunde 10.
-Wie een ander vak kiest, kijkt naar de tabel vakken en niet naar de JOIN: terug naar de gele rijen van C5.4.
+Wie een ander vak kiest, kijkt naar de tabel vakken en niet naar de JOIN: terug naar de blauwe rijen van C5.4.
 Tweede vraag mondeling, uit C1.1: "Een bioscoop telt hoeveel kaartjes er vandaag zijn verkocht. Welk doel is dat: bewaren, terugvinden, samenvatten of besturen?" (samenvatten: er wordt geteld). Wie "terugvinden" zegt, denkt aan één rij opzoeken.
 Dan: "Vandaag is er geen schooldatabase: een filmhuis, en jullie krijgen de vragen in gewone woorden."
 -->

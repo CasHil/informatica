@@ -70,7 +70,7 @@ Antwoord: WE ETEN PIZZA BIJ SAM, sleutel 7. Dat zeg ik nog niet.
 <CijferSchijf />
 
 <!--
-ONTDEKKEN (0:10 tot 0:12). Ik bedien de slide in het venster dat de klas ziet. De gele letters komen in het bericht voor.
+ONTDEKKEN (0:10 tot 0:12). Ik bedien de slide in het venster dat de klas ziet. De blauwe letters komen in het bericht voor.
 Ik klik op "Sleutel plus 1" en de klas zegt elke keer: leesbaar of niet? Bij 7 verschijnt "WE ETEN PIZZA BIJ SAM".
 Dan "Probeer alle 25": alle uitkomsten onder elkaar. Ik vraag: "Hoe lang duurt dit voor een computer?" (een fractie van een seconde).
 Ik vraag: "Wat moest de juf weten om het te lezen?" Niet de methode, wel het getal.

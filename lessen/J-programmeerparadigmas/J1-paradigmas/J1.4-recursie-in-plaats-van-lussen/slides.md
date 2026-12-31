@@ -64,7 +64,7 @@ clicks: 9
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst laat ik de klas voorspellen: "Wat staat er straks onder Yara?" Dan klik ik.
-Klik 1 tot en met 4: de vraag gaat naar rechts. Elke leerling zegt: "Ik weet mijn getal. Wat is de som van de rest?" Geel is een leerling die wacht.
+Klik 1 tot en met 4: de vraag gaat naar rechts. Elke leerling zegt: "Ik weet mijn getal. Wat is de som van de rest?" Blauw is een leerling die wacht.
 Klik 5: de lege stoel. "Wat is de som van niemand?" De klas zegt 0. Ik vraag: "Waarom niet 1?" Dan zou de uitkomst één te groot zijn (werkblad Ontdekken d).
 Klik 6 tot en met 9: de antwoorden komen terug, van rechts naar links: 2, 6, 7, 10. Vóór elke klik zegt de klas het getal.
 De klas let op welke leerling als eerste zijn antwoord weet. Een leerling verklaart waarom dat de lege stoel is.

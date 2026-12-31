@@ -15,7 +15,7 @@
       },
       {
         "term": "Invoerband",
-        "uitleg": "De rij letters van het woord. De gele letter is de volgende die gelezen wordt."
+        "uitleg": "De rij letters van het woord. De blauwe letter is de volgende die gelezen wordt."
       }
     ],
     "intro": "Welke weg neemt abaab door de automaat? De automaat accepteert woorden die op **ab** eindigen. Klik op **Start** en daarna op **Volgende**.",
