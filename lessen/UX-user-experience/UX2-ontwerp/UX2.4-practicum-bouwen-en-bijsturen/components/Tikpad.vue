@@ -60,7 +60,7 @@ const notitie = [
       </template>
     </div>
     <p class="tp-zin">{{ klik === 0 ? 'De maker: 3 tikken.' : klik < 3 ? 'Nieuwe tester: ' + zichtbaar + ' tikken tot nu toe.' : 'Nieuwe tester: 6 tikken, 3 nodig. De extra tikken zitten bij tijd en gegevens.' }}</p>
-    <p class="tp-uitleg">Donker: nodig. Geel: extra.</p>
+    <p class="tp-uitleg">Donker: nodig. Blauw: extra.</p>
   </div>
 
   <div v-else-if="fase === 'notitie'" class="tp tp-notitie">

@@ -173,7 +173,7 @@ const delen = computed(() => uitleg.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filte
 .lg { width: 100%; max-width: 880px; }
 .lg-rijen { display: flex; flex-direction: column; gap: 6px; min-height: 250px; }
 .lg-rij { display: flex; align-items: center; gap: 14px; padding: 8px 14px; border-radius: 12px; background: color-mix(in srgb, var(--c-ink) 5%, transparent); }
-.lg-rij.is-nu { background: #fffdf6; box-shadow: 0 0 0 3px var(--c-ink); }
+.lg-rij.is-nu { background: #ffffff; box-shadow: 0 0 0 3px var(--c-ink); }
 .lg-nr { flex: 0 0 76px; font-size: 14px; font-weight: 700; color: var(--c-muted); }
 .lg-code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; white-space: pre-wrap; overflow-wrap: anywhere; background: none; padding: 0; }
 .lg-op { color: var(--c-ink); font-weight: 700; }

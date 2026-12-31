@@ -87,11 +87,11 @@ const delen = computed(() => b.value.tekst.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filt
 .fw-regel.is-begin { background: var(--c-sage); border-color: var(--c-moss); }
 .fw-regel.is-stop { background: #f6c9c4; border-color: #d62828; }
 .fw-regel.is-vernieuw { background: #f9e08b; border-color: #c99700; }
-.fw-regel.is-werk, .fw-regel.is-klaar { background: #fffdf6; border-color: var(--c-ink); }
+.fw-regel.is-werk, .fw-regel.is-klaar { background: #ffffff; border-color: var(--c-ink); }
 .fw-onder { display: flex; gap: 12px; align-items: stretch; margin-top: 10px; }
 .fw-vak { display: flex; flex-direction: column; align-items: center; min-width: 64px; }
 .fw-vak span { font-size: 12px; color: var(--c-muted); }
-.fw-vak b { display: flex; align-items: center; justify-content: center; width: 54px; height: 40px; border: 3px solid var(--c-ink); border-radius: 8px; font-size: 22px; background: #fffdf6; }
+.fw-vak b { display: flex; align-items: center; justify-content: center; width: 54px; height: 40px; border: 3px solid var(--c-ink); border-radius: 8px; font-size: 22px; background: #ffffff; }
 .fw-uit { flex: 1; min-width: 0; min-height: 56px; background: var(--c-ink); color: var(--c-cream); border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; flex-direction: column; }
 .fw-leeg { color: var(--c-sage); }
 p.fw-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }

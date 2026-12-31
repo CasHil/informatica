@@ -47,7 +47,7 @@ const fmt = (x: number) => x.toFixed(2).replace('.', ',')
       <div v-if="n > 0" class="rh-wijzer" :style="{ left: `${((gemiddelde + 0.5) / 6) * 100}%` }" />
     </div>
     <div class="rh-x"><span v-for="k in 6" :key="k">{{ k - 1 }}</span></div>
-    <p class="rh-onder">minuten wachten (gele driehoek: gemiddelde)</p>
+    <p class="rh-onder">minuten wachten (blauwe driehoek: gemiddelde)</p>
     <p class="rh-cijfers">
       <template v-if="n === 0">Nog geen ritten gereden.</template>
       <template v-else>

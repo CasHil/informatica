@@ -64,8 +64,8 @@ const labels = ref<Record<Deel, { x: number; y: number; zicht: boolean }>>({
 })
 
 const KLEUR = {
-  bord: 0x1f1d52, bordDiep: 0x15133a, moss: 0x4a4880, sage: 0xd6d3e8, cream: 0xfbf7ec,
-  ink: 0x1f1d52, zon: 0xf2b705, metaal: 0xc9d3c4,
+  bord: 0x141517, bordDiep: 0x0a0b0c, moss: 0x54575e, sage: 0xd5d6da, cream: 0xffffff,
+  ink: 0x141517, zon: 0x7f95ff, metaal: 0xc9d3c4,
 }
 
 const mat = (kleur: number, extra: THREE.MeshStandardMaterialParameters = {}) =>
@@ -98,7 +98,7 @@ const chipMat = (gloed: number) => new THREE.MeshStandardMaterial({ color: 0x232
 const gloeiMat = () => mat(KLEUR.sage, { roughness: 0.3, metalness: 0.4, emissive: KLEUR.zon, emissiveIntensity: 0 })
 
 function zetLicht(scene: THREE.Scene) {
-  const hemi = new THREE.HemisphereLight(0xfff8e8, 0x1f1d52, 1.1)
+  const hemi = new THREE.HemisphereLight(0xffffff, 0x141517, 1.1)
   scene.add(hemi)
   const zon = new THREE.DirectionalLight(0xffffff, 2.2)
   zon.position.set(6, 12, 5)
@@ -177,7 +177,7 @@ function bouwProcessor() {
   cpu.add(blok(mat(KLEUR.moss, { roughness: 0.5 }), [2.0, 0.1, 2.0], [0, 0.19, 0]))
   const ihs = new THREE.Mesh(new THREE.BoxGeometry(1.62, 0.16, 1.62), [
     mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
-    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#1F1D52', '#C9D3C4'), roughness: 0.35, metalness: 0.6 }),
+    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#141517', '#C9D3C4'), roughness: 0.35, metalness: 0.6 }),
     mat(KLEUR.metaal), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
   ])
   ihs.position.y = 0.32
@@ -200,7 +200,7 @@ function bouwReep(x: number, chips: THREE.MeshStandardMaterial[]) {
       reep.add(chip)
     }
   }
-  const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#1F1D52', '#FBF7EC', [256, 64]), roughness: 0.8 }))
+  const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#141517', '#ffffff', [256, 64]), roughness: 0.8 }))
   sticker.position.set(0.091, 0.42, 1.1)
   sticker.rotation.y = Math.PI / 2
   reep.add(sticker)
@@ -231,7 +231,7 @@ function bouwOpslag() {
     chipsSsd.push(m)
     ssd.add(blok(m, [c === 0 ? 0.7 : 0.9, 0.07, 0.72], [-1.05 + c * 1.05, 0.23, 0]))
   }
-  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#1F1D52', '#FBF7EC', [256, 160]), roughness: 0.8 }))
+  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#141517', '#ffffff', [256, 160]), roughness: 0.8 }))
   ssdSticker.rotation.x = -Math.PI / 2
   ssdSticker.position.set(1.45, 0.205, 0)
   ssd.add(ssdSticker)
@@ -434,7 +434,7 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 <style>
 .c3 { width: 880px; margin-top: 4px; }
 .c3-doek { position: relative; width: 880px; height: 400px; border-radius: var(--r-sm); overflow: hidden;
-  background: radial-gradient(ellipse at 50% 35%, #fbf8ef 0%, var(--c-cream) 55%, #e9e1cc 100%); }
+  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 55%, #dcdddf 100%); }
 .c3-doek canvas { display: block; cursor: grab; touch-action: none; }
 .c3-doek canvas:active { cursor: grabbing; }
 .c3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }

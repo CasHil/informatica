@@ -44,7 +44,7 @@ const rijen = [
 .kt-kop { font-size: 18px; font-weight: 700; color: var(--c-moss); padding-bottom: var(--kop-onder); border-bottom: 2px solid var(--c-sage); }
 .kt-rij { height: var(--rij); font-size: var(--letter); opacity: 0; transition: opacity 0.4s ease, background-color 0.4s ease; border-radius: var(--r-sm); }
 .kt-rij.is-zichtbaar { opacity: 1; }
-.kt-rij.is-nieuw { background: var(--c-sunflower); }
+.kt-rij.is-nieuw { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .slidev-layout .kt-rij code { font-size: var(--letter); font-weight: 700; background: transparent; padding: 0 8px; }
 .slidev-layout .kt-rij .kt-code { color: var(--c-moss); }
 @container dia (max-width: 700px) {

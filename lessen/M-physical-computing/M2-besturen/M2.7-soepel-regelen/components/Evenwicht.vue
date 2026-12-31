@@ -54,7 +54,7 @@ const nu = computed(() => (klik.value > 0 ? rijen.value[klik.value - 1] : null))
 .ev-rij { opacity: 0; transition: opacity 0.2s; }
 .ev-rij.is-open { opacity: 1; }
 .ev-rij.is-open:not(.is-nu) .ev-t, .ev-rij.is-open:not(.is-nu) .ev-uit { color: var(--c-muted); font-weight: 400; }
-.ev-rij.is-open:not(.is-nu) .ev-balkvak { background: #E4DBC2; box-shadow: inset 0 0 0 2px var(--c-muted); }
+.ev-rij.is-open:not(.is-nu) .ev-balkvak { background: #dcdddf; box-shadow: inset 0 0 0 2px var(--c-muted); }
 .ev-rij.is-nu { opacity: 1; }
 .ev-t { font-size: 34px; color: var(--c-forest); }
 .ev-balkvak { position: relative; height: 34px; background: var(--c-track); border-radius: var(--r-sm); display: block; }
@@ -63,6 +63,6 @@ const nu = computed(() => (klik.value > 0 ? rijen.value[klik.value - 1] : null))
 .ev-balk.is-nodig { background: var(--c-sunflower); }
 .ev-balkvak em { position: absolute; left: 10px; top: 0; line-height: 34px; font-style: normal; font-weight: 700; font-size: 20px; color: var(--c-ink); background: color-mix(in srgb, var(--c-cream) 85%, transparent); padding: 0 6px; border-radius: 4px; }
 .ev-uit { font-size: 26px; font-weight: 700; color: var(--c-forest); }
-.ev-uit.is-evenwicht { background: var(--c-sunflower); padding: 0 10px; border-radius: var(--r-sm); width: fit-content; }
+.ev-rij .ev-uit.is-evenwicht { color: var(--c-ink); background: var(--c-sunflower); padding: 0 10px; border-radius: var(--r-sm); width: fit-content; }
 .ev-zin { font-size: 22px; margin-top: 28px; color: var(--c-forest); }
 </style>

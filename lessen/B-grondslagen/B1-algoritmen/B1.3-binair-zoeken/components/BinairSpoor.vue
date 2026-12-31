@@ -100,7 +100,7 @@ function plek(i: number | null) {
         midden<span class="spoor-pijl" />
       </div>
     </div>
-    <div class="spoor-rij" :style="{ gridTemplateColumns: `repeat(${n}, 1fr)` }">
+    <div class="spoor-rij" :style="{ gridTemplateColumns: `repeat(${n}, minmax(0, 1fr))` }">
       <div
         v-for="(w, i) in lijst"
         :key="i"
@@ -196,6 +196,8 @@ function plek(i: number | null) {
   max-width: 848px;
 }
 @container dia (max-width: 700px) {
+  .spoor-rij { gap: 3px; }
+  .spoor-waarde.les-vak { padding: 0; font-size: 17px; border-radius: 5px; }
   .spoor-index { font-size: 16px; }
 }
 </style>

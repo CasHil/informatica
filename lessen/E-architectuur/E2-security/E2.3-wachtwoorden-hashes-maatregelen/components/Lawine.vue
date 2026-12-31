@@ -109,7 +109,7 @@ const zin = computed(() => {
       <div class="lw-raster" role="img" :aria-label="`${aantalBits} van de 256 bits verschillen`">
         <span v-for="(v, i) in verschilBits" :key="i" :class="{ 'is-ver': v }" />
       </div>
-      <div class="lw-tel"><b>{{ aantalBits }}</b> van 256 bits verschillen<br><small>geel = bit is anders; bij toeval is dat ongeveer de helft</small></div>
+      <div class="lw-tel"><b>{{ aantalBits }}</b> van 256 bits verschillen<br><small>blauw = bit is anders; bij toeval is dat ongeveer de helft</small></div>
     </div>
     <p class="lw-tekst" aria-live="polite">{{ zin }}</p>
   </div>
@@ -119,9 +119,9 @@ const zin = computed(() => {
 .lw { width: 100%; max-width: 880px; }
 .lw-invoer { display: flex; flex-wrap: wrap; gap: 10px 16px; }
 .lw-invoer label { display: flex; flex-direction: column; gap: 3px; font-weight: 700; font-size: 15px; flex: 1; min-width: 200px; }
-.lw-invoer input { font: 600 17px ui-monospace, Menlo, monospace; padding: 6px 10px; border: 2px solid color-mix(in srgb, var(--c-ink) 30%, transparent); border-radius: 8px; background: #fffdf6; min-width: 0; }
+.lw-invoer input { font: 600 17px ui-monospace, Menlo, monospace; padding: 6px 10px; border: 2px solid color-mix(in srgb, var(--c-ink) 30%, transparent); border-radius: 8px; background: #ffffff; min-width: 0; }
 .lw-voorbeelden { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; font-size: 14px; }
-.lw-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #fffdf6; color: var(--c-ink); cursor: pointer; }
+.lw-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #ffffff; color: var(--c-ink); cursor: pointer; }
 .lw-voorbeelden button:hover { background: var(--c-sunflower); }
 .lw-hashes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .lw-kopje { font-weight: 800; font-size: 14px; margin-bottom: 3px; }

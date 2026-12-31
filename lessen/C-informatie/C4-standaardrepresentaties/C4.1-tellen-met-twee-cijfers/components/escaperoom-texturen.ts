@@ -1,7 +1,7 @@
 /** Alles wat in de escaperoom getekend is: het schoolbord, het briefje, bordjes, vloer en uitzicht. */
 import * as THREE from 'three'
 
-export const KLEUR = { indigo: '#1f1d52', nacht: '#15133b', moss: '#4a4880', lavendel: '#d6d3e8', cream: '#fbf7ec', zon: '#f2b705' }
+export const KLEUR = { indigo: '#141517', nacht: '#0a0b0c', moss: '#54575e', lavendel: '#d5d6da', cream: '#ffffff', zon: '#7f95ff' }
 
 type Teken = (g: CanvasRenderingContext2D, b: number, h: number) => void
 export interface Prent { map: THREE.CanvasTexture; teken: (t: Teken) => void }
@@ -56,9 +56,9 @@ function kaart(g: CanvasRenderingContext2D, waarde: number, x: number) {
 }
 
 export const schoolbord = () => prent(1024, 580, (g, b, h) => {
-  vul(g, '#24224f', [0, 0, b, h])
+  vul(g, '#141517', [0, 0, b, h])
   // Wiped chalk.
-  g.strokeStyle = 'rgb(251 247 236 / 0.035)'
+  g.strokeStyle = 'rgb(255 255 255 / 0.035)'
   g.lineWidth = 60
   for (let i = 0; i < 7; i++) { g.beginPath(); g.moveTo(40, 60 + i * 85); g.quadraticCurveTo(b / 2, 20 + i * 90, b - 40, 80 + i * 80); g.stroke() }
   schrijf(g, 'Hoeveel stippen?', [b / 2, 95], { font: `800 72px ${TITEL}`, kleur: KLEUR.cream })
@@ -68,7 +68,7 @@ export const schoolbord = () => prent(1024, 580, (g, b, h) => {
 
 export const briefje = () => prent(512, 512, (g, b, h) => {
   vul(g, KLEUR.zon, [0, 0, b, h])
-  vul(g, 'rgb(31 29 82 / 0.08)', [0, 0, b, 60])
+  vul(g, 'rgb(20 21 23 / 0.08)', [0, 0, b, 60])
   const regels = ['Deur in het slot', 'gevallen? Zet het', 'nummer van dit', 'lokaal in bits.', 'Aan is 1, uit is 0.']
   regels.forEach((r, i) => schrijf(g, r, [b / 2, 118 + i * 66], { font: '700 50px Figtree, sans-serif', kleur: KLEUR.indigo }))
   schrijf(g, 'De conciërge', [b / 2, 462], { font: 'italic 600 38px Figtree, sans-serif', kleur: KLEUR.indigo })
@@ -120,8 +120,8 @@ export const uitzicht = () => prent(768, 560, (g, b, h) => {
   g.fillStyle = KLEUR.cream
   for (let i = 0; i < 46; i++) { g.beginPath(); g.arc((i * i * 37 + i * 211) % b, (i * i * 53 + i * 97) % 330, 1.2 + (i % 3) * 0.7, 0, Math.PI * 2); g.fill() }
   const gloed = g.createRadialGradient(560, 140, 40, 560, 140, 170)
-  gloed.addColorStop(0, 'rgb(251 247 236 / 0.5)')
-  gloed.addColorStop(1, 'rgb(251 247 236 / 0)')
+  gloed.addColorStop(0, 'rgb(255 255 255 / 0.5)')
+  gloed.addColorStop(1, 'rgb(255 255 255 / 0)')
   g.fillStyle = gloed
   g.fillRect(0, 0, b, h)
   g.fillStyle = KLEUR.cream

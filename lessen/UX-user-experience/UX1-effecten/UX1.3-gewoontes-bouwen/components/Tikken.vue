@@ -65,7 +65,7 @@ const nuTik = computed(() => stap.value)
         <template v-else>Tikken zonder ster achter elkaar: {{ r.stilte }}</template>
       </div>
     </div>
-    <p class="tk-bijschrift">Elk bolletje is een tik. Geel is een ster. Tik {{ nuTik }} van {{ 20 }}.</p>
+    <p class="tk-bijschrift">Elk bolletje is een tik. Blauw is een ster. Tik {{ nuTik }} van {{ 20 }}.</p>
   </div>
 </template>
 

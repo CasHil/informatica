@@ -66,7 +66,7 @@ const rijen = computed(() => proeven.map((p, i) => {
         <span class="pn-oordeel" :class="{ 'is-over': !rijen[i].past }">{{ rijen[i].past ? 'past' : 'past niet' }}</span>
       </div>
     </div>
-    <p class="pn-leg">Gele lijn: 1 seconde, 10⁹ stappen. Elk streepje op de as is tien keer zoveel.</p>
+    <p class="pn-leg">Blauwe lijn: 1 seconde, 10⁹ stappen. Elk streepje op de as is tien keer zoveel.</p>
   </div>
 </template>
 

@@ -85,7 +85,7 @@ const zin = computed(() => {
 
 <style scoped>
 .gr { display: flex; flex-direction: column; gap: 12px; }
-.gr-sql { font-family: var(--f-mono, monospace); font-size: 16px; color: var(--c-forest); background: #fffaf0; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; line-height: 1.4; }
+.gr-sql { font-family: var(--f-mono, monospace); font-size: 16px; color: var(--c-forest); background: #ffffff; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; line-height: 1.4; }
 .gr-groepen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; }
 .gr-groep { background: #fff; border: 1px solid var(--c-rule); border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
 .gr-naam { font-weight: 700; color: var(--c-forest); font-size: 16px; }

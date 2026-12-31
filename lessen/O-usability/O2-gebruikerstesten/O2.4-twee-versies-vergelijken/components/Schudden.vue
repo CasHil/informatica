@@ -124,7 +124,7 @@ const toon = (d: number) => (d > 0 ? '+' : d < 0 ? '−' : '') + Math.abs(d)
             <span class="sch-as">{{ d % 2 === 0 || d === gevonden ? toon(d) : '' }}</span>
           </div>
         </div>
-        <p class="les-bijschrift sch-uitleg">Geel: net zo groot als wat we vonden, of groter.</p>
+        <p class="les-bijschrift sch-uitleg">Blauw: net zo groot als wat we vonden, of groter.</p>
       </template>
     </div>
   </div>

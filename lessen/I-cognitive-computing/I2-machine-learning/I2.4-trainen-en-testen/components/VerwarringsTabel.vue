@@ -135,7 +135,7 @@ const html = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 .vt-vak span { display: block; font-size: 12px; margin-top: 4px; }
 .vt-vak.TP, .vt-vak.TN { background: var(--c-sage); }
 .vt-vak.FP, .vt-vak.FN { background: #f1c9c5; }
-.vt-vak.is-nu { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 5px #d62828; }
+.vt-vak.is-nu { box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px #d62828; }
 .vt-cijfers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 0; }
 .vt-cijfers div { background: color-mix(in srgb, var(--c-ink) 5%, transparent); border-radius: 8px; padding: 6px 8px; }
 .vt-cijfers dt { font-size: 12px; color: var(--c-muted); }

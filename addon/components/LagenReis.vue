@@ -135,7 +135,7 @@ const kleur = (l: Laag) => `is-${l}`
 .lr-laag.is-int, .lr-kop.is-int { background: var(--c-moss); color: var(--c-cream); }
 .lr-laag.is-ver, .lr-kop.is-ver { background: var(--c-ink); color: var(--c-cream); }
 .lr-laag.is-leeg { background: transparent !important; }
-.lr-laag.is-actief { box-shadow: 0 0 0 4px #fffdf6, 0 0 0 7px #d62828; transform: scale(1.03); }
+.lr-laag.is-actief { box-shadow: 0 0 0 4px #ffffff, 0 0 0 7px #d62828; transform: scale(1.03); }
 .lr-draad { position: absolute; left: 0; overflow: visible; }
 .lr-draad path, .lr-draad line { fill: none; stroke: #8a877c; stroke-width: 3; transition: stroke 300ms ease; }
 .lr-draad .is-aan { stroke: #a4262c; }

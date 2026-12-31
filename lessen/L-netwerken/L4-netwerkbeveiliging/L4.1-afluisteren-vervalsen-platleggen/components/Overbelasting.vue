@@ -39,7 +39,7 @@ const zin = computed(() => [
         :class="{ 'is-echt': s.echt, 'is-weg': i >= CAP }"
       />
     </div>
-    <p class="ob-legenda">Donker: echte klant. Geel: nepverzoek. Doorzichtig: valt weg.</p>
+    <p class="ob-legenda">Donker: echte klant. Blauw: nepverzoek. Doorzichtig: valt weg.</p>
     <p class="ob-uitslag">
       Server: <span class="ob-groot">{{ Math.min(totaal, CAP) }}</span> van {{ CAP }} plekken.
       Echte klanten die erdoor komen: <span class="ob-groot">{{ echtDoor }}</span> van {{ ECHT }}.

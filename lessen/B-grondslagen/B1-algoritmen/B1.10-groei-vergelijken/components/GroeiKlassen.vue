@@ -18,9 +18,9 @@ const stap = useStap(props, () => STAPPEN)
 interface Kromme { naam: string; kleur: string; f: (n: number) => number }
 const klassen: Kromme[] = [
   { naam: 'O(1)', kleur: '#8a8f87', f: () => 1 },
-  { naam: 'O(log n)', kleur: '#4a4880', f: n => Math.log2(n) },
-  { naam: 'O(n)', kleur: '#1f1d52', f: n => n },
-  { naam: 'O(n²)', kleur: '#f2b705', f: n => n * n },
+  { naam: 'O(log n)', kleur: '#54575e', f: n => Math.log2(n) },
+  { naam: 'O(n)', kleur: '#141517', f: n => n },
+  { naam: 'O(n²)', kleur: '#7f95ff', f: n => n * n },
   { naam: 'O(2ⁿ)', kleur: '#d62828', f: n => 2 ** n },
 ]
 const MET_CONSTANTE = (n: number) => 3 * n * n + 50 * n

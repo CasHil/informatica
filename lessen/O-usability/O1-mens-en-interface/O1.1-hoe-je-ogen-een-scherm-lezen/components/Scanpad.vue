@@ -27,7 +27,7 @@ const punten = computed(() => smal.value
 const H = computed(() => (smal.value ? 345 : 340))
 const gedachten = [
   '',
-  'Geel valt op: de enige knop met die kleur.',
+  'Blauw valt op: de enige knop met die kleur.',
   'Het grootste woord op de pagina.',
   'Dikgedrukt, vlak onder de titel.',
   'Een groot vlak met een vorm erin.',

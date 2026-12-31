@@ -117,7 +117,7 @@ const zin = computed(() => {
 <style scoped>
 .ws { display: flex; flex-direction: column; gap: 10px; }
 .ws-boven { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; align-items: start; }
-.ws-sql { margin: 0; font-family: var(--f-mono, monospace); font-size: 16px; line-height: 1.4; background: #fffaf0; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; color: var(--c-forest); min-height: 4.4em; white-space: pre-wrap; }
+.ws-sql { margin: 0; font-family: var(--f-mono, monospace); font-size: 16px; line-height: 1.4; background: #ffffff; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; color: var(--c-forest); min-height: 4.4em; white-space: pre-wrap; }
 .ws-sql.is-fout { border-color: #a8341f; }
 .ws-melding { font-weight: 700; font-size: 16px; color: var(--c-moss); padding-top: 8px; }
 .ws-melding.is-fout { color: #a8341f; }

@@ -83,14 +83,14 @@ const mislukkingNu = computed(() => props.mislukt && stap.value === 3)
 .tr { display: flex; flex-direction: column; gap: 12px; }
 .tr-rek { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .tr-kaart, .tr-totaal { background: #fff; border: 2px solid var(--c-sage); border-radius: 14px; padding: 10px 14px; transition: background 0.3s, border-color 0.3s; }
-.tr-kaart.is-voorlopig { border-style: dashed; border-color: var(--c-sunflower); background: #fffaf0; }
+.tr-kaart.is-voorlopig { border-style: dashed; border-color: var(--c-sunflower); background: #ffffff; }
 .tr-kaart.is-fout { border-color: #a8341f; background: #f6d6cd; }
 .tr-totaal { background: transparent; border-style: dotted; }
 .tr-totaal.is-fout { border-color: #a8341f; background: #f6d6cd; }
 .tr-naam { font-weight: 700; font-size: 16px; color: var(--c-moss); }
 .tr-saldo { font-size: 36px; font-weight: 800; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .tr-tag { font-size: 14px; color: var(--c-moss); }
-.tr-sql { font-family: var(--f-mono, monospace); font-size: 15px; background: #fffaf0; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; }
+.tr-sql { font-family: var(--f-mono, monospace); font-size: 15px; background: #ffffff; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; }
 .tr-regel { color: var(--c-muted); padding: 1px 4px; border-radius: 4px; overflow-wrap: anywhere; }
 .tr-regel.is-aan { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
 .tr-regel.is-fout { background: #f6d6cd; color: #a8341f; }

@@ -184,7 +184,7 @@ const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 .bb-knoop span { display: block; font-size: 12px; opacity: 0.85; margin-top: 2px; }
 .bb-knoop.is-blad { background: var(--c-sage); color: var(--c-ink); }
 .bb-knoop.is-blad.is-strand { background: var(--c-sunflower); }
-.bb-knoop.is-pad { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 5px #d62828; }
+.bb-knoop.is-pad { box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px #d62828; }
 .bb-tak { position: absolute; transform: translate(-50%, 0); font-size: 13px; font-weight: 800; background: var(--c-cream); padding: 0 4px; border-radius: 4px; }
 .bb-tekst { margin: 14px 0 0; font-size: 17px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .bb-knoop { transition: none; } }

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Code veranderen met de tests als vangnet: links de code, met geel wat in deze stand
+ * Code veranderen met de tests als vangnet: links de code, met blauw wat in deze stand
  * is veranderd, rechts de tests met per test de uitslag. Eén klik per stand.
  * Het beeld hangt alleen af van het kliknummer.
  *

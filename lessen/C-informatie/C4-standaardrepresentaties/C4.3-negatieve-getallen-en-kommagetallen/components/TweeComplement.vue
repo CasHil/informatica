@@ -88,7 +88,7 @@ const zegSchrijven = computed(() => [
 .tc-rij { display: flex; gap: 8px; }
 .tc-cel { width: 96px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; border-radius: var(--r-sm); background: var(--c-sage); }
 .tc-cel.is-min { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
-.tc-cel.is-nu { background: var(--c-sunflower); }
+.tc-cel.is-nu { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .tc-plek { font-family: var(--f-mono); font-size: 24px; color: var(--c-forest); font-weight: 700; }
 .slidev-layout .tc-bit { font-family: var(--f-mono); font-size: 52px; font-weight: 900; background: none; padding: 0; }
 .tc-bij { font-family: var(--f-mono); font-size: 24px; color: var(--c-moss); opacity: 0; min-height: 1.4em; transition: opacity 0.3s ease; }

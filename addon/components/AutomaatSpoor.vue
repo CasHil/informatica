@@ -3,7 +3,7 @@
  * Een woord door een eindige automaat laten lopen, één klik per symbool.
  * Boven de tekening staat de invoerband met de leeskop, in de tekening licht de
  * huidige toestand en de gebruikte pijl op, onder de band staat wat er gebeurde.
- * De laatste klik geeft het oordeel: geaccepteerd (zonnebloem) of afgewezen.
+ * De laatste klik geeft het oordeel: geaccepteerd (blauw) of afgewezen.
  * Zonder pijl voor het symbool is de automaat vast: dat is meteen het oordeel.
  * Het beeld hangt alleen af van het kliknummer, dus terug en springen werkt.
  *

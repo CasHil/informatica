@@ -98,12 +98,12 @@ const zin = computed(() => {
 .nm { width: 100%; max-width: 880px; font-size: 16px; }
 .nm-bedien { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; }
 .nm-bedien label { display: flex; flex-direction: column; gap: 3px; font-weight: 700; font-size: 15px; }
-.nm-bedien input[type=text] { font: inherit; font-weight: 600; width: 160px; padding: 5px 8px; border: 2px solid color-mix(in srgb, var(--c-ink) 30%, transparent); border-radius: 8px; background: #fffdf6; }
+.nm-bedien input[type=text] { font: inherit; font-weight: 600; width: 160px; padding: 5px 8px; border: 2px solid color-mix(in srgb, var(--c-ink) 30%, transparent); border-radius: 8px; background: #ffffff; }
 .nm-bedien input.is-fout { border-color: #d62828; }
 .nm-schuif { flex: 1; min-width: 200px; }
 .nm-schuif input { width: 100%; }
 .nm-voorbeelden { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; font-size: 14px; }
-.nm-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #fffdf6; color: var(--c-ink); cursor: pointer; }
+.nm-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #ffffff; color: var(--c-ink); cursor: pointer; }
 .nm-voorbeelden button:hover { background: var(--c-sunflower); }
 .nm-tabel { display: flex; flex-direction: column; gap: 6px; }
 .nm-rij { display: grid; grid-template-columns: 96px 1fr; gap: 8px; align-items: center; }

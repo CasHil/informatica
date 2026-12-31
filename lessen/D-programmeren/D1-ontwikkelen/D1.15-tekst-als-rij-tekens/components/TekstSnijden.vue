@@ -65,9 +65,9 @@ const binnen = (i: number) => stap.value >= 3 && i >= van.value && i < tot.value
 
 <style scoped>
 .ts { width: 100%; max-width: 880px; }
-.ts-code { display: inline-block; font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; background: #fffdf6; border: 2px solid var(--c-ink); border-radius: 10px; padding: 4px 14px; }
+.ts-code { display: inline-block; font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; background: #ffffff; border: 2px solid var(--c-ink); border-radius: 10px; padding: 4px 14px; }
 .ts-band { position: relative; display: flex; margin: 50px 0 60px; }
-.ts-vak { flex: 1 1 0; min-width: 0; aspect-ratio: 1 / 1.1; border: 3px solid var(--c-ink); margin-left: -3px; background: #fffdf6; display: flex; align-items: center; justify-content: center; transition: background 250ms ease, opacity 250ms ease; }
+.ts-vak { flex: 1 1 0; min-width: 0; aspect-ratio: 1 / 1.1; border: 3px solid var(--c-ink); margin-left: -3px; background: #ffffff; display: flex; align-items: center; justify-content: center; transition: background 250ms ease, opacity 250ms ease; }
 .ts-vak:first-child { margin-left: 0; }
 .ts-vak b { font-size: 26px; font-family: ui-monospace, Menlo, Consolas, monospace; }
 .ts-vak.is-binnen { background: var(--c-sunflower); }

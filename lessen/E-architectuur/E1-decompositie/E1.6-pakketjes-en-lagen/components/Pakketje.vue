@@ -40,6 +40,6 @@ const volgorde = [1, 2, 3, 0] // buitenkant bovenaan (Aan, Van, Stuk), inhoud on
 .pk-sleutel { font-size: 20px; font-weight: 900; color: var(--c-moss); }
 .pk-waarde { font-size: 26px; font-weight: 700; color: var(--c-forest); opacity: 0; transition: opacity 0.3s ease; }
 .pk-regel.is-open .pk-waarde { opacity: 1; }
-.pk-regel.is-nu { background: var(--c-sunflower); }
+.pk-regel.is-nu { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .slidev-layout .pk-uitleg { font-size: 26px; max-width: 340px; margin: 0; }
 </style>

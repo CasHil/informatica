@@ -93,7 +93,7 @@ const klaar = computed(() => !!huidig.value?.uitgevoerd)
 .tt-tabel tr { transition: opacity 0.3s ease; }
 .tt-tabel tr.is-weg { opacity: 0; }
 .slidev-layout .tt-tabel tr.is-nieuw td { background: var(--c-sage); }
-.slidev-layout .tt-tabel tr.is-fout td { background: var(--c-sunflower); font-weight: 700; }
+.slidev-layout .tt-tabel tr.is-fout td { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); font-weight: 700; }
 .slidev-layout .tt-tabel td.tt-soort { color: var(--c-moss); font-weight: 700; }
 .slidev-layout .tt-tabel code { font-family: var(--f-mono); font-size: 19px; font-weight: 700; background: none; padding: 0; }
 .tt-laat { opacity: 0; transition: opacity 0.3s ease; }

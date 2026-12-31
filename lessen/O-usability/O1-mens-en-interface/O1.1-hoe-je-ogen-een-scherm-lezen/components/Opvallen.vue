@@ -15,9 +15,9 @@ const ronde = ref(1)
 const toon = ref(false)
 
 const soorten: { id: Soort; naam: string; opdracht: string }[] = [
-  { id: 'kleur', naam: 'Kleur', opdracht: 'Zoek het gele rondje' },
+  { id: 'kleur', naam: 'Kleur', opdracht: 'Zoek het blauwe rondje' },
   { id: 'vorm', naam: 'Vorm', opdracht: 'Zoek het vierkant' },
-  { id: 'beide', naam: 'Kleur en vorm', opdracht: 'Zoek het gele rondje' },
+  { id: 'beide', naam: 'Kleur en vorm', opdracht: 'Zoek het blauwe rondje' },
 ]
 const opdracht = computed(() => vind(soorten, s => s.id === soort.value).opdracht)
 

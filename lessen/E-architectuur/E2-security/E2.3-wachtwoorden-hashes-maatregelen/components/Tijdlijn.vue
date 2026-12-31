@@ -96,7 +96,7 @@ const kaartX = (m: Maat) => Math.max(0, Math.min(880 - 205, m.x - 102))
 .tl-punt.is-nu circle { stroke: #d62828; stroke-width: 3; }
 .tl-kaart { position: absolute; top: 176px; width: 205px; box-sizing: border-box; border-radius: var(--r-sm); padding: 7px 10px; display: flex; flex-direction: column; line-height: 1.2; opacity: 0; transition: opacity 400ms ease, box-shadow 300ms ease; }
 .tl-kaart.is-aan { opacity: 1; }
-.tl-kaart.is-nu { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 6px #d62828; }
+.tl-kaart.is-nu { box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px #d62828; }
 .tl-kaart.is-prev { background: var(--c-sunflower); color: var(--c-ink); }
 .tl-kaart.is-det { background: var(--c-sage); color: var(--c-ink); }
 .tl-kaart.is-rep { background: var(--c-moss); color: var(--c-cream); }

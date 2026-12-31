@@ -18,7 +18,7 @@ const STOF = {
   lijst: verf(KLEUR.cream),
   hout: verf('#b98556', { roughness: 0.6 }),
   donker: verf('#2a2860', { roughness: 0.5 }),
-  beige: verf('#e2d9c3', { roughness: 0.65 }),
+  beige: verf('#dcdddf', { roughness: 0.65 }),
   metaal: verf('#c9c6dd', { roughness: 0.3, metalness: 0.85 }),
   zon: verf(KLEUR.zon, { roughness: 0.45 }),
   blad: verf('#5e5aa6', { roughness: 0.7, side: THREE.DoubleSide }),
@@ -165,7 +165,7 @@ function rek(kamer: THREE.Group) {
   const g = new THREE.Group()
   g.position.set(2.85, 0, -2.6)
   kamer.add(g)
-  blok(g, verf('#24224f', { roughness: 0.45, metalness: 0.3 }), [0.9, 2.05, 0.7], [0, 1.03, 0])
+  blok(g, verf('#141517', { roughness: 0.45, metalness: 0.3 }), [0.9, 2.05, 0.7], [0, 1.03, 0])
   const lampje = new THREE.MeshBasicMaterial({ color: KLEUR.zon })
   for (let i = 0; i < 8; i++) {
     const y = 0.28 + i * 0.215
@@ -176,7 +176,7 @@ function rek(kamer: THREE.Group) {
 }
 
 function aankleding(kamer: THREE.Group) {
-  const kleed = zet(kamer, new THREE.CylinderGeometry(1.25, 1.25, 0.02, 64), verf('#4a4880', { roughness: 1 }), [0, 0.01, -0.9])
+  const kleed = zet(kamer, new THREE.CylinderGeometry(1.25, 1.25, 0.02, 64), verf('#54575e', { roughness: 1 }), [0, 0.01, -0.9])
   kleed.castShadow = false
   const rand = zet(kamer, new THREE.TorusGeometry(1.12, 0.025, 8, 80), STOF.zon, [0, 0.018, -0.9])
   rand.rotation.x = Math.PI / 2

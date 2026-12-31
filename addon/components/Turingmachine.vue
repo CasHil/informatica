@@ -355,7 +355,7 @@ const opbouwZin = computed(() =>
 .tm-rij { display: grid; gap: 4px; }
 .tm-vak { transition: background-color 0.3s ease; }
 .tm-vak.is-kop { box-shadow: inset 0 0 0 4px var(--c-forest); }
-.tm-vak.is-geschreven:not(.is-kop) { background: var(--c-sunflower); }
+.tm-vak.is-geschreven:not(.is-kop) { background: var(--c-sunflower); color: var(--c-ink); }
 .tm-kop {
   position: absolute;
   top: 62px;

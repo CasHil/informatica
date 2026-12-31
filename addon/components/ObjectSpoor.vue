@@ -3,7 +3,7 @@
  * Een programma met klassen stap voor stap uitvoeren. Links de code met de regel die nu draait,
  * rechts elk object als een kaart met zijn attributen. Aan een kaart hangen naamkaartjes:
  * de namen waarmee het programma bij dat object kan (het naamkaartje uit D1.13). Tijdens een
- * methode hangt er een geel kaartje `self` aan het object waar de methode voor werkt.
+ * methode hangt er een blauw kaartje `self` aan het object waar de methode voor werkt.
  * Eén klik per stap. Het beeld hangt alleen af van het kliknummer.
  * Dit onderdeel staat in D1.26 en D1.27 (zelfde bestand).
  *
@@ -23,7 +23,7 @@
  *   erin. Een attribuut dat een ander object vasthoudt: { naar: 'b' }. Een lijst objecten:
  *   [{ naar: 'b' }, { naar: 'c' }]. Een lege lijst: [].
  * - `hang`: naamkaartjes die aan een object komen te hangen (naam: object-id) of verdwijnen (naam: null).
- *   Een naam die met `self` begint, is het gele kaartje van een methode (`self2` toont ook "self").
+ *   Een naam die met `self` begint, is het blauwe kaartje van een methode (`self2` toont ook "self").
  * - `vars`: losse vakjes (parameters, gewone variabelen). Waarde null haalt het vakje weg.
  * - `wacht`: regels met een bladwijzer in deze stap (de aanroep die op een methode wacht).
  * - `geeft`: de waarde die met return teruggaat. `uit`: tekst op het scherm. `zeg`: de hardop-denkzin.

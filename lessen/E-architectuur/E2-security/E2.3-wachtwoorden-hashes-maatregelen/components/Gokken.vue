@@ -99,7 +99,7 @@ const zin = computed(() => {
 .gk-schuif input { width: 100%; }
 .gk-keuze { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .gk-kopje { font-weight: 800; font-size: 14px; width: 100%; }
-.gk-keuze button { font: inherit; font-weight: 700; font-size: 14px; padding: 4px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #fffdf6; color: var(--c-ink); cursor: pointer; }
+.gk-keuze button { font: inherit; font-weight: 700; font-size: 14px; padding: 4px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #ffffff; color: var(--c-ink); cursor: pointer; }
 .gk-keuze button.is-aan { background: var(--c-ink); color: var(--c-cream); }
 .gk-keuze button small { opacity: 0.7; }
 .gk-uitleg { margin: 2px 0 0; font-size: 14px; opacity: 0.85; width: 100%; }

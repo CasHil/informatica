@@ -163,7 +163,7 @@ const klaar = computed(() => stap.value.r === rondes.value.length - 1
 .vq { margin-top: 12px; font-family: var(--f-mono); color: var(--c-ink); }
 .vq-vraag { font-size: 26px; font-weight: 700; display: flex; gap: 10px; flex-wrap: wrap; }
 .vq-doel { padding: 2px 10px; border-radius: var(--r-sm); color: var(--c-moss); }
-.vq-doel.is-nu { background: var(--c-sunflower); color: var(--c-ink); }
+.vq-doel.is-nu { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); color: var(--c-ink); }
 .vq-komma { color: var(--c-moss); margin-left: 2px; }
 .vq-nu { font-family: var(--f-sans); font-size: 22px; margin-top: 8px; min-height: 30px; }
 .vq-kolommen { display: flex; gap: 40px; margin-top: 12px; align-items: flex-start; }

@@ -113,7 +113,7 @@ const delen = computed(() => tekst.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 <style scoped>
 .om { width: 100%; max-width: 880px; }
 .om-rij { display: grid; grid-template-columns: minmax(0, 1fr) 190px minmax(0, 1.3fr); gap: 12px; align-items: center; min-height: 190px; }
-.om-doos { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 10px; border: 3px solid var(--c-ink); border-radius: 14px; background: #fffdf6; min-height: 150px; justify-content: center; text-align: center; transition: opacity 300ms ease, background 300ms ease; }
+.om-doos { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 10px; border: 3px solid var(--c-ink); border-radius: 14px; background: #ffffff; min-height: 150px; justify-content: center; text-align: center; transition: opacity 300ms ease, background 300ms ease; }
 .om-doos.is-leeg { border-style: dashed; border-color: var(--c-muted); color: var(--c-muted); }
 .om-doos.is-leeg .om-kop { color: var(--c-muted); }
 .om-doos.is-fout { border-color: #d62828; background: #fdecea; }
@@ -123,7 +123,7 @@ const delen = computed(() => tekst.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 .om-type { font-size: 14px; font-weight: 700; border-radius: 999px; padding: 2px 10px; background: var(--c-sage); }
 .om-type.is-int { background: var(--c-sunflower); }
 .om-type.is-float { background: #f9c9a0; }
-.om-type.is-fout { background: #d62828; color: #fffdf6; }
+.om-type.is-fout { background: #d62828; color: #ffffff; }
 .om-midden { display: flex; flex-direction: column; align-items: center; gap: 2px; color: var(--c-muted); }
 .om-midden:not(.is-aan) code { background: transparent; color: var(--c-muted); box-shadow: inset 0 0 0 2px var(--c-muted); }
 .om-midden.is-aan { color: inherit; }

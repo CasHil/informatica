@@ -66,7 +66,7 @@ function bouwKubus(scene: THREE.Scene) {
   const kubusMat = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.32, depthWrite: false, side: THREE.DoubleSide })
   const kubus = new THREE.Mesh(geo, kubusMat)
   scene.add(kubus)
-  const randen = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.45 }))
+  const randen = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineBasicMaterial({ color: 0x141517, transparent: true, opacity: 0.45 }))
   scene.add(randen)
 }
 
@@ -75,11 +75,11 @@ function bouwHoeken(scene: THREE.Scene) {
     const m = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 14), new THREE.MeshBasicMaterial({ color: new THREE.Color().setRGB(h.rgb[0] / 255, h.rgb[1] / 255, h.rgb[2] / 255, THREE.SRGBColorSpace) }))
     plek(...h.rgb, m.position)
     scene.add(m)
-    const rand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 14), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
+    const rand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 14), new THREE.MeshBasicMaterial({ color: 0x141517, side: THREE.BackSide }))
     rand.position.copy(m.position)
     scene.add(rand)
   }
-  const grijs = new THREE.Line(new THREE.BufferGeometry().setFromPoints([plek(0, 0, 0), plek(255, 255, 255)]), new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.12, gapSize: 0.08, transparent: true, opacity: 0.6 }))
+  const grijs = new THREE.Line(new THREE.BufferGeometry().setFromPoints([plek(0, 0, 0), plek(255, 255, 255)]), new THREE.LineDashedMaterial({ color: 0x141517, dashSize: 0.12, gapSize: 0.08, transparent: true, opacity: 0.6 }))
   grijs.computeLineDistances()
   scene.add(grijs)
 }
@@ -95,11 +95,11 @@ function bouwAssen(scene: THREE.Scene) {
 
 function bouwPunt(scene: THREE.Scene) {
   const punt = new THREE.Mesh(new THREE.SphereGeometry(0.16, 32, 20), new THREE.MeshBasicMaterial({ color: 0xffffff }))
-  const puntRand = new THREE.Mesh(new THREE.SphereGeometry(0.19, 32, 20), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
+  const puntRand = new THREE.Mesh(new THREE.SphereGeometry(0.19, 32, 20), new THREE.MeshBasicMaterial({ color: 0x141517, side: THREE.BackSide }))
   scene.add(punt, puntRand)
   const hulpGeo = new THREE.BufferGeometry()
   hulpGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(18), 3))
-  const hulp = new THREE.LineSegments(hulpGeo, new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.08, gapSize: 0.06 }))
+  const hulp = new THREE.LineSegments(hulpGeo, new THREE.LineDashedMaterial({ color: 0x141517, dashSize: 0.08, gapSize: 0.06 }))
   scene.add(hulp)
   return (nu: THREE.Vector3) => {
     punt.position.copy(nu)

@@ -105,7 +105,7 @@ function regels(code: string[]) {
 .gs-code { font-family: var(--f-mono); font-size: 16px; line-height: 1.35; background: var(--c-track); border-radius: var(--r-sm); padding: 8px 6px; }
 .gs-regel { display: flex; gap: 10px; padding: 0 6px; border-radius: 3px; min-height: 1.35em; white-space: pre; }
 .gs-nr { color: var(--c-moss); width: 1.6em; text-align: right; flex: none; }
-.gs-regel.is-nieuw { background: var(--c-sunflower); }
+.gs-regel.is-nieuw { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .gs-regel.is-plus { background: var(--c-sage); }
 .gs-regel.is-min { background: var(--c-sunflower); }
 .gs-uit { font-family: var(--f-mono); font-size: 16px; line-height: 1.3; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); padding: 5px 12px; margin-top: 6px; display: flex; flex-direction: column; }

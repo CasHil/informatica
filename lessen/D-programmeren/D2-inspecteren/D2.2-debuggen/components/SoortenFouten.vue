@@ -72,14 +72,14 @@ const pin = (fase: number) => KAARTEN.filter((k, i) => k.fase === fase && (stap.
 .sf-fase { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 30px; text-align: center; }
 .sf-fase::before { content: ''; position: absolute; top: 22px; left: 0; right: 0; height: 4px; background: var(--c-muted); }
 .sf-fase.is-nu::before { background: var(--c-ink); }
-.sf-pin { position: absolute; top: 0; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 1px 10px; background: #d62828; color: #fffdf6; opacity: 0; white-space: nowrap; transition: opacity 250ms ease; }
+.sf-pin { position: absolute; top: 0; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 1px 10px; background: #d62828; color: #ffffff; opacity: 0; white-space: nowrap; transition: opacity 250ms ease; }
 .sf-pin.is-aan { opacity: 1; }
 .sf-naam { font-size: 14px; font-weight: 700; }
 .sf-kaarten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .sf-kaart { min-width: 0; border-radius: 14px; border: 2px solid color-mix(in srgb, var(--c-ink) 15%, transparent); padding: 10px 12px; background: transparent; border-style: dashed; border-color: var(--c-muted); color: var(--c-muted); transition: background-color 300ms ease; }
 .sf-kaart:not(.is-aan) .sf-uit { background: var(--c-track); color: var(--c-muted); }
 .sf-kaart:not(.is-aan) .sf-uit .is-melding { color: var(--c-muted); }
-.sf-kaart.is-aan { background: #fffdf6; border-style: solid; border-color: var(--c-ink); }
+.sf-kaart.is-aan { background: #ffffff; border-style: solid; border-color: var(--c-ink); }
 .sf-kaart.is-actief { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .sf-kaart h4 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
 .sf-code { display: flex; flex-direction: column; background: color-mix(in srgb, var(--c-ink) 6%, transparent); border-radius: 8px; padding: 6px 8px; min-height: 88px; }

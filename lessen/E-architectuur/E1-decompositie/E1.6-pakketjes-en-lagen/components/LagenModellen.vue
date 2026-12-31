@@ -104,7 +104,7 @@ function plekken(m: Model) {
 .lm-laag.is-tra { background: var(--c-sage); color: var(--c-ink); }
 .lm-laag.is-int { background: var(--c-moss); color: var(--c-cream); }
 .lm-laag.is-ver { background: var(--c-ink); color: var(--c-cream); }
-.lm-laag.is-nieuw { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 6px #d62828; }
+.lm-laag.is-nieuw { box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px #d62828; }
 .slidev-layout p.lm-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .lm-kol, .lm-laag { transition: none; } }
 @container dia (max-width: 700px) {
