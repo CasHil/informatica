@@ -1,0 +1,251 @@
+{
+  "version": 5,
+  "sha": "a75c64642933d11ef31b9cd9a9e79b54e3007bd4",
+  "baseSha": "b0aba14ee2778177098e8e74cb2c465459dc315c",
+  "preview": "https://pr-266.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "every page keeps exactly the colours it had.",
+  "criteria": [],
+  "pages": [
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/404",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/404",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/b/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/c/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/d/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/e/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/e/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/f/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/f/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/g/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/g/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/h/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/h/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/i/",
+      "options": {}
+    },
+    {
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null,
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/i/",
+      "options": {
+        "phone": true
+      }
+    }
+  ]
+}
