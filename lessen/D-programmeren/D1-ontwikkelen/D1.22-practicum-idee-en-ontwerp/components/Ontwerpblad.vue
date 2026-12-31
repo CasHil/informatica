@@ -90,7 +90,7 @@ const kaarten = [
 .ob-code {
   font-family: var(--f-mono);
   font-size: 17px;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: 4px;
   padding: 6px 10px;
   margin: 4px 0 8px;

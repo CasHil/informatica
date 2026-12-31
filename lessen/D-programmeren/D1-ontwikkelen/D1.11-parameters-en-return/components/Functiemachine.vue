@@ -221,8 +221,8 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
   line-height: 1;
   transition: opacity 0.3s ease;
 }
-.fm-pijl:not(.is-aan) { color: #5f5d84; }
-.fm-pijl:not(.is-aan) .fm-pijlteken, .fm-pijl:not(.is-aan) .fm-pijlnaam { color: #5f5d84; }
+.fm-pijl:not(.is-aan) { color: var(--c-muted); }
+.fm-pijl:not(.is-aan) .fm-pijlteken, .fm-pijl:not(.is-aan) .fm-pijlnaam { color: var(--c-muted); }
 .fm-pijlwaarde {
   font-family: var(--f-mono);
   font-size: 20px;
@@ -237,7 +237,7 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
 .fm-pijlteken { font-size: 38px; font-weight: 700; color: var(--c-forest); }
 .fm-pijlnaam { font-size: 15px; font-weight: 700; color: var(--c-moss); }
 .fm-machine {
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   border: 3px solid var(--c-forest);
   padding: 10px 16px 12px;

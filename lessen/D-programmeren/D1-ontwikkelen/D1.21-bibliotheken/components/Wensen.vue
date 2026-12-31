@@ -49,7 +49,7 @@ const wensen = [
 .slidev-layout .we-code code {
   font-family: var(--f-mono);
   font-size: 23px;
-  background: #F3EDDD;
+  background: var(--c-track);
   color: var(--c-ink);
   opacity: 0;
   white-space: pre;
