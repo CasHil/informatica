@@ -63,6 +63,6 @@ const nu = computed(() => (klik.value > 0 ? rijen.value[klik.value - 1] : null))
 .ev-balk.is-nodig { background: var(--c-sunflower); }
 .ev-balkvak em { position: absolute; left: 10px; top: 0; line-height: 34px; font-style: normal; font-weight: 700; font-size: 20px; color: var(--c-ink); background: color-mix(in srgb, var(--c-cream) 85%, transparent); padding: 0 6px; border-radius: 4px; }
 .ev-uit { font-size: 26px; font-weight: 700; color: var(--c-forest); }
-.ev-rij .ev-uit.is-evenwicht { color: var(--c-ink); background: var(--c-sunflower); padding: 0 10px; border-radius: var(--r-sm); width: fit-content; }
+.ev-rij.is-open .ev-uit.ev-uit.is-evenwicht { color: var(--c-ink); background: var(--c-sunflower); padding: 0 10px; border-radius: var(--r-sm); width: fit-content; }
 .ev-zin { font-size: 22px; margin-top: 28px; color: var(--c-forest); }
 </style>
