@@ -101,8 +101,8 @@
 .slidev-layout .slidev-code .slidev-code-dishonored { opacity: 1; }
 .slidev-layout .slidev-code .slidev-code-dishonored span { color: var(--c-muted) !important; }
 .slidev-layout .slidev-code .slidev-code-highlighted {
-  background: #FBF8F0;
-  box-shadow: -6px 0 0 #FBF8F0, -10px 0 0 var(--c-forest);
+  background: #ffffff;
+  box-shadow: -6px 0 0 #ffffff, -10px 0 0 var(--c-forest);
   border-radius: 2px;
 }
 

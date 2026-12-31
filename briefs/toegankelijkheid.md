@@ -14,18 +14,18 @@ Read first: `AGENTS.md` (this project) and the component you change. Change only
 
 ## Colours that pass (contrast ratios)
 
-Since 12 December 2026 decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are indigo, `--c-moss` is muted indigo, `--c-sage` is lavender.
+Decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are black, `--c-moss` is dark grey, `--c-sage` is light grey, `--c-cream` is white and `--c-sunflower` is light blue.
 
-| text \ background | cream #FBF7EC | code #F3EDDD | lavender (sage) #D6D3E8 | white | sunflower #F2B705 | indigo #1F1D52 |
-| --- | --- | --- | --- | --- | --- | --- |
-| indigo (forest, ink) #1F1D52 | 14.5 | 13.3 | 10.6 | 15.5 | 8.5 | 1.0 |
-| muted indigo (moss) #4A4880 | 7.8 | 7.1 | 5.7 | 8.3 | 4.6 | **1.9** |
-| muted #5F5D84 | 5.8 | 5.3 | **4.2** | 6.2 | **3.4** | **2.5** |
-| red #A4262C | 6.8 | 6.2 | 5.0 | 7.3 | **4.0** | **2.1** |
-| cream #FBF7EC | 1.0 | **1.1** | **1.4** | **1.1** | **1.7** | 14.5 |
-| sunflower #F2B705 | **1.7** | **1.6** | **1.2** | **1.8** | 1.0 | 8.5 |
+| text \ background | white (cream) #ffffff | code (track) #f1f1f2 | light grey (sage) #d5d6da | light blue (sunflower) #7f95ff | black (forest, ink) #141517 |
+| --- | --- | --- | --- | --- | --- |
+| black (forest, ink) #141517 | 18.3 | 16.2 | 12.6 | 6.7 | **1.0** |
+| dark grey (moss) #54575e | 7.2 | 6.4 | 5.0 | **2.6** | **2.5** |
+| muted #66696f | 5.5 | 4.9 | **3.8** | **2.0** | **3.3** |
+| red #a4262c | 7.3 | 6.4 | 5.0 | **2.6** | **2.5** |
+| white (cream) #ffffff | **1.0** | **1.1** | **1.5** | **2.7** | 18.3 |
+| light blue (sunflower) #7f95ff | **2.7** | **2.4** | **1.9** | **1.0** | 6.7 |
 
-Bold numbers fail for normal text. So: moss and red are fine on every light background except sunflower; muted `#5F5D84` only on cream, code and white. On sunflower use indigo. Sunflower is a background or a marker, never text on a light background. For muted ("done") text use `#5F5D84`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
+Bold numbers fail for normal text. So: dark grey, muted and red text only on white and code, and on light grey only dark grey. On light blue use black: a rule that sets a light blue background also sets `--c-moss` and `--c-muted` to `var(--c-ink)` when it holds quieter text. Light blue is a background or a marker, never text on a light background. For muted ("done") text use `var(--c-muted)`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
 
 ## How to check
 

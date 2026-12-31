@@ -135,7 +135,7 @@ body:has(.kiezer[open]) { overflow: hidden; }
   .maker .vraag-kop { gap: 0; }
   .onderbalk { display: none; }
   .melding-balk { bottom: 28px; }
-  .wens-units { flex-basis: auto; flex: 1; }
+  .wens-units { flex: 1 1 auto; }
   .kiezer { width: 600px; height: 100dvh; margin: 0 0 0 auto; border-radius: 18px 0 0 18px; }
   .kiezer[open] { animation-name: opzij; }
   .kiezer-kop, .kiezer-rol { padding-left: 28px; padding-right: 28px; }

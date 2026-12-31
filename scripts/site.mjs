@@ -488,7 +488,8 @@ ${bestanden}`]
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
 <p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
-${lead}<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+${lead}
 ${vis.length ? `<div class="zelf"><p>Zelf proberen</p><ul>${vis.map((v) => `<li><a href="${visPad(v)}">${esc(v.titel)}</a></li>`).join('')}</ul></div>` : ''}
 </section>
 <nav class="tabs" aria-label="Onderdelen van de les" style="--count:${delen.length};--at:${hier}"><div class="tabs-rij">${tabs}</div><div class="pil" aria-hidden="true"><div class="pil-labels">${labels}</div></div></nav>
@@ -586,10 +587,16 @@ function zoekRegel(c) {
   return [c, i.titel, `${c} ${i.titel} ${i.unit.naam} ${i.domein.naam} ${vasteTermen(c)} ${vis}`.replace(/\s+/g, ' '), i.niveau.startsWith('hv') ? '' : niveauTekst(i.niveau.split(' ')[0])]
 }
 
+const vakjesRij = ([van, tot], rij) => Array.from({ length: 16 }, (_, i) => `<rect x="${i * 24}" y="${rij * 48}" width="20" height="40" rx="2"${i >= van && i < tot ? ' class="over"' : ''}/>`).join('')
+const HALVERING = `<svg class="halveer" viewBox="-1 -1 382 234" role="img" aria-label="Zoeken door te halveren: van zestien vakjes blijven er acht over, dan vier, twee en één.">${[[0, 16], [8, 16], [8, 12], [10, 12], [10, 11]].map(vakjesRij).join('')}</svg>`
+
 function voorpagina() {
-  const inhoud = `<section class="paneel held">
-<div class="held-tekst">
+  const inhoud = `<section class="paneel opening">
+${HALVERING}
 <h1>${esc(config.held.titel)}</h1>
+</section>
+<section class="held">
+<div class="held-tekst">
 <p class="lead">${volgorde.length} lessen van 50 minuten voor havo en vwo, elk met dia's, een lesplan, een werkblad${config.antwoorden ? ' en de antwoorden' : ''}. ${esc(config.held.lead)}</p>
 <form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><span class="zoek-veld"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="les-zoek" type="search" placeholder="Onderwerp of code" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></span></form>
 </div>
@@ -822,7 +829,7 @@ function bedienUitMap(route) {
   return route.fulfill({ status: 200, contentType: SOORTEN[extname(pad)] ?? 'application/octet-stream', body: readFileSync(pad) })
 }
 
-const pdfVoet = (code) => `<div style="font: 8px Figtree, sans-serif; color: #5F5D84; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
+const pdfVoet = (code) => `<div style="font: 8px Figtree, sans-serif; color: #66696f; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
 
 async function printWerkblad(page, basis, code) {
   await page.goto(`${basis}/les/${code}/werkblad/`, { waitUntil: 'networkidle' })

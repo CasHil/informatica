@@ -18,7 +18,7 @@
 .vk-maat { position: relative; transition: height 280ms var(--vk-ease); }
 
 /* Caption: every step's text in one grid cell, only the current one visible. */
-.vk-onderschrift { display: grid; padding: 16px 24px; border-top: 1px solid #ece5d3; font: 400 18px/1.5 "Figtree", system-ui, sans-serif; color: var(--c-body); }
+.vk-onderschrift { display: grid; padding: 16px 24px; border-top: 1px solid #dcdddf; font: 400 18px/1.5 "Figtree", system-ui, sans-serif; color: var(--c-body); }
 .vk-onderschrift > p { grid-area: 1 / 1; margin: 0; visibility: hidden; opacity: 0; transform: translateY(6px); transition: opacity 220ms var(--vk-ease), transform 320ms var(--vk-ease), visibility 0s 220ms; }
 .vk-onderschrift > p.is-nu { visibility: visible; opacity: 1; transform: none; transition: opacity 220ms var(--vk-ease) 60ms, transform 320ms var(--vk-ease) 60ms, visibility 0s; }
 .vk-onderschrift code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
@@ -37,33 +37,33 @@
 .vk-blok.is-nu::before { background: var(--c-sunflower); inset: 8px 0; }
 @media (hover: hover) { .vk-blok:hover:not(.is-nu)::before { background: color-mix(in srgb, var(--c-cream) 60%, transparent); } }
 .vk-blok:focus-visible { outline: 3px solid var(--c-sunflower); outline-offset: 0; border-radius: 6px; }
-.vk-teller { font: 500 14px/1.2 "Figtree", system-ui, sans-serif; color: #d9d6ef; font-variant-numeric: tabular-nums; }
+.vk-teller { font: 500 14px/1.2 "Figtree", system-ui, sans-serif; color: #c9cace; font-variant-numeric: tabular-nums; }
 
 .vk-knop { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 700 17px/1 "Figtree", system-ui, sans-serif; min-height: 48px; padding: 12px 20px; border-radius: 999px; border: 0; cursor: pointer; background: var(--c-body); color: var(--c-cream); transition: background-color 150ms var(--vk-ease), transform 150ms var(--vk-ease); white-space: nowrap; }
 .vk-knop svg, .vk-klein svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .vk-klein svg .vul { fill: currentColor; stroke: none; }
 .vk-knop.vk-vorige { width: 48px; padding: 0; }
-.vk-knop.vk-hoofd { min-width: 150px; background: var(--c-sunflower); color: var(--c-ink); box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--c-sunflower) 80%, transparent); }
-.vk-knop.vk-hoofd.is-eind { background: var(--c-cream); box-shadow: none; }
-@media (hover: hover) { .vk-knop:hover:not(:disabled) { background: var(--c-moss); } .vk-knop.vk-hoofd:hover { background: #ffc81f; } .vk-knop.vk-hoofd.is-eind:hover { background: #fff; } }
+.vk-knop.vk-hoofd { min-width: 150px; background: var(--c-sunflower); color: var(--c-ink); }
+.vk-knop.vk-hoofd.is-eind { background: var(--c-cream); }
+@media (hover: hover) { .vk-knop:hover:not(:disabled) { background: var(--c-moss); } .vk-knop.vk-hoofd:hover { background: #a3b3ff; } .vk-knop.vk-hoofd.is-eind:hover { background: #fff; } }
 .vk-knop:active:not(:disabled) { transform: scale(0.96); }
-.vk-knop:disabled { background: transparent; color: #8e8cb3; box-shadow: inset 0 0 0 1.5px var(--c-moss); cursor: default; }
+.vk-knop:disabled { background: transparent; color: #8d9096; box-shadow: inset 0 0 0 1.5px var(--c-moss); cursor: default; }
 .vk-knop.vk-licht { background: #fff; color: var(--c-ink); box-shadow: inset 0 0 0 1.5px var(--c-rule); }
 
 .vk-gereedschap { display: flex; align-items: center; gap: 6px; margin-left: auto; }
 .vk-klein { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; font: 700 15px/1 "Figtree", system-ui, sans-serif; min-height: 40px; min-width: 40px; justify-content: center; padding: 8px 12px; border: 0; border-radius: 999px; background: transparent; color: var(--c-cream); cursor: pointer; transition: background-color 150ms var(--vk-ease); }
 .vk-klein.vk-opnieuw, .vk-klein.vk-scherm { padding: 8px; }
 @media (hover: hover) { .vk-klein:hover:not(:disabled) { background: var(--c-body); } }
-.vk-klein:disabled { color: #8e8cb3; cursor: default; }
+.vk-klein:disabled { color: #8d9096; cursor: default; }
 .vk-klein[aria-pressed=true] { background: var(--c-body); }
-.vk-tempo { display: inline-flex; align-items: center; gap: 6px; font: 500 14px/1 "Figtree", system-ui, sans-serif; color: #d9d6ef; padding-left: 6px; }
-.vk-tempo select { font: 700 15px/1 "Figtree", system-ui, sans-serif; min-height: 40px; padding: 6px 28px 6px 12px; border: 0; border-radius: 999px; background: var(--c-body) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbf7ec' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 8px center / 14px; color: var(--c-cream); appearance: none; cursor: pointer; }
+.vk-tempo { display: inline-flex; align-items: center; gap: 6px; font: 500 14px/1 "Figtree", system-ui, sans-serif; color: #c9cace; padding-left: 6px; }
+.vk-tempo select { font: 700 15px/1 "Figtree", system-ui, sans-serif; min-height: 40px; padding: 6px 28px 6px 12px; border: 0; border-radius: 999px; background: var(--c-body) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 8px center / 14px; color: var(--c-cream); appearance: none; cursor: pointer; }
 .vk-knop:focus-visible, .vk-klein:focus-visible, .vk-tempo select:focus-visible, .vk-veld input:focus-visible, .vk-veld select:focus-visible { outline: 3px solid var(--c-sunflower); outline-offset: 2px; }
 /* without steps the bar only holds the tools, on the right */
 .vk:not(.vk-met-stappen) .vk-bediening { justify-content: flex-end; padding: 8px 12px; background: var(--c-track); color: var(--c-body); }
 .vk:not(.vk-met-stappen) .vk-klein { color: var(--c-body); }
 .vk:not(.vk-met-stappen) .vk-tempo { color: var(--c-muted); }
-.vk:not(.vk-met-stappen) .vk-tempo select { background-color: #fff; color: var(--c-ink); box-shadow: inset 0 0 0 1px var(--c-rule); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f1d52' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/svg%3E"); }
+.vk:not(.vk-met-stappen) .vk-tempo select { background-color: #fff; color: var(--c-ink); box-shadow: inset 0 0 0 1px var(--c-rule); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23141517' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/svg%3E"); }
 @media (hover: hover) { .vk:not(.vk-met-stappen) .vk-klein:hover { background: var(--c-rule); } }
 
 /* Full screen: a fixed overlay (also on iPhone, which has no Fullscreen API for pages). */
