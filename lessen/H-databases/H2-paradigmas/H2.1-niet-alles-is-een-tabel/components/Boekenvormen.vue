@@ -84,7 +84,7 @@ const documenten = [
   font-family: var(--f-mono);
   font-size: 17px;
   line-height: 1.6;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 16px 18px;
   border-left: 6px solid var(--c-forest);

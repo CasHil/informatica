@@ -97,22 +97,22 @@ const tekst = computed(() => {
 .xp { width: 880px; max-width: 100%; }
 .xp-tabellen { display: flex; gap: 40px; flex-wrap: wrap; }
 .xp-tabel { border-collapse: separate; border-spacing: 3px; font: 800 20px ui-monospace, Menlo, monospace; }
-.xp-tabel caption { font: 800 20px system-ui, sans-serif; color: var(--c-forest, #1f1d52); text-align: left; padding-bottom: 2px; }
-.xp-tabel th { font-size: 15px; color: #5F5D84; }
+.xp-tabel caption { font: 800 20px system-ui, sans-serif; color: var(--c-forest); text-align: left; padding-bottom: 2px; }
+.xp-tabel th { font-size: 15px; color: var(--c-muted); }
 .xp-tabel td { text-align: center; min-width: 44px; height: 32px; background: rgb(214 211 232 / 0.35); border-radius: 6px; }
-.xp-tabel td.xp-uit { background: transparent; border: 2px solid rgb(31 29 82 / 0.2); }
-.xp-tabel td.xp-uit.is-een { background: var(--c-sage, #d6d3e8); border-color: transparent; }
+.xp-tabel td.xp-uit { background: transparent; border: 2px solid color-mix(in srgb, var(--c-ink) 20%, transparent); }
+.xp-tabel td.xp-uit.is-een { background: var(--c-sage); border-color: transparent; }
 .xp-tabel tr.is-nu td { box-shadow: 0 0 0 3px #d62828; }
 .xp-tabel tr.is-verschil td { box-shadow: 0 0 0 3px #d62828; }
 .xp-svg { width: 100%; max-width: 800px; height: auto; margin-top: 6px; }
-.draad path { fill: none; stroke: rgb(31 29 82 / 0.3); stroke-width: 4; transition: stroke 300ms ease; }
+.draad path { fill: none; stroke: color-mix(in srgb, var(--c-ink) 30%, transparent); stroke-width: 4; transition: stroke 300ms ease; }
 .draad.aan path { stroke: #d62828; }
-.draad.nul path { stroke: #1f1d52; }
-.xp-punt { fill: var(--c-forest, #1f1d52); }
-.xp-doos rect { fill: var(--c-sage, #d6d3e8); stroke: var(--c-forest, #1f1d52); stroke-width: 3; }
-.xp-doos text { font: 800 22px system-ui, sans-serif; text-anchor: middle; fill: var(--c-forest, #1f1d52); }
-.xp-naam { font: 800 22px system-ui, sans-serif; fill: var(--c-forest, #1f1d52); }
-.xp-w { font: 800 20px ui-monospace, Menlo, monospace; fill: #1f1d52; }
+.draad.nul path { stroke: var(--c-ink); }
+.xp-punt { fill: var(--c-forest); }
+.xp-doos rect { fill: var(--c-sage); stroke: var(--c-forest); stroke-width: 3; }
+.xp-doos text { font: 800 22px system-ui, sans-serif; text-anchor: middle; fill: var(--c-forest); }
+.xp-naam { font: 800 22px system-ui, sans-serif; fill: var(--c-forest); }
+.xp-w { font: 800 20px ui-monospace, Menlo, monospace; fill: var(--c-ink); }
 .xp-groot { font-size: 26px; }
 .xp-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .xp-tekst { font-size: 17px; } }

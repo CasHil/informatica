@@ -211,16 +211,16 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 .lt-doek canvas:active { cursor: grabbing; }
 .lt-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
 .lt-tijd { position: absolute; transform: translate(-100%, -50%); font-size: 13px; font-weight: 700; color: var(--c-moss); pointer-events: none; white-space: nowrap; padding-right: 4px; }
-.lt-tijd.is-nu { color: var(--c-ink); background: rgb(242 183 5 / 0.85); border-radius: 6px; padding: 0 6px; }
+.lt-tijd.is-nu { color: var(--c-ink); background: color-mix(in srgb, var(--c-sunflower) 85%, transparent); border-radius: 6px; padding: 0 6px; }
 .lt-hulp { position: absolute; left: 10px; bottom: 6px; margin: 0; font-size: 14px; color: var(--c-moss); pointer-events: none; }
 .lt-paneel { display: flex; flex-direction: column; gap: 8px; }
 .lt-rooster { display: grid; gap: 1px; width: 224px; background: #c9c0a8; border: 1px solid #c9c0a8; }
 .lt-cel { aspect-ratio: 1; border: 0; padding: 0; background: #fffdf6; cursor: pointer; }
-.lt-cel.is-nu { background: #f2b705; }
+.lt-cel.is-nu { background: var(--c-sunflower); }
 .lt-cel.is-start { box-shadow: inset 0 0 0 2px var(--c-ink); }
 .slidev-layout p.lt-legenda { margin: 0; font-size: 14px; display: flex; align-items: center; gap: 6px; }
 .lt-stip { display: inline-block; width: 14px; height: 14px; background: #fffdf6; border: 1px solid #c9c0a8; }
-.lt-stip.is-nu { background: #f2b705; }
+.lt-stip.is-nu { background: var(--c-sunflower); }
 .lt-stip.is-start { box-shadow: inset 0 0 0 2px var(--c-ink); margin-left: 8px; }
 .slidev-layout p.lt-meting { margin: 0; font-size: 17px; }
 .lt-meting b { font-family: var(--f-mono); }

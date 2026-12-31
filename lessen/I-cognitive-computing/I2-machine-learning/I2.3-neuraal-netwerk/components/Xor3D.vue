@@ -260,7 +260,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 .x3-hulp { position: absolute; left: 10px; bottom: 6px; margin: 0; font-size: 14px; color: var(--c-moss); pointer-events: none; }
 .x3-paneel { display: flex; flex-direction: column; gap: 8px; }
 .x3-tabel { border-collapse: collapse; font-size: 16px; width: 100%; }
-.x3-tabel th, .x3-tabel td { padding: 2px 6px; text-align: center; border-bottom: 1px solid rgb(31 29 82 / 0.15); }
+.x3-tabel th, .x3-tabel td { padding: 2px 6px; text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--c-ink) 15%, transparent); }
 .x3-tabel td { font-family: var(--f-mono); }
 .x3-tabel tr.is-fout td { color: #d62828; font-weight: 700; }
 .slidev-layout p.x3-goed { margin: 0; font-size: 18px; }

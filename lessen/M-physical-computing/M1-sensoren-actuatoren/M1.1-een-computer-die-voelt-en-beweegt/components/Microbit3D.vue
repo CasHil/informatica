@@ -349,7 +349,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen }) => {
 .mb3-doek.is-kantel canvas { cursor: grab; touch-action: none; }
 .mb3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }
 .mb3-label { position: absolute; transform: translate(-50%, -140%); background: var(--c-forest); color: var(--c-cream); font-size: 16px; font-weight: 700; padding: 2px 10px; border-radius: 999px; pointer-events: none; transition: opacity 0.25s ease; white-space: nowrap; }
-.mb3-meting { position: absolute; left: 18px; top: 18px; background: rgb(251 247 236 / 0.92); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
+.mb3-meting { position: absolute; left: 18px; top: 18px; background: color-mix(in srgb, var(--c-cream) 92%, transparent); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
 .mb3-as { display: grid; grid-template-columns: 82px 60px 1fr; align-items: center; gap: 8px; }
 .mb3-as code { font-family: var(--f-mono); font-size: 16px; }
 .mb3-as b { font-family: var(--f-mono); font-size: 18px; text-align: right; }

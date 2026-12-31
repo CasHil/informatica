@@ -83,7 +83,7 @@ const tabel = Array.from({ length: 8 }, (_, i) => {
 .mh-tabel th, .mh-tabel td { padding: 3px 18px 3px 0 !important; }
 .mh-tabel tr { transition: opacity 0.3s ease, background-color 0.3s ease; }
 .mh-tabel tr.is-nu { background: var(--c-sunflower); }
-.mh-tabel tr.is-weg { color: #5F5D84; text-decoration: line-through; }
+.mh-tabel tr.is-weg { color: var(--c-muted); text-decoration: line-through; }
 @container dia (max-width: 700px) {
   .mh { flex-direction: column; gap: 8px; }
   .mh-svg { width: 100%; height: auto; }

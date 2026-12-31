@@ -40,7 +40,7 @@ const regels = computed(() => {
 .st-titel { font-weight: 800; color: var(--c-forest); font-size: 22px; margin-bottom: 8px; }
 .st-code {
   font-family: var(--f-mono); font-size: 17px; line-height: 1.5;
-  background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 16px; margin: 0;
+  background: var(--c-track); border-radius: var(--r-sm); padding: 14px 16px; margin: 0;
   min-height: 200px; white-space: pre-wrap;
 }
 .st-code span { display: block; }

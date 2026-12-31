@@ -75,7 +75,7 @@ const namen = ['A', 'B']
 .dz-knop { font-family: var(--f-sans); font-size: 18px; font-weight: 700; border: 0; border-radius: 6px; padding: 8px 12px; cursor: pointer; background: var(--c-sage); color: var(--c-forest); }
 .dz-knop.is-aan { background: var(--c-sunflower); color: var(--c-ink); }
 .dz-lamp { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 700; background: var(--c-forest-deep); color: var(--c-sage); box-shadow: inset 0 0 0 3px var(--c-moss); transition: background-color 0.2s ease; }
-.dz-lamp.is-aan { background: var(--c-sunflower); color: var(--c-ink); box-shadow: 0 0 0 6px rgba(242, 183, 5, 0.35); }
+.dz-lamp.is-aan { background: var(--c-sunflower); color: var(--c-ink); box-shadow: 0 0 0 6px color-mix(in srgb, var(--c-sunflower) 35%, transparent); }
 .dz-log { margin: 6px auto 4px !important; font-size: 19px !important; }
 .dz-log th, .dz-log td { text-align: center !important; padding: 0 14px !important; }
 .dz-log td.dz-uit { font-weight: 700; color: var(--c-forest); }

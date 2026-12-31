@@ -96,8 +96,8 @@ const tekst = computed(() => {
 .tf { width: 860px; max-width: 100%; margin-top: 4px; }
 .tf-rij { display: flex; gap: 14px; align-items: flex-start; }
 .tf-svg { width: 520px; flex: none; max-width: 100%; }
-.tf-as text { font-size: 15px; fill: rgb(31 29 82 / 0.65); }
-.tf-raster { stroke: rgb(31 29 82 / 0.1); stroke-width: 1; }
+.tf-as text { font-size: 15px; fill: color-mix(in srgb, var(--c-ink) 65%, transparent); }
+.tf-raster { stroke: color-mix(in srgb, var(--c-ink) 10%, transparent); stroke-width: 1; }
 .tf-echt { fill: none; stroke: var(--c-sunflower); stroke-width: 6; opacity: 0.9; }
 .tf-lijn { fill: none; stroke-width: 3; transition: opacity 0.3s ease; }
 .tf-label { font-size: 16px; font-weight: 700; fill: var(--c-ink); }

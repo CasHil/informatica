@@ -117,8 +117,8 @@ const { W, H, L, R, px, py } = tekenvlak(460)
 .mv-kop, .mv-rij { display: grid; grid-template-columns: 1fr 78px 78px; gap: 6px; align-items: center; border-bottom: 1px solid var(--c-sage); padding: 4px 0; }
 .mv-kop { font-size: 16px; color: var(--c-moss); border-bottom: 2px solid var(--c-forest); }
 .mv-rij b { font-variant-numeric: tabular-nums; text-align: center; color: var(--c-forest); min-height: 1.4em; }
-.mv-rij.is-uit { border-bottom: 1px dashed #5F5D84; }
-.mv-rij.is-uit span, .mv-rij.is-uit b { color: #5F5D84; font-weight: 400; }
+.mv-rij.is-uit { border-bottom: 1px dashed var(--c-muted); }
+.mv-rij.is-uit span, .mv-rij.is-uit b { color: var(--c-muted); font-weight: 400; }
 .mv-rij.is-noor span { color: var(--c-forest); font-weight: 700; }
 .mv-rij.is-daan span { color: var(--c-moss); font-weight: 700; }
 .slidev-layout p.mv-uitleg { font-size: 22px; margin-top: 12px; min-height: 3em; }

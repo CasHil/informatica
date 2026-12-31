@@ -365,25 +365,25 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 .dl-tik { font-size: 12px; fill: var(--c-moss); }
 .dl-rest { stroke: #d62828; stroke-width: 1.5; stroke-dasharray: 3 3; }
 .dl-lijn { stroke: var(--c-ink); stroke-width: 3; stroke-linecap: round; }
-.dl-punt { fill: var(--c-sunflower, #f2b705); stroke: var(--c-ink); stroke-width: 1.5; }
+.dl-punt { fill: var(--c-sunflower); stroke: var(--c-ink); stroke-width: 1.5; }
 .dl-meting { display: flex; flex-direction: column; gap: 0; font-size: 15px; color: var(--c-moss); font-variant-numeric: tabular-nums; }
 .dl-meting b { font-family: var(--f-mono); color: var(--c-ink); }
 .dl-meting .dl-fout { font-size: 22px; font-weight: 700; color: var(--c-ink); }
 .slidev-layout p.dl-tekst { margin: 0; font-size: 17px; line-height: 1.35; min-height: 4.05em; }
-.dl-zelf { margin: 0; padding: 10px 12px 12px; border: 0; border-radius: var(--r-sm); background: #f3eddd; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.dl-zelf { margin: 0; padding: 10px 12px 12px; border: 0; border-radius: var(--r-sm); background: var(--c-track); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .dl-zelf legend { float: left; width: 100%; padding: 0; margin: 0 0 2px; font-size: 13px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--c-moss); }
 .dl-rij { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
 .dl-label { font-size: 15px; font-weight: 600; }
-.dl-keuze { display: inline-flex; padding: 3px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #e6dec9; }
+.dl-keuze { display: inline-flex; padding: 3px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px var(--c-rule); }
 .dl-keuze button { font: 600 14px/1 var(--f-sans, inherit); font-variant-numeric: tabular-nums; min-height: 30px; padding: 0 9px; border: 0; border-radius: 999px; background: transparent; color: var(--c-ink); cursor: pointer; transition: background-color 150ms, color 150ms; }
-.dl-keuze button[aria-pressed=true] { background: var(--c-ink); color: #fbf7ec; }
+.dl-keuze button[aria-pressed=true] { background: var(--c-ink); color: var(--c-cream); }
 .dl-schakel { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--f-sans, inherit); padding: 0; border: 0; background: none; color: var(--c-ink); cursor: pointer; min-height: 32px; }
-.dl-schakel span { position: relative; width: 36px; height: 22px; border-radius: 999px; background: #d6d3e8; transition: background-color 150ms; }
-.dl-schakel span::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(31 29 82 / 0.3); transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1); }
+.dl-schakel span { position: relative; width: 36px; height: 22px; border-radius: 999px; background: var(--c-sage); transition: background-color 150ms; }
+.dl-schakel span::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px color-mix(in srgb, var(--c-ink) 30%, transparent); transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1); }
 .dl-schakel[aria-checked=true] span { background: var(--c-ink); }
 .dl-schakel[aria-checked=true] span::after { transform: translateX(14px); }
 .dl-zelf .les-knop { margin-left: auto; }
-.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid var(--c-sunflower); outline-offset: 2px; }
 @container dia (max-width: 700px) {
   .dl { grid-template-columns: 1fr; width: 100%; gap: 14px; }
   .dl-as, .dl-min { font-size: 16px; }

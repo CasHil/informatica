@@ -38,11 +38,11 @@ const lichtOp = computed(() => (k.value > 0 ? props.markeer[k.value - 1] : []))
 .fk { display: grid; grid-template-columns: repeat(2, 330px); gap: 10px 16px; margin-top: 14px; }
 .fk-kaart {
   font-family: var(--f-mono); font-size: 24px; line-height: 1; padding: 12px 16px;
-  border-radius: var(--r-sm); background: #F3EDDD; border-left: 6px solid var(--c-sage);
+  border-radius: var(--r-sm); background: var(--c-track); border-left: 6px solid var(--c-sage);
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 .fk-kaart.is-op { background: var(--c-sunflower); border-left-color: var(--c-forest); font-weight: 700; }
-.fk-kaart.is-uit { color: #5f5d84; border-left-style: dashed; border-left-color: #5f5d84; }
+.fk-kaart.is-uit { color: var(--c-muted); border-left-style: dashed; border-left-color: var(--c-muted); }
 @container dia (max-width: 700px) {
   .fk { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 8px; }
   .fk-kaart { font-size: 22px; padding: 10px 12px; overflow-wrap: anywhere; }

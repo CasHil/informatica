@@ -98,13 +98,13 @@ const zin = computed(() => {
 .nm { width: 100%; max-width: 880px; font-size: 16px; }
 .nm-bedien { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; }
 .nm-bedien label { display: flex; flex-direction: column; gap: 3px; font-weight: 700; font-size: 15px; }
-.nm-bedien input[type=text] { font: inherit; font-weight: 600; width: 160px; padding: 5px 8px; border: 2px solid rgb(31 29 82 / 0.3); border-radius: 8px; background: #fffdf6; }
+.nm-bedien input[type=text] { font: inherit; font-weight: 600; width: 160px; padding: 5px 8px; border: 2px solid color-mix(in srgb, var(--c-ink) 30%, transparent); border-radius: 8px; background: #fffdf6; }
 .nm-bedien input.is-fout { border-color: #d62828; }
 .nm-schuif { flex: 1; min-width: 200px; }
 .nm-schuif input { width: 100%; }
 .nm-voorbeelden { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; font-size: 14px; }
-.nm-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid #1f1d52; background: #fffdf6; color: #1f1d52; cursor: pointer; }
-.nm-voorbeelden button:hover { background: #f2b705; }
+.nm-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #fffdf6; color: var(--c-ink); cursor: pointer; }
+.nm-voorbeelden button:hover { background: var(--c-sunflower); }
 .nm-tabel { display: flex; flex-direction: column; gap: 6px; }
 .nm-rij { display: grid; grid-template-columns: 96px 1fr; gap: 8px; align-items: center; }
 .nm-rij.is-uitkomst { margin-bottom: 8px; }
@@ -112,11 +112,11 @@ const zin = computed(() => {
 .nm-groepen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .nm-groep { display: flex; flex-direction: column; align-items: center; min-width: 0; }
 .nm-bits { display: flex; width: 100%; }
-.nm-bit { flex: 1; min-width: 0; text-align: center; font: 700 14px/22px ui-monospace, Menlo, monospace; background: rgb(31 29 82 / 0.07); color: #5F5D84; }
-.nm-bit.is-net { background: #d6d3e8; color: #1f1d52; }
-.is-masker .nm-bit.is-een { background: #1f1d52; color: #fbf7ec; }
-.is-uitkomst .nm-bit.is-net { background: #4a4880; color: #fbf7ec; }
-.is-uitkomst .nm-bit:not(.is-net) { background: rgb(31 29 82 / 0.04); color: #5F5D84; }
+.nm-bit { flex: 1; min-width: 0; text-align: center; font: 700 14px/22px ui-monospace, Menlo, monospace; background: color-mix(in srgb, var(--c-ink) 7%, transparent); color: var(--c-muted); }
+.nm-bit.is-net { background: var(--c-sage); color: var(--c-ink); }
+.is-masker .nm-bit.is-een { background: var(--c-ink); color: var(--c-cream); }
+.is-uitkomst .nm-bit.is-net { background: var(--c-moss); color: var(--c-cream); }
+.is-uitkomst .nm-bit:not(.is-net) { background: color-mix(in srgb, var(--c-ink) 4%, transparent); color: var(--c-muted); }
 .nm-getal { font-weight: 800; font-size: 15px; }
 .nm-leeg { color: #d62828; font-weight: 700; }
 .nm-uit { margin: 6px 0; font-size: 15px; color: #3b3f3c; }
