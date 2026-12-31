@@ -136,7 +136,7 @@ const kleur = (regel: string) => kleurPython(regel, 'cs')
   font-family: var(--f-mono);
   font-size: min(19px, max(14px, calc((var(--paneel) - 28px) / (0.62 * var(--n) + 2.2))));
   line-height: 1.5;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 12px 0;
 }

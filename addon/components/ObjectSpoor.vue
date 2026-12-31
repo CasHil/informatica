@@ -109,7 +109,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
 
 <template>
   <div class="os" :class="{ 'is-klein': klein }">
-    <div class="os-code">
+    <div class="les-spoorcode os-code">
       <div
         v-for="(r, i) in regels"
         :key="i"
@@ -202,14 +202,6 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   gap: 10px 26px;
   align-items: start;
-}
-.os-code {
-  font-family: var(--f-mono);
-  font-size: 18px;
-  line-height: 1.5;
-  background: #F3EDDD;
-  border-radius: var(--r-sm);
-  padding: 10px 0;
 }
 .os.is-klein .os-code { font-size: 16px; line-height: 1.4; padding: 8px 0; }
 .os-regel {

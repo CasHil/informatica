@@ -211,7 +211,7 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
     </div>
     <p class="kk-hulp">Sleep om de kubus te draaien.</p>
     <div class="kk-paneel">
-      <div class="kk-vlak" :style="{ background: css, color: licht ? '#1F1D52' : '#FBF7EC' }">
+      <div class="kk-vlak" :style="{ background: css, color: licht ? 'var(--c-ink)' : 'var(--c-cream)' }">
         <b>{{ hex }}</b>
         <span v-if="naam">{{ naam }}</span>
       </div>
@@ -232,14 +232,14 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 .kk-doek canvas { display: block; cursor: grab; touch-action: none; }
 .kk-doek canvas:active { cursor: grabbing; }
 .kk-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
-.kk-hoek { position: absolute; transform: translate(-50%, -50%); line-height: 22px; transition: background-color 0.2s ease, color 0.2s ease; font-size: 15px; font-weight: 700; color: var(--c-ink); background: rgb(251 247 236 / 0.85); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
+.kk-hoek { position: absolute; transform: translate(-50%, -50%); line-height: 22px; transition: background-color 0.2s ease, color 0.2s ease; font-size: 15px; font-weight: 700; color: var(--c-ink); background: color-mix(in srgb, var(--c-cream) 85%, transparent); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
 .kk-as { position: absolute; transform: translate(-50%, -50%); font-size: 20px; font-weight: 900; pointer-events: none; }
 .kk-as.is-r { color: #d62828; } .kk-as.is-g { color: #1f9d3a; } .kk-as.is-b { color: #2350d8; }
-.kk-hoek.is-nu { background: var(--c-ink); color: #fbf7ec; }
+.kk-hoek.is-nu { background: var(--c-ink); color: var(--c-cream); }
 .slidev-layout p.kk-hulp { grid-column: 1; grid-row: 2; margin: 0; font-size: 15px; color: var(--c-moss); }
 .kk-paneel { grid-column: 2; grid-row: 1 / span 2; }
 .kk-paneel { display: flex; flex-direction: column; gap: 12px; }
-.kk-vlak { height: 110px; border-radius: var(--r-sm); display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: inset 0 0 0 2px rgb(31 29 82 / 0.25); transition: background-color 0.2s ease; }
+.kk-vlak { height: 110px; border-radius: var(--r-sm); display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--c-ink) 25%, transparent); transition: background-color 0.2s ease; }
 .kk-vlak b { font-family: var(--f-mono); font-size: 28px; font-weight: 700; }
 .kk-vlak span { font-size: 18px; font-weight: 700; }
 .kk-schuif { display: grid; grid-template-columns: 64px 1fr 44px; align-items: center; gap: 10px; font-size: 18px; }

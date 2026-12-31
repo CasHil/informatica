@@ -10,6 +10,11 @@ const FOTO_ACHTIG = new Set(['IMG', 'CANVAS', 'VIDEO'])
 const WIT = [255, 255, 255, 1]
 
 function leesKleur(css) {
+  const gemengd = css?.match(/color\(srgb ([^)]+)\)/)
+  if (gemengd) {
+    const [r, g, b, a = 1] = gemengd[1].split(/[ /]+/).map(Number)
+    return [r * 255, g * 255, b * 255, a]
+  }
   const m = css?.match(/rgba?\(([^)]+)\)/)
   if (!m) return null
   const [rood, groen, blauw, dekking = 1] = m[1].split(/[ ,/]+/).filter(Boolean).map(Number)

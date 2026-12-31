@@ -9,16 +9,24 @@
   font-family: var(--f-mono);
   font-size: 20px !important;
   line-height: 1.45 !important;
-  background: #F3EDDD !important;
+  background: var(--c-track) !important;
   border-radius: var(--r-sm);
   padding: 16px 20px !important;
 }
 .slidev-layout :not(pre) > code {
   font-family: var(--f-mono);
   font-size: 0.86em;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: 4px;
   padding: 0.05em 0.3em;
+}
+.les-spoorcode {
+  font-family: var(--f-mono);
+  font-size: 18px;
+  line-height: 1.5;
+  background: var(--c-track);
+  border-radius: var(--r-sm);
+  padding: 10px 0;
 }
 .slidev-layout.is-dark :not(pre) > code {
   background: var(--c-forest-deep);
@@ -91,7 +99,7 @@
    Hier blijven alle regels leesbaar: de andere regels krijgen één rustige kleur die nog
    4,5:1 haalt, de gemarkeerde regel een lichte band met een streep ervoor. */
 .slidev-layout .slidev-code .slidev-code-dishonored { opacity: 1; }
-.slidev-layout .slidev-code .slidev-code-dishonored span { color: #5F5D84 !important; }
+.slidev-layout .slidev-code .slidev-code-dishonored span { color: var(--c-muted) !important; }
 .slidev-layout .slidev-code .slidev-code-highlighted {
   background: #FBF8F0;
   box-shadow: -6px 0 0 #FBF8F0, -10px 0 0 var(--c-forest);
@@ -99,7 +107,7 @@
 }
 
 /* Slidev's line numbers are light grey (about 2:1 on the code background); muted passes AA. */
-.slidev-code-line-numbers .slidev-code code .line::before { color: #5F5D84 !important; opacity: 1 !important; }
+.slidev-code-line-numbers .slidev-code code .line::before { color: var(--c-muted) !important; opacity: 1 !important; }
 
 .slidev-layout .slidev-code-wrapper + p,
 .slidev-layout pre + p {

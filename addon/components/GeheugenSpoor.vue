@@ -100,7 +100,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 
 <template>
   <div class="gs" :class="{ 'is-smal': zonderGeheugen }">
-    <div class="gs-code">
+    <div class="les-spoorcode gs-code">
       <div
         v-for="(r, i) in regels"
         :key="i"
@@ -172,14 +172,6 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   gap: 10px 28px;
   margin-top: 0;
   align-items: start;
-}
-.gs-code {
-  font-family: var(--f-mono);
-  font-size: 18px;
-  line-height: 1.5;
-  background: #F3EDDD;
-  border-radius: var(--r-sm);
-  padding: 10px 0;
 }
 .gs-regel {
   display: flex;

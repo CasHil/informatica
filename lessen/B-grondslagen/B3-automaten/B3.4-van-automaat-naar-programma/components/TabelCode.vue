@@ -62,7 +62,7 @@ const regel = (n: string) => Object.entries(props.tabel[n] ?? {})
 
 <style>
 .tc { display: grid; grid-template-columns: 430px 1fr; column-gap: 28px; align-items: center; margin-top: 10px; }
-.tc-code { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 14px; }
+.tc-code { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 14px; }
 .tc-regel {
   font-family: var(--f-mono);
   font-size: 19px;

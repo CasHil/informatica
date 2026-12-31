@@ -124,30 +124,30 @@ onBeforeUnmount(stopAlles)
   <div class="ng">
     <svg class="ng-svg" viewBox="0 0 620 185" role="img" aria-label="Vier noten als notenschrift, de golf en de samples">
       <!-- notenbalk -->
-      <g stroke="#1F1D52" stroke-width="1">
+      <g stroke="var(--c-ink)" stroke-width="1">
         <line v-for="l in 5" :key="l" :x1="X0 - 70" :x2="X0 + BREED + 10" :y1="20 + (l - 1) * 10" :y2="20 + (l - 1) * 10" />
       </g>
-      <text :x="X0 - 62" y="58" class="ng-sleutel" fill="#1F1D52">&#x1D11E;</text>
+      <text :x="X0 - 62" y="58" class="ng-sleutel" fill="var(--c-ink)">&#x1D11E;</text>
       <g v-for="(n, i) in NOTEN" :key="i" :class="{ 'is-speelt': speelt === i }">
-        <line v-if="n.y === 70" :x1="xVan(start[i]) - 10" :x2="xVan(start[i]) + 10" y1="70" y2="70" stroke="#1F1D52" />
+        <line v-if="n.y === 70" :x1="xVan(start[i]) - 10" :x2="xVan(start[i]) + 10" y1="70" y2="70" stroke="var(--c-ink)" />
         <ellipse :cx="xVan(start[i]) + 4" :cy="n.y" rx="6.5" ry="5"
-          :fill="n.rond ? '#FBF7EC' : (speelt === i ? '#F2B705' : '#1F1D52')" stroke="#1F1D52" stroke-width="1.8"
+          :fill="n.rond ? 'var(--c-cream)' : (speelt === i ? 'var(--c-sunflower)' : 'var(--c-ink)')" stroke="var(--c-ink)" stroke-width="1.8"
           :transform="`rotate(-20 ${xVan(start[i]) + 4} ${n.y})`" />
-        <line v-if="n.stem === 'op'" :x1="xVan(start[i]) + 10" :x2="xVan(start[i]) + 10" :y1="n.y - 1" :y2="n.y - 32" stroke="#1F1D52" stroke-width="1.6" />
-        <line v-else :x1="xVan(start[i]) - 2" :x2="xVan(start[i]) - 2" :y1="n.y + 1" :y2="n.y + 30" stroke="#1F1D52" stroke-width="1.6" />
-        <text :x="xVan(start[i]) + 4" y="95" text-anchor="middle" class="ng-nm" fill="#1F1D52">{{ n.naam }}</text>
-        <text :x="xVan(start[i]) + 4" y="108" text-anchor="middle" class="ng-dur" fill="#4A4880">{{ lengte(n.dur) }}</text>
+        <line v-if="n.stem === 'op'" :x1="xVan(start[i]) + 10" :x2="xVan(start[i]) + 10" :y1="n.y - 1" :y2="n.y - 32" stroke="var(--c-ink)" stroke-width="1.6" />
+        <line v-else :x1="xVan(start[i]) - 2" :x2="xVan(start[i]) - 2" :y1="n.y + 1" :y2="n.y + 30" stroke="var(--c-ink)" stroke-width="1.6" />
+        <text :x="xVan(start[i]) + 4" y="95" text-anchor="middle" class="ng-nm" fill="var(--c-ink)">{{ n.naam }}</text>
+        <text :x="xVan(start[i]) + 4" y="108" text-anchor="middle" class="ng-dur" fill="var(--c-moss)">{{ lengte(n.dur) }}</text>
       </g>
 
       <!-- golf -->
       <g v-if="stap >= 1">
-        <g stroke="#D6D3E8" stroke-dasharray="3 3">
+        <g stroke="var(--c-sage)" stroke-dasharray="3 3">
           <line v-for="(n, i) in NOTEN" :key="i" :x1="xVan(start[i])" :x2="xVan(start[i])" y1="100" y2="180" />
         </g>
-        <line :x1="X0" :x2="X0 + BREED" :y1="GOLF_Y" :y2="GOLF_Y" stroke="#D6D3E8" />
-        <polyline :points="golfPad" fill="none" stroke="#1F1D52" stroke-width="2" stroke-linejoin="round" />
+        <line :x1="X0" :x2="X0 + BREED" :y1="GOLF_Y" :y2="GOLF_Y" stroke="var(--c-sage)" />
+        <polyline :points="golfPad" fill="none" stroke="var(--c-ink)" stroke-width="2" stroke-linejoin="round" />
       </g>
-      <g v-if="stap >= 2" fill="#F2B705" stroke="#1F1D52" stroke-width="0.8">
+      <g v-if="stap >= 2" fill="var(--c-sunflower)" stroke="var(--c-ink)" stroke-width="0.8">
         <circle v-for="(p, i) in stippen" :key="i" :cx="p.x" :cy="p.y" r="2.6" />
       </g>
     </svg>
@@ -184,7 +184,7 @@ svg.ng-svg text.ng-dur { font-size: 10px; font-family: inherit; }
 .ng-knoppen { margin: 0 0 4px; }
 .ng-knoppen .les-knop { padding: 4px 16px; font-size: 16px; }
 .ng-kaarten { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
-.ng-kaart { background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 12px 8px; }
+.ng-kaart { background: var(--c-track); border-radius: var(--r-sm); padding: 6px 12px 8px; }
 .slidev-layout .ng-kaart h4 { margin: 0; font-size: 18px; font-weight: 800; color: var(--c-forest); }
 .ng-kaart h4 span { font-weight: 500; font-size: 14px; color: var(--c-moss); }
 .slidev-layout .ng-kaart p { font-size: 19px; margin: 3px 0 0; line-height: 1.25; }

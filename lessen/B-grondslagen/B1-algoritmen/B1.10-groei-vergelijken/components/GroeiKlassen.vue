@@ -88,7 +88,7 @@ const tekst = computed(() => {
           <path v-for="k in zichtbaar" :key="k.naam" :d="pad(k.f)" fill="none" :stroke="k.kleur" stroke-width="3.5" stroke-linecap="round" />
           <template v-if="stap >= 6">
             <path :d="pad(MET_CONSTANTE)" fill="none" stroke="#d62828" stroke-width="3.5" />
-            <path :d="pad(KWADRAAT)" fill="none" stroke="#f2b705" stroke-width="3.5" />
+            <path :d="pad(KWADRAAT)" fill="none" stroke="var(--c-sunflower)" stroke-width="3.5" />
           </template>
         </g>
       </svg>
@@ -97,7 +97,7 @@ const tekst = computed(() => {
       </div>
       <div class="gk-legenda" v-else>
         <span class="gk-item"><i style="background: #d62828" />3n² + 50n</span>
-        <span class="gk-item"><i style="background: #f2b705" />n²</span>
+        <span class="gk-item"><i style="background: var(--c-sunflower)" />n²</span>
       </div>
     </div>
     <table v-if="stap >= 7" class="gk-tabel">
@@ -114,17 +114,17 @@ const tekst = computed(() => {
 .gk { width: 100%; max-width: 880px; }
 .gk-boven { display: grid; grid-template-columns: 1fr 150px; gap: 12px; align-items: center; }
 .gk-svg { width: 100%; height: auto; max-height: 260px; }
-.gk-as line { stroke: rgb(31 29 82 / 0.5); stroke-width: 1.5; }
-.gk-as .gk-raster { stroke: rgb(31 29 82 / 0.1); }
-.gk-as text { font-size: var(--gk-as, 12px); fill: rgb(31 29 82 / 0.7); }
+.gk-as line { stroke: color-mix(in srgb, var(--c-ink) 50%, transparent); stroke-width: 1.5; }
+.gk-as .gk-raster { stroke: color-mix(in srgb, var(--c-ink) 10%, transparent); }
+.gk-as text { font-size: var(--gk-as, 12px); fill: color-mix(in srgb, var(--c-ink) 70%, transparent); }
 .gk-as .gk-n { font-weight: 800; font-size: var(--gk-n, 14px); }
 .gk-legenda { display: grid; gap: 6px; font-size: 18px; font-weight: 700; }
 .gk-item { display: flex; align-items: center; gap: 8px; transition: opacity 300ms ease; }
-.gk-item.is-uit { color: #5F5D84; text-decoration: line-through; }
+.gk-item.is-uit { color: var(--c-muted); text-decoration: line-through; }
 .gk-item.is-uit i { opacity: 0.35; }
 .gk-legenda i { width: 22px; height: 6px; border-radius: 3px; display: inline-block; }
 .gk-tabel { border-collapse: collapse; margin: 6px 0 0; font-size: 16px; font-variant-numeric: tabular-nums; }
-.gk-tabel th, .gk-tabel td { padding: 3px 14px; text-align: right; border-bottom: 1px solid rgb(31 29 82 / 0.12); }
+.gk-tabel th, .gk-tabel td { padding: 3px 14px; text-align: right; border-bottom: 1px solid color-mix(in srgb, var(--c-ink) 12%, transparent); }
 .gk-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
 @container dia (max-width: 700px) { .gk-boven { grid-template-columns: 1fr; } .gk-svg { max-height: none; } .gk-legenda { grid-template-columns: repeat(2, auto); justify-content: start; gap: 6px 24px; } }
 @media (prefers-reduced-motion: reduce) { .gk-item { transition: none; } }

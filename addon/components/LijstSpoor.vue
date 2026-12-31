@@ -197,7 +197,7 @@ const toon = (w: Waarde | undefined) => toonPython(w ?? '')
   font-family: var(--f-mono);
   font-size: 19px;
   line-height: 1.5;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 12px 0;
 }

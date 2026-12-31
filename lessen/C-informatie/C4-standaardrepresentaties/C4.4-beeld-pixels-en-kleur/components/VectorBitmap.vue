@@ -138,7 +138,7 @@ lijn ({{ lijn.x1 }}, {{ lijn.y1 }}) naar ({{ lijn.x2 }}, {{ lijn.y2 }}) dikte {{
 .vb2-zoom input { width: 220px; }
 .vb2-zoom b { font-size: 26px; color: var(--c-forest); min-width: 3.2em; }
 .vb2-paneel { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; align-items: start; }
-.vb2-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 12px 10px; min-width: 0; }
+.vb2-kol { background: var(--c-track); border-radius: var(--r-sm); padding: 8px 12px 10px; min-width: 0; }
 .slidev-layout .vb2-kol h4 { margin: 0 0 6px; font-size: 19px; font-weight: 800; color: var(--c-forest); }
 .vb2-kol h4 span { font-weight: 500; font-size: 14px; color: var(--c-moss); }
 .vb2-rij { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; }

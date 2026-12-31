@@ -123,7 +123,7 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
 <style>
 .ps { display: grid; grid-template-columns: 492px 1fr; column-gap: 20px; row-gap: 4px; margin-top: -6px; }
 .ps-links { display: flex; flex-direction: column; gap: 14px; }
-.ps-code { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 6px; }
+.ps-code { background: var(--c-track); border-radius: var(--r-sm); padding: 8px 6px; }
 .ps-regel {
   display: flex;
   font-family: var(--f-mono);
@@ -152,7 +152,7 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
   border-radius: var(--r-sm);
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
-.ps-vak.is-gelezen { background: transparent; color: #5F5D84; text-decoration: line-through; box-shadow: inset 0 0 0 2px #5F5D84; }
+.ps-vak.is-gelezen { background: transparent; color: var(--c-muted); text-decoration: line-through; box-shadow: inset 0 0 0 2px var(--c-muted); }
 .ps-vak.is-nu { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-forest); }
 .ps-vak.is-nu::before {
   content: '';
