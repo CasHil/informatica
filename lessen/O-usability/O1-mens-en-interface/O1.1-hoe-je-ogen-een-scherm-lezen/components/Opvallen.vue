@@ -101,7 +101,7 @@ function zetVeel(v: boolean) { veel.value = v; ronde.value++; toon.value = false
 .opv-rij { display: flex; gap: 8px; align-items: center; }
 .opv-ruimte { flex: 1; }
 .slidev-layout p.opv-opdracht { font-size: var(--t-heading); font-weight: 700; margin: 0; }
-.opv-bord { width: 660px; height: 272px; background: #F3EDDD; border-radius: var(--r-sm); }
+.opv-bord { width: 660px; height: 272px; background: var(--c-track); border-radius: var(--r-sm); }
 .opv-ring { animation: opv-in 0.3s ease-out both; transform-box: fill-box; transform-origin: center; }
 @keyframes opv-in { from { opacity: 0; transform: scale(1.8); } to { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .opv-ring { animation: none; } }

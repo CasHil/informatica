@@ -146,7 +146,7 @@ clicks: 3
 
 <style>
 .st { display: flex; flex-direction: column; gap: 14px; margin-top: 12px; }
-.st-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; }
+.st-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; }
 .st-rij b { color: var(--c-forest); margin-right: 8px; }
 .st-rij i { font-style: normal; font-weight: 900; color: var(--c-forest); }
 .st-zeker { background: var(--c-sunflower); }
@@ -198,7 +198,7 @@ clicks: 3
 .uk { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .uk-kop, .uk-rij { display: grid; grid-template-columns: 230px 1fr 1fr; gap: 14px; align-items: center; }
 .uk-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.uk-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.uk-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
 .uk-rij b { color: var(--c-forest); }
 </style>
 
@@ -246,7 +246,7 @@ Hoe kan dat? Wat telt als "in gevaar"? Overleg met je buur.
 
 <style>
 .on { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 10px; }
-.on-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 24px; text-align: center; }
+.on-kol { background: var(--c-track); border-radius: var(--r-sm); padding: 24px; text-align: center; }
 .on-g { font-size: 52px; white-space: nowrap; font-weight: 900; color: var(--c-forest); line-height: 1; }
 .on-t { font-size: 22px; margin-top: 12px; color: var(--c-moss); }
 </style>

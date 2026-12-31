@@ -86,6 +86,6 @@ const nuTik = computed(() => stap.value)
 .tk-bol.is-leeg { border-color: var(--c-moss); }
 .tk-bol.is-ster { background: var(--c-sunflower); border-color: var(--c-sunflower); }
 .tk-status { font-size: 21px; margin-top: 6px; color: var(--c-ink); min-height: 1.3em; }
-.tk-status.is-voorbij { font-weight: 700; color: var(--c-forest); background: rgba(242, 183, 5, 0.3); display: inline-block; padding: 0 8px; border-radius: 6px; }
+.tk-status.is-voorbij { font-weight: 700; color: var(--c-forest); background: color-mix(in srgb, var(--c-sunflower) 30%, transparent); display: inline-block; padding: 0 8px; border-radius: 6px; }
 .slidev-layout p.tk-bijschrift { font-size: 20px; color: var(--c-moss); margin-top: 4px; }
 </style>
