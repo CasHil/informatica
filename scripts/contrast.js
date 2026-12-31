@@ -21,6 +21,8 @@ function leesKleur(css) {
   return [rood, groen, blauw, dekking]
 }
 
+const vulKleur = (fill) => (/^(rgb|color)/.test(fill ?? '') ? leesKleur(fill) : null)
+
 function metDekking(kleur, factor) {
   return kleur && [kleur[0], kleur[1], kleur[2], kleur[3] * factor]
 }
@@ -85,7 +87,7 @@ const teToetsen = (el) => heeftEigenTekst(el) && !isVerborgen(el) && !el.closest
 function tekstKleur(el) {
   const s = getComputedStyle(el)
   if (!(el instanceof SVGElement)) return metDekking(leesKleur(s.color), dekkingVan(el))
-  return metDekking(leesKleur(s.fill?.startsWith('rgb') ? s.fill : s.color), dekkingVan(el) * Number(s.fillOpacity || 1))
+  return metDekking(vulKleur(s.fill) ?? leesKleur(s.color), dekkingVan(el) * Number(s.fillOpacity || 1))
 }
 
 function markeerLaag(e, pseudo) {
@@ -100,7 +102,7 @@ function markeerLaag(e, pseudo) {
 
 function lagenVan(e, s) {
   if (e instanceof SVGElement) {
-    const vlak = SVG_VLAKKEN.has(e.tagName) && s.fill.startsWith('rgb') ? leesKleur(s.fill) : null
+    const vlak = SVG_VLAKKEN.has(e.tagName) ? vulKleur(s.fill) : null
     return [metDekking(vlak, Number(s.fillOpacity || 1) * dekkingVan(e))].filter(isZichtbaar)
   }
   const markering = ['::after', '::before'].map((pseudo) => markeerLaag(e, pseudo)).filter(Boolean)
