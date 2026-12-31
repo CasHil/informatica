@@ -1,4 +1,4 @@
-.maker { --lijn: rgb(from var(--ink) r g b / 0.14); --schaduw: 0 1px 2px rgb(from var(--ink) r g b / 0.06), 0 12px 32px -12px rgb(from var(--ink) r g b / 0.18); }
+.maker { --lijn: rgb(var(--ink-rgb) / 0.14); --schaduw: 0 1px 2px rgb(var(--ink-rgb) / 0.06), 0 12px 32px -12px rgb(var(--ink-rgb) / 0.18); }
 .maker .paneel { margin-bottom: 28px; }
 .maker :is(button, input, select) { font-family: var(--sans); }
 .maker button { touch-action: manipulation; }
@@ -35,7 +35,7 @@
 .stappen button { width: 44px; height: 44px; border: 1px solid var(--lijn); background: var(--wit); color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; }
 .stappen button:first-child { border-radius: 10px 0 0 10px; }
 .stappen button:last-child { margin-left: -1px; border-radius: 0 10px 10px 0; }
-.stappen button:disabled { opacity: 1; color: rgb(from var(--ink) r g b / 0.3); }
+.stappen button:disabled { opacity: 1; color: rgb(var(--ink-rgb) / 0.3); }
 .meter { position: relative; grid-column: 1 / 3; height: 8px; border-radius: 4px; background: var(--rule); }
 .meter > span { display: block; width: var(--deel); height: 100%; border-radius: 4px; transition: width 420ms var(--curve); }
 .meter::after { content: ""; position: absolute; top: -4px; left: calc(var(--doel) - 1.5px); width: 3px; height: 16px; border-radius: 2px; background: var(--accent); box-shadow: 0 0 0 1.5px var(--page); transition: left 420ms var(--curve); }
@@ -74,14 +74,14 @@
 .vraag-knoppen { display: flex; align-items: center; margin-left: auto; }
 .ruil { min-height: 44px; padding: 0 12px; border: 1px solid var(--lijn); border-radius: 10px; background: var(--wit); color: var(--ink); font-size: 16px; font-weight: 700; cursor: pointer; transition: background-color 150ms var(--zacht); }
 .ruil:hover { background: var(--track); }
-.erbij { width: 100%; min-height: 60px; margin-top: 20px; border: 2px dashed rgb(from var(--ink) r g b / 0.28); border-radius: 12px; background: none; color: var(--ink); font-size: 17px; font-weight: 700; cursor: pointer; transition: background-color 150ms var(--zacht), border-color 150ms var(--zacht); }
+.erbij { width: 100%; min-height: 60px; margin-top: 20px; border: 2px dashed rgb(var(--ink-rgb) / 0.28); border-radius: 12px; background: none; color: var(--ink); font-size: 17px; font-weight: 700; cursor: pointer; transition: background-color 150ms var(--zacht), border-color 150ms var(--zacht); }
 .erbij:not(:disabled):hover { border-color: var(--ink); background: var(--track); }
 
 .slepen { user-select: none; -webkit-user-select: none; cursor: grabbing; }
 .slepen .toetsvraag { padding: 8px 0; transition: transform 220ms var(--curve); }
 .slepen .toetsvraag > :not(.vraag-kop) { display: none; }
 .slepen .kort { display: block; flex: 1; min-width: 0; margin: 0 8px; overflow: hidden; color: var(--muted); font-size: 16px; white-space: nowrap; text-overflow: ellipsis; }
-.slepen .vast { position: relative; z-index: 2; margin: 0 -12px; padding: 8px 12px; border: 0; border-radius: 12px; box-shadow: 0 0 0 2px var(--ink), 0 18px 36px -10px rgb(from var(--ink) r g b / 0.4); transition: none; }
+.slepen .vast { position: relative; z-index: 2; margin: 0 -12px; padding: 8px 12px; border: 0; border-radius: 12px; box-shadow: 0 0 0 2px var(--ink), 0 18px 36px -10px rgb(var(--ink-rgb) / 0.4); transition: none; }
 .slepen .greep { cursor: grabbing; }
 
 .onderbalk { position: fixed; z-index: 5; inset: auto 0 0; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 16px; padding: 10px 20px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--lijn); background: var(--page); color: var(--ink); font-size: 16px; font-weight: 700; }
@@ -96,7 +96,7 @@
 
 .kiezer { width: 100%; max-width: none; height: 92dvh; max-height: none; margin: auto 0 0; padding: 0; border: 0; border-radius: 18px 18px 0 0; background: var(--page); color: var(--body); overflow: hidden; }
 .kiezer[open] { display: flex; flex-direction: column; animation: omhoog 320ms var(--curve); }
-.kiezer::backdrop { background: rgb(from var(--ink) r g b / 0.45); animation: verschijn 200ms; }
+.kiezer::backdrop { background: rgb(var(--ink-rgb) / 0.45); animation: verschijn 200ms; }
 @keyframes omhoog { from { transform: translateY(60px); opacity: 0; } }
 @keyframes opzij { from { transform: translateX(60px); opacity: 0; } }
 @keyframes verschijn { from { opacity: 0; } }
