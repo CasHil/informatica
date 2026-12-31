@@ -71,7 +71,7 @@ const past = (id: string) => cumul[id] <= BUDGET
   .so-kop { display: none; }
   .so-rij { grid-template-columns: 1fr 1fr; height: 108px; row-gap: 4px; padding: 6px 12px; align-content: center; }
   .so-tekst { grid-column: 1 / -1; }
-  .so-rij > span[data-k]::before { content: attr(data-k); color: var(--c-muted-text); font-weight: 400; }
+  .so-rij > span[data-k]::before { content: attr(data-k); color: var(--c-muted); font-weight: 400; }
   .so-rij.is-ja > span[data-k]::before { color: var(--c-ink); }
   .so-rij.is-nee > span[data-k]::before { color: var(--c-muted); }
   .so-besluit::before { content: '' !important; }
