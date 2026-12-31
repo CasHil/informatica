@@ -88,7 +88,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | --- | --- | --- | --- | --- | --- |
 | 1a | 4 | Bij welk loket hoort `bakkerij.example`? | U | 1 | Wijs de regel `bakkerij` bij loket R aan |
 | 1b | 8 | Is jouw telefoon de resolver? (ja of nee) | Nee | 1 | Slide 7, klik 1: je vraagt de resolver, die zoekt voor je |
-| 1c | 8 | De wortelserver zegt: "vraag de .example-server". Is dat een verwijzing of een adres? | Verwijzing | 1 | Slide 7, klik 3: een adres staat in het geel |
+| 1c | 8 | De wortelserver zegt: "vraag de .example-server". Is dat een verwijzing of een adres? | Verwijzing | 1 | Slide 7, klik 3: een adres staat in het blauw |
 | 1 | 8 | In welke volgorde zoekt de resolver voor www.bakkerij.example? | C (wortelserver, .example-server, domeinserver) | 1 | Naam op het bord, met een pijl van rechts naar links |
 | 2 | 10 | De resolver weet www.fietsclub.example. Hoeveel berichten kost mail.fietsclub.example? | B (4) | 2 | Slide 11 klikken en laten tellen |
 | 3 | 13 | TTL 1 uur, adres verandert om 10:20, Noor vraagt om 10:50: welk adres? | A (het oude) | 3 | Slide 12 opnieuw, met een vraag bij elke klik |

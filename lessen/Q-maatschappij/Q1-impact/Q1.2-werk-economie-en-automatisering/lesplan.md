@@ -81,7 +81,7 @@ Zeg erbij: "Dit model is eenvoudig. Een echte winkel kiest zelf hoeveel uur toez
 
 ## Voordoen (hardop denken)
 
-**Slide 14, 4 minuten.** Acht beroepen met het deel van de uren dat een programma kan overnemen. Beslis steeds eerst wanneer een beroep "in gevaar" is, en tel dan. De klas let op welke balken geel zijn en zegt het getal voor je klikt.
+**Slide 14, 4 minuten.** Acht beroepen met het deel van de uren dat een programma kan overnemen. Beslis steeds eerst wanneer een beroep "in gevaar" is, en tel dan. De klas let op welke balken blauw zijn en zegt het getal voor je klikt.
 
 De zinnen per klik staan in de notities.
 

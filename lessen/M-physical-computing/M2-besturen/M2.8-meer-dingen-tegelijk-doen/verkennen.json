@@ -100,7 +100,7 @@
     "component": "MetingToestand",
     "slug": "een-trage-meting-als-toestand",
     "titel": "Een trage meting als toestand",
-    "intro": "Hoe wacht je op een sensor zonder stil te staan? De gele cirkel is de toestand van nu. Klik op **Start**.",
+    "intro": "Hoe wacht je op een sensor zonder stil te staan? De blauwe cirkel is de toestand van nu. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Toestand",

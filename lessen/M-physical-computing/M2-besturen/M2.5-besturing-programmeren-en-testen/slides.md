@@ -52,8 +52,8 @@ De klas kent het diagram van de kamer uit M2.4: aan onder 19,5 graden, uit boven
 Klik 1 en 2: meting 19,4 en 19,8. Links: aan, aan. Rechts: aan, aan. Geen verschil.
 Voor klik 3 vraag ik: "Meting 3 is 20,2. Staat de verwarming aan of uit? Schrijf 'aan' of 'uit' op je wisbordje." Links is het uit (20,2 is niet onder 20). Rechts blijft hij aan: hij is pas uit boven 20,5. Dan klik ik (klik 3) en laat ik zien dat de twee kolommen nu verschillen: dat is al een eerste verrassing.
 Klik 4 tot en met 7: 20,6 (uit), 20,2 (uit, rechts nog steeds uit), 19,8 (links aan, rechts nog uit) en 19,4 (aan). Voor klik 6 vraag ik opnieuw: "19,8: aan of uit?" Eerder was het aan, nu uit.
-Klik 8: de rijen met een verschil zijn geel. "Dezelfde meting, twee antwoorden. Wat weet de besturing rechts wat die links niet weet?" Antwoord: wat er in de vorige metingen gebeurde.
-Ik zeg waarop de klas let: de gele rijen. Een leerling verklaart in eigen woorden waarom dezelfde meting twee antwoorden geeft.
+Klik 8: de rijen met een verschil zijn blauw. "Dezelfde meting, twee antwoorden. Wat weet de besturing rechts wat die links niet weet?" Antwoord: wat er in de vorige metingen gebeurde.
+Ik zeg waarop de klas let: de blauwe rijen. Een leerling verklaart in eigen woorden waarom dezelfde meting twee antwoorden geeft.
 Verbinding: het geheugen rechts is de toestand uit het diagram van M2.4.
 Ik vraag door: "Wat heeft jullie diagram dat dit mogelijk maakt?" Toestanden.
 -->

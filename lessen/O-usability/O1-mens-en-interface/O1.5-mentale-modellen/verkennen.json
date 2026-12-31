@@ -16,7 +16,7 @@
     ],
     "onderschriften": [
       "De lege grafiek: links de temperatuur in graden, onderaan de tijd in uren. De kamer is 12 graden en je wilt 20. De stippellijn bij 20 is het doel.",
-      "De gele stippellijn laat zien wat veel mensen verwachten bij instelling 30: de kamer warmt twee keer zo snel op, net als een kraan die verder openstaat.",
+      "De blauwe stippellijn laat zien wat veel mensen verwachten bij instelling 30: de kamer warmt twee keer zo snel op, net als een kraan die verder openstaat.",
       "Wat er echt gebeurt bij instelling 20: de ketel zet 4 graden per uur erbij. Na 2 uur is het 20 graden en dan stopt de ketel.",
       "Wat er echt gebeurt bij instelling 30: de ketel zet ook 4 graden per uur erbij. De lijn loopt precies even steil als bij 20, niet steiler.",
       "Na 2 uur is de kamer bij allebei 20 graden: even snel. Bij instelling 20 stopt de ketel, bij instelling 30 gaat hij door tot het 30 graden is, na 4,5 uur."
@@ -81,12 +81,12 @@
       "Het ontwerpmodel: hoe het echt werkt. De thermostaat is een aan-uit-schakelaar: de ketel loopt op volle kracht tot de kamer zo warm is als ingesteld. Dat weet de ontwerper.",
       "De interface: wat de gebruiker ziet en kan doen. Hier is dat een draaiknop met getallen. Hoger is meer, en er staat niets over aan of uit.",
       "Het mentale model: wat de gebruiker denkt. Hij ziet een draaiknop en denkt aan een kraan: hoger zetten geeft meer warmte, dus sneller warm.",
-      "Het probleem (geel): het mentale model klopt niet met het ontwerpmodel. De knop lijkt een kraan, maar werkt als een schakelaar. De gebruiker is niet dom, de knop wekt dit beeld op.",
+      "Het probleem (blauw): het mentale model klopt niet met het ontwerpmodel. De knop lijkt een kraan, maar werkt als een schakelaar. De gebruiker is niet dom, de knop wekt dit beeld op.",
       "De verbeterde interface heeft een lampje voor aan of uit en laat de temperatuur en het doel zien. De gebruiker denkt nu aan een schakelaar, en dat past bij het ontwerpmodel."
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar de stap waar een van de drie vakken geel omrand wordt. Waar zit het probleem?",
+        "vraag": "Ga naar de stap waar een van de drie vakken blauw omrand wordt. Waar zit het probleem?",
         "antwoord": "Tussen het ontwerpmodel en het mentale model: de gebruiker denkt aan een kraan (hoger is meer), maar de thermostaat werkt als een schakelaar. De draaiknop wekt dat verkeerde beeld op."
       },
       {
@@ -116,7 +116,7 @@
       "Het ontwerpmodel: slepen binnen één schijf verplaatst het bestand. Slepen naar een andere schijf, zoals een usb-stick, kopieert het.",
       "De interface: het icoon van het bestand gaat mee met de muis en er verschijnt klein het woord Kopiëren.",
       "Het mentale model van Sam: slepen is verplaatsen. Het bestand gaat naar de stick en is op de laptop weg. Dat klopt meestal, bijvoorbeeld bij slepen naar een andere map.",
-      "Het probleem (geel): Sam sleept het bestand naar de stick, maar het staat nog op de laptop. Sam denkt dat er iets misging.",
+      "Het probleem (blauw): Sam sleept het bestand naar de stick, maar het staat nog op de laptop. Sam denkt dat er iets misging.",
       "De verbeterde interface zegt tijdens het slepen Kopiëren naar stick, en daarna staat er dat het origineel nog op de laptop staat. Sams model past nu bij het ontwerpmodel: slepen naar een stick maakt een kopie."
     ],
     "opdrachten": [

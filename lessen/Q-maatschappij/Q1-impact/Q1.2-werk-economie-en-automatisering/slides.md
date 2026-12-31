@@ -268,9 +268,9 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:23 tot 0:27). Acht beroepen met het deel van de uren dat een programma kan overnemen. Bedien deze slide in het venster. De klas zegt het getal voordat ik klik.
-Ik zeg waarop de klas let: welke balken geel zijn en hoeveel dat er zijn. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
+Ik zeg waarop de klas let: welke balken blauw zijn en hoeveel dat er zijn. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
 Klik 0: "Ik zie acht balken. Ik tel nog niet. Eerst moet ik beslissen wanneer een beroep 'in gevaar' is."
-Klik 1: "Ik kies drempel 30%: in gevaar als minstens 30% van de uren kan. Ik tel de gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%."
+Klik 1: "Ik kies drempel 30%: in gevaar als minstens 30% van de uren kan. Ik tel de blauwe balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%."
 Klik 2: "Nu drempel 50%. De bezorger valt af: drie van acht, 37,5%."
 Klik 3: "Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%."
 Klik 4: "Of ik tel niet de beroepen maar alle uren. De balken opgeteld: 270, gedeeld door 8 is 33,75, dus ongeveer 34%."

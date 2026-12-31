@@ -58,7 +58,7 @@ clicks: 20
 <Tikken />
 
 <!--
-ONTDEKKEN (0:06 tot 0:12). Elke klik is één tik in beide apps. Ik klik rustig door tot en met tik 12 (ongeveer een minuut) en laat de klas zien welke bolletjes geel worden.
+ONTDEKKEN (0:06 tot 0:12). Elke klik is één tik in beide apps. Ik klik rustig door tot en met tik 12 (ongeveer een minuut) en laat de klas zien welke bolletjes blauw worden.
 Voordat ik doorklik, voorspelt de klas de twee getallen. De klas let op de teller onder elke rij en een leerling verklaart het verschil.
 Stop na klik 12: "Vanaf nu geven ze geen ster meer. Maar dat weet jij niet. Wat doe je? Hoeveel tikken zonder ster wacht je in A, hoeveel in B?" De klas schrijft twee getallen op het wisbordje en laat ze staan tot slide 5.
 Bij klik 13 tot 20 staat onder elke rij hoeveel tikken achter elkaar zonder ster zijn gevallen, en wanneer dat langer is dan de langste stilte tot dan. In A weet je het na tik 15: elke derde tik was een ster, nu blijft hij weg. In B pas na tik 17: stiltes van vijf tikken waren al normaal.

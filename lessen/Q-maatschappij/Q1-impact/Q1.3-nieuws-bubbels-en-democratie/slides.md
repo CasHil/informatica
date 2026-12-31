@@ -87,9 +87,9 @@ clicks: 8
 
 <!--
 ONTDEKKEN (0:06 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde. Werkblad opdracht 1b: de tabel invullen.
-Klik 0: één geel punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
+Klik 0: één blauw punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
 Ik zeg waarop de klas let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
-Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag beide.
+Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met blauwe rand zag beide.
 In het model zagen de 28 mensen die beide berichten zagen, de correctie gemiddeld ongeveer drie rondes na het bericht.
 Ik zeg: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte groep gebeurt (kan en vinden uit F2.1). Of in het echt onjuist nieuws verder reist dan juist nieuws, is onderzocht: één bekende studie (2018) vond van wel, op Twitter in 2006–2017. Bron: Vosoughi, Roy en Aral, The spread of true and false news online, Science 359(6380), 2018.
 -->

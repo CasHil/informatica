@@ -95,7 +95,7 @@ clicks: 5
 <!--
 ONTDEKKEN (0:11 tot 0:14). Eerst voorspelt de klas, dan klik ik. Ik zeg: "Ik laat de computer 1000 ritten rijden. Teken op je wisbordje hoe je denkt dat de balken eruitzien." Pas daarna klik ik.
 Bij klik 1: één rit, één balk van 100%. Bij klik 2: vijf ritten. Bij klik 3: 30 ritten, vergelijk met de klas op het bord (die lijkt erop). Bij klik 4: 200. Bij klik 5: 1000.
-Bij klik 5 vraag ik: "Wat voor getal staat er nu steeds bij het gemiddelde?" Het gemiddelde blijft rond de 1,7 hangen. De gele driehoek beweegt steeds minder.
+Bij klik 5 vraag ik: "Wat voor getal staat er nu steeds bij het gemiddelde?" Het gemiddelde blijft rond de 1,7 hangen. De blauwe driehoek beweegt steeds minder.
 Eén rit zegt bijna niets, veel ritten zeggen bijna alles. De ritten komen uit echt Python (random.seed(3)): geen toverij, hetzelfde programma dat ze straks zelf draaien.
 -->
 
@@ -147,7 +147,7 @@ random.random() < 0.25   # in 25% van de gevallen waar
 </div>
 
 <!--
-UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: random.random() geeft een getal van 0 tot 1, alle getallen even waarschijnlijk. Het geel is het stuk onder 0,25: een kwart van de balk, dus een kwart van de gevallen.
+UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: random.random() geeft een getal van 0 tot 1, alle getallen even waarschijnlijk. Het blauw is het stuk onder 0,25: een kwart van de balk, dus een kwart van de gevallen.
 Dat doe ik nog niet: hoe de computer dat getal maakt (komt bij stap 3), en andere functies uit random.
 Kans 1/3 schrijf je als 1 / 3: Python rekent dat uit, je hoeft het niet af te ronden.
 -->

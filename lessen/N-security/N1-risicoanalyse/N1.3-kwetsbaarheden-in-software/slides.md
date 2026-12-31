@@ -154,9 +154,9 @@ clicks: 2
 ]" />
 
 <!--
-UITLEG stap 1, vervolg (0:14 tot 0:16). Eerst laat ik de klas voorspellen: "Wat doet bestel_veilig met -3?" Dan klik ik: klik 1 (zonder controle, de schadelijke uitkomsten geel) en klik 2 (met controle).
-De klas let op de gele cellen; een leerling verklaart waarom 2.5 wordt afgewezen. Het enige geldige geval, 2, blijft 5.0. Dit is dezelfde tabel als op slide 4, nu met controle. Alle andere invoer wordt afgewezen. 2.5 broodjes is geen heel getal.
-Ik wijs op de gele cellen: hier zat de kwetsbaarheid. Die zijn nu weg.
+UITLEG stap 1, vervolg (0:14 tot 0:16). Eerst laat ik de klas voorspellen: "Wat doet bestel_veilig met -3?" Dan klik ik: klik 1 (zonder controle, de schadelijke uitkomsten blauw) en klik 2 (met controle).
+De klas let op de blauwe cellen; een leerling verklaart waarom 2.5 wordt afgewezen. Het enige geldige geval, 2, blijft 5.0. Dit is dezelfde tabel als op slide 4, nu met controle. Alle andere invoer wordt afgewezen. 2.5 broodjes is geen heel getal.
+Ik wijs op de blauwe cellen: hier zat de kwetsbaarheid. Die zijn nu weg.
 -->
 
 ---

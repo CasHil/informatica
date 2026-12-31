@@ -48,9 +48,9 @@ Ik heb er 3 nodig. En iemand die de app niet kent? Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Prototype van Noor uit UX2.3: start, tijd, gegevens, klaar. Ik als maker tik in 3: Afspraak maken, Woensdag 16:00, Bevestig. Eerst voorspellen op het wisbordje: hoeveel tikken heeft een tester nodig die het nooit zag? Ik tel de verdeling op het bord. Pas daarna klik ik.
-Klik 1: tikken 1 en 2. De tweede (geel) is een tik op de titel: er gebeurt niets. Klik 2: tikken 3 en 4. De vierde is Andere tijd kiezen op het scherm gegevens. Klik 3: tikken 5 en 6 en de samenvatting: 6 tikken, 3 nodig.
-Vragen die helpen zonder te verklappen: "Waarom 6 en niet 3?", "Waar zitten de gele cirkels?", "Wat zei de tester volgens jou op dat moment?"
-Waarop de klas let: de gele cirkels. Een leerling verklaart waarom het er zes zijn en geen drie.
+Klik 1: tikken 1 en 2. De tweede (blauw) is een tik op de titel: er gebeurt niets. Klik 2: tikken 3 en 4. De vierde is Andere tijd kiezen op het scherm gegevens. Klik 3: tikken 5 en 6 en de samenvatting: 6 tikken, 3 nodig.
+Vragen die helpen zonder te verklappen: "Waarom 6 en niet 3?", "Waar zitten de blauwe cirkels?", "Wat zei de tester volgens jou op dat moment?"
+Waarop de klas let: de blauwe cirkels. Een leerling verklaart waarom het er zes zijn en geen drie.
 Ik zeg nog niet dat dit een test is; dat komt op de volgende slide.
 -->
 
@@ -62,7 +62,7 @@ build: words
 # Elke extra tik wijst naar een <Marker>probleem</Marker>
 
 <!--
-ONTDEKKEN, de naam (0:06 tot 0:07). De klas heeft het zelf gevonden: de maker weet de weg, een nieuwe tester niet. Het verschil in tikken is het meetteken van UX2.2: je telt, en de gele plekken zijn de problemen. Dit is het idee van het practicum.
+ONTDEKKEN, de naam (0:06 tot 0:07). De klas heeft het zelf gevonden: de maker weet de weg, een nieuwe tester niet. Het verschil in tikken is het meetteken van UX2.2: je telt, en de blauwe plekken zijn de problemen. Dit is het idee van het practicum.
 -->
 
 ---
@@ -239,7 +239,7 @@ Vast? Zie de hints. Thuis: wat niet af is. Vwo ook opdracht 6.
 <Timer :minuten="8" />
 
 <!--
-PRACTICUM C: BIJSTUREN (0:37 tot 0:45). Werkblad opdracht 3 en 4. Ze kijken naar hun eigen notitie: waar zaten de gele cirkels? Ze kiezen één probleem (havo: het probleem met de meeste extra tikken; vwo: ook vergelijken met het cijfer van het gevoel, en uitleggen waarom dit probleem eerst), maken een kopie met de naam v2, doen één wijziging, en schrijven de verwachting op: een getal.
+PRACTICUM C: BIJSTUREN (0:37 tot 0:45). Werkblad opdracht 3 en 4. Ze kijken naar hun eigen notitie: waar zaten de blauwe cirkels? Ze kiezen één probleem (havo: het probleem met de meeste extra tikken; vwo: ook vergelijken met het cijfer van het gevoel, en uitleggen waarom dit probleem eerst), maken een kopie met de naam v2, doen één wijziging, en schrijven de verwachting op: een getal.
 Foute aanpak: twee dingen tegelijk veranderen; een verwachting zonder getal; "het wordt beter". Ik vraag: "Welk getal verwacht je bij de volgende test?"
 Mijlpaal 4 en 5 teken ik af. Wat niet af is, is huiswerk van 10 minuten (versie 2 afmaken en eventueel een korte hertest met een nieuwe tester).
 -->

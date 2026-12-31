@@ -163,7 +163,7 @@ clicks: 6
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: ook de volgorde van de berichten is afgesproken. Denk aan een pannenkoekenhuis waar je via je telefoon bestelt met het bericht BESTEL.
-Vóór elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De gele naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik. De klas let op de gele naam en op wat afwijkt van de voorspelling. Na klik 2 verklaart een leerling waarom de klant niet meteen BESTEL kan sturen.
+Vóór elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De blauwe naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik. De klas let op de blauwe naam en op wat afwijkt van de voorspelling. Na klik 2 verklaart een leerling waarom de klant niet meteen BESTEL kan sturen.
 Klik 1 tot en met 4: de klant begint met HOI en zijn naam, de server zegt OK, de klant bestelt twee jam, de server noemt de prijs. Klik 5 en 6: DAG en DAG.
 Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1. Verwacht: FOUT volgorde.
 Wat hier nog niet aan bod komt: wat er gebeurt als een bericht niet of dubbel aankomt (L1.3) en hoe het bericht zelf door het net gaat (L1.2).

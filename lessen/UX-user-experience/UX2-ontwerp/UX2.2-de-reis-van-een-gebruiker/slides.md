@@ -61,7 +61,7 @@ Bij welke stap het diepst? Steek zoveel vingers op.
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Bij welke stap zakken de meeste lijnen van de klas het diepst?" De klas steekt een tot vijf vingers op: het nummer van de stap.
-Klik 1: vier voorbeeldlijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
+Klik 1: vier voorbeeldlijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de blauwe band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
 De klas let op de stap waar de lijnen zakken; een leerling verklaart waarom ze op dezelfde plek zakken.
 Vragen die helpen zonder te verklappen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat in dat stukje van het scenario?", "Wat zou Noor liever hebben?"
 Dit zijn voorbeeldlijnen. Mijn eigen klas heeft er andere; ik teken er één of twee op het bord als het kan.

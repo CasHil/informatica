@@ -45,7 +45,7 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 | Knipperende rode stip | ja | beweging en kleur |
 | Rustige grijze regel onderaan | nee | |
 | Video die vanzelf begint | ja | beweging (en geluid) |
-| Grote gele knop "Verstuur" | ja, maar hij hoort bij de taak | kleur en grootte |
+| Grote blauwe knop "Verstuur" | ja, maar hij hoort bij de taak | kleur en grootte |
 | Kleine tekst "Stap 2 van 3" | nee | |
 | Pop-up over het formulier | ja | grootte; hij ligt over je taak heen |
 | Veld waarin je typt, krijgt een kleur | ja, maar het helpt de taak | kleur |

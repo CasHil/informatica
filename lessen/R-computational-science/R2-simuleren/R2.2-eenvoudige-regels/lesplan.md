@@ -102,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 5 | Teken de volgende generatie van drie cellen in een rij | Drie cellen onder elkaar | 1 | Cel voor cel samen, zoals op slide 11 |
-| 2 | 11 | Telt een levende cel zichzelf mee als buur, ja of nee? | Nee | 1 | Wijs op slide 11 de acht gele buurvakjes aan: het midden telt niet mee |
+| 2 | 11 | Telt een levende cel zichzelf mee als buur, ja of nee? | Nee | 1 | Wijs op slide 11 de acht blauwe buurvakjes aan: het midden telt niet mee |
 | 3 | 12 | Levend, 4 levende buren: wat wordt hij? | A (dood) | 1 | De drie regels van slide 4 nog eens |
 | 4 | 13 | `rooster[0][1]`, `rooster[2][0]`, `rooster[1][1]` | 1, 1 en 0 | 2 | Wijs drie cellen aan op het bord |
 | 5 | 14 | Je werkt alleen de eerste rij van een rooster bij. Is dat één generatie, ja of nee? | Nee | 1 | Zeg: in één generatie veranderen alle cellen van het hele rooster tegelijk |

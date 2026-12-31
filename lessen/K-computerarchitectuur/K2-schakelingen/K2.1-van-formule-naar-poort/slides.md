@@ -164,12 +164,12 @@ clicks: 3
 
 <!--
 VOORDOEN (0:15 tot 0:19). Doel 2. Eén klik per denkstap. Ik zeg hardop:
-Klik 0: "Dit is een schakeling met drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een blauwe is 0."
+Klik 0: "Dit is een schakeling met drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een blauwe draad is 1, een grijze is 0."
 Klik 1: "Welke poort kan ik nu uitrekenen? De OR: zijn beide ingangen bekend? Ja, A en B. B is 1, dus OR is 1."
 Klik 2: "De NOT heeft maar C nodig. C is 1, NOT draait om: 0."
 Klik 3: "De AND moet wachten tot de OR en de NOT klaar zijn. Nu zijn ze allebei bekend: 1 en 0. AND geeft 0. De lamp blijft uit."
 Regel: een poort kun je pas uitrekenen als al zijn ingangen bekend zijn. Dus van links naar rechts.
-Vóór klik 1 laat ik de klas voorspellen: "Welke draad wordt geel?" Ik laat ze antwoorden voordat ik klik. De klas let op welke draad geel wordt; een leerling legt uit waarom de AND moet wachten.
+Vóór klik 1 laat ik de klas voorspellen: "Welke draad wordt blauw?" Ik laat ze antwoorden voordat ik klik. De klas let op welke draad blauw wordt; een leerling legt uit waarom de AND moet wachten.
 CONTROLE 3 (wisbordje): "Schrijf je bij het doorrekenen van een schakeling de formule korter, ja of nee?" (Nee: je bepaalt van links naar rechts of elke draad 1 of 0 is.)
 -->
 

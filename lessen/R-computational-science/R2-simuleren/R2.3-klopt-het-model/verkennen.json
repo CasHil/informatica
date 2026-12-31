@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "gemiddelde-afwijking",
     "titel": "Gemiddelde afwijking",
-    "intro": "Welk model past beter bij de metingen? De punten zijn metingen van thee, de lijnen zijn model A (donker) en B (geel). Klik op **Start** en daarna op **Volgende**.",
+    "intro": "Welk model past beter bij de metingen? De punten zijn metingen van thee, de lijnen zijn model A (donker) en B (blauw). Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Factor",
@@ -16,7 +16,7 @@
       }
     ],
     "onderschriften": [
-      "De punten zijn de metingen van de thee, elke 5 minuten. De gestippelde lijn is de kamer van 20 graden. Model A (donker) en model B (geel) koelen allebei anders af.",
+      "De punten zijn de metingen van de thee, elke 5 minuten. De gestippelde lijn is de kamer van 20 graden. Model A (donker) en model B (blauw) koelen allebei anders af.",
       "Bij model A staat bij elke meting hoeveel graden het model ernaast zit. Steeds een plus tussen +3,3 en +8,0: model A is te warm en koelt te langzaam af.",
       "Nu hetzelfde voor model B. Steeds een min tussen −1,4 en −7,4: model B is te koud en koelt te snel af.",
       "Je wilt één getal per model. Tel de afwijkingen op zonder plus of min en deel door het aantal metingen. Die gemiddelde afwijking is bij A 6,1 graden en bij B 5,1 graden: B past iets beter."
@@ -59,7 +59,7 @@
       "Factor 0,025: de lijn ligt veel dichter bij de punten. De gemiddelde afwijking daalt naar 1,7 graden.",
       "Factor 0,030: de afwijking is weer iets groter, 2,0 graden. Het model koelt nu al te snel af.",
       "Factor 0,035: de lijn ligt onder de punten. De gemiddelde afwijking is 5,1 graden.",
-      "Factor 0,027 (geel): de lijn loopt bijna door alle punten. De gemiddelde afwijking is 0,6 graden, de kleinste van alle proeven."
+      "Factor 0,027 (blauw): de lijn loopt bijna door alle punten. De gemiddelde afwijking is 0,6 graden, de kleinste van alle proeven."
     ],
     "opdrachten": [
       {
@@ -129,7 +129,7 @@
     "onderschriften": [
       "Metingen van de thee in een glas, elke 5 minuten. Het glas koelt sneller af dan een mok.",
       "Factor 0,028, afgesteld op een mok: de lijn ligt steeds boven de punten. De gemiddelde afwijking is 6,9 graden. Dat past dus niet.",
-      "Een tweede factor, 0,039 (geel), gaat wel door de punten. De gemiddelde afwijking is 0,3 graden. Voor een glas heb je dus een andere factor nodig."
+      "Een tweede factor, 0,039 (blauw), gaat wel door de punten. De gemiddelde afwijking is 0,3 graden. Voor een glas heb je dus een andere factor nodig."
     ],
     "opdrachten": [
       {

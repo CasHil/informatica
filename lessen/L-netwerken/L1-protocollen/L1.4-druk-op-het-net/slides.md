@@ -65,7 +65,7 @@ clicks: 8
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Eén klik is één tik. Ik zeg niets voordat de klas het zelf ziet. Bij elke klik vraag ik eerst: "Wat is de rij na deze tik?"
-Klik 1 tot 3: de rij groeit, er gaat nog niets verloren. Vóór klik 4 vraag ik: "Past het nog?" (rij 3 plus 3 is 6: precies vol). Vóór klik 5: "Nu komen er 3 bij en er is plek voor 2." Het gele blokje is het pakketje dat wegvalt.
+Klik 1 tot 3: de rij groeit, er gaat nog niets verloren. Vóór klik 4 vraag ik: "Past het nog?" (rij 3 plus 3 is 6: precies vol). Vóór klik 5: "Nu komen er 3 bij en er is plek voor 2." Het blauwe blokje is het pakketje dat wegvalt.
 Na klik 8: "Wat merk je als je zelf op dit netwerk zit?" (trager, soms kwijt). De klas let op wanneer de rij vol is en wat er dan gebeurt. Een leerling verklaart in eigen woorden wat er gebeurde. Ik vergelijk het met de voorspellingen van de tweetallen.
 Vraagt iemand "wat als er maar twee afzenders zijn?", dan zeg ik dat de rij leeg blijft en er niets gebeurt. Dat komt terug in opdracht 2.
 Nog geen namen: ik zeg niet "buffer" of "congestie".
@@ -143,7 +143,7 @@ clicks: 6
 VOORDOEN (0:14 tot 0:19). Router met 2 per tik en 6 plekken, binnen per tik: 4, 4, 4, 1, 1, 1. Bij elke klik hoort één tik. Ik zeg elke tik dezelfde drie zinnen: "Wat komt erbij? Past het in de rij? Wat gaat eruit?"
 Klik 1: "Er komen 4 binnen en de rij is leeg. Past alles. De router stuurt 2. Er blijven 2. Het laatste pakketje heeft er 3 voor zich, de router stuurt er 2 per tik: 3 gedeeld door 2, naar beneden afgerond, is 1 tik wachten."
 Klik 2: "Weer 4. De rij had 2, er is plek voor 4, past precies. Router stuurt 2, er blijven 4. Wachttijd 2."
-Klik 3: "Weer 4, maar de rij heeft al 4 van 6. Plek voor 2. Twee pakketjes vallen weg. Dat is in het geel. De router stuurt 2, er blijven 4."
+Klik 3: "Weer 4, maar de rij heeft al 4 van 6. Plek voor 2. Twee pakketjes vallen weg. Dat is in het blauw. De router stuurt 2, er blijven 4."
 Klik 4: "Nu maar 1 binnen. Past. Er gaan er 2 uit, er komt er 1 bij: de rij wordt korter, 3."
 Klik 5 en 6: "De rij loopt leeg: 2, dan 1. De wachttijd gaat omlaag. Het verlies blijft staan: 2 pakketjes zijn weg, die komen niet terug."
 Vanaf klik 3 zeggen de leerlingen de drie vragen mee. Ik benadruk dat de volgorde vastligt: eerst binnen, dan wegvallen, dan versturen.
@@ -229,7 +229,7 @@ clicks: 13
 
 <!--
 UITLEG stap 4 (0:28 tot 0:31). Bij elke klik hoort één ronde. Vóór elke klik vraag ik: "Past het binnen 12?" De klas let op het totaal en op het verschil tussen Sam en Noor. Een leerling verklaart waarom ze naar elkaar toe groeien.
-Klik 1 en 2: ronde 1 is 2 plus 8 is 10, ronde 2 is 3 plus 9 is 12: past (12 is niet meer dan 12). Klik 3: 4 plus 10 is 14, meer dan 12, het gele kader "weg" verschijnt. Daarna sturen beiden de helft: 2 en 5.
+Klik 1 en 2: ronde 1 is 2 plus 8 is 10, ronde 2 is 3 plus 9 is 12: past (12 is niet meer dan 12). Klik 3: 4 plus 10 is 14, meer dan 12, het blauwe kader "weg" verschijnt. Daarna sturen beiden de helft: 2 en 5.
 Klik 4 tot 6: weer één erbij per ronde. Klik 7: ronde 7 is 5 plus 8 is 13, opnieuw weg, daarna 2 en 4.
 Ik wijs op twee dingen. Eén: het totaal gaat omhoog en valt omlaag, een zaagtand. Twee: Sam en Noor komen steeds dichter bij elkaar (verschil eerst 6, dan 3, dan 2, dan 1). Dat komt omdat halveren een groot getal meer laat zakken dan een klein getal. Dit is genoeg voor havo; vwo werkt het uit in opdracht 5.
 Terugvraag van de voorspelling: wie zit na ronde 10 het hoogst? Noor (6 tegen 4).

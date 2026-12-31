@@ -72,7 +72,7 @@ clicks: 3
 ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eerst praat ik, dan klik ik. De klas let op hoeveel rijen er na elk gegeven overblijven. Een leerling verklaart welk gegeven de meeste rijen wegnam.
 Klik 1: "Noor is geboren in 2011." Vier rijen blijven over. Ik vraag: "Is dit genoeg om haar te vinden?"
 Klik 2: "Noor woont in postcode 7412." Twee rijen. "Nog niet."
-Klik 3: "Noor is een meisje." Eén rij. Gele rij: astma. "Wie had dit over Noor verteld? Staat haar naam erin?" Het zijn drie gegevens, geen van drie is geheim.
+Klik 3: "Noor is een meisje." Eén rij. Blauwe rij: astma. "Wie had dit over Noor verteld? Staat haar naam erin?" Het zijn drie gegevens, geen van drie is geheim.
 Terug naar de voorspelling: hoeveel leerlingen zaten goed? Ik vraag: "Welk gegeven hielp het meest? Welk het minst?" (het geboortejaar haalt de meeste rijen weg, geslacht de laatste.)
 Achtergrond voor mezelf: in de VS bleek 87% van de mensen uniek te zijn op postcode, geslacht en geboortedatum (Sweeney, 2000). Later onderzoek vond een lager percentage, rond 63%. Bron: Sweeney (2000), Simple Demographics Often Identify People Uniquely, CMU Data Privacy Working Paper 3; Golle (2006), WPES '06. Ik zeg het pas na de les als iemand ernaar vraagt.
 -->
@@ -184,8 +184,8 @@ VOORDOEN (0:16 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Ik 
 Nieuw idee: de kleinste groep, k. Ik laat de klas naar de kolom Groep kijken: hoeveel rijen zijn precies hetzelfde? De kleinste groep heet k. k = 1 betekent: iemand staat er helemaal alleen in.
 De klas let op de kolom Groep. Na klik 3 verklaart een leerling waarom k steeds groter wordt.
 Voordat ik klik 1 doe, schrijft de klas op het wisbordje: "Hoeveel leden hebben straks nog een eigen rij?" (goed: 4). Voor klik 2 en 3 schrijft de klas k op (goed: 2, daarna 3).
-Klik 1: "Ik maak de postcode grover: 7411 en 7412 worden 741 met een ster. Hoeveel leden staan er nog alleen? Vier gele rijen. k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen."
-Klik 2: "Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen gele rijen meer, de kleinste groep is 2. Wie mijn rij zoekt, vindt twee rijen die passen en weet niet welke van de twee ik ben. Wat kan de club niet meer? Hoeveel leden in 2013 zijn geboren."
+Klik 1: "Ik maak de postcode grover: 7411 en 7412 worden 741 met een ster. Hoeveel leden staan er nog alleen? Vier blauwe rijen. k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen."
+Klik 2: "Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen blauwe rijen meer, de kleinste groep is 2. Wie mijn rij zoekt, vindt twee rijen die passen en weet niet welke van de twee ik ben. Wat kan de club niet meer? Hoeveel leden in 2013 zijn geboren."
 Klik 3: "Nog één stap: het geslacht weg. Groepen van 3, 4 en 5. k is 3. Veiliger, maar de club weet niet meer hoeveel meisjes er zijn. Elke stap maakt mij veiliger en de lijst minder bruikbaar. Dat is de ruil." Dit is dezelfde afweging als in F3.3: wat win je, en wat kost het?
 Vakterm voor mezelf: dit heet k-anonimiteit (Sweeney, 2002). Het woord "generaliseren" noem ik alleen bij vwo.
 -->
@@ -249,7 +249,7 @@ clicks: 1
 <!--
 UITLEG stap 3, deel 1 (0:27 tot 0:29). Eén nieuw idee: een maatregel houdt iets tegen, en laat iets anders open. Dit is het gat van de techniek.
 Voordat ik klik, vraag ik: "Hier is k = 3. Is iedereen veilig?" Ik neem eerst twee antwoorden aan.
-Klik 1: de drie gele rijen: iedereen in die groep heeft diabetes. Wie weet dat Yara in 742* woont en in 2010 is geboren, weet dat ze diabetes heeft, ook al is haar rij niet te vinden. k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden. Havo: ik laat het hierbij. Vwo: dit is het verschil tussen "rij niet te vinden" en "niets te leren" (opdracht 4).
+Klik 1: de drie blauwe rijen: iedereen in die groep heeft diabetes. Wie weet dat Yara in 742* woont en in 2010 is geboren, weet dat ze diabetes heeft, ook al is haar rij niet te vinden. k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden. Havo: ik laat het hierbij. Vwo: dit is het verschil tussen "rij niet te vinden" en "niets te leren" (opdracht 4).
 -->
 
 ---

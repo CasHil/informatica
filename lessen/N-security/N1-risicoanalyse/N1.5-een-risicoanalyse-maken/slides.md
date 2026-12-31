@@ -73,7 +73,7 @@ clicks: 4
 ONTDEKKEN (0:10 tot 0:13). Bij elke klik laat ik de klas eerst voorspellen: "Waar komt A?" De klas zegt het.
 Klik 1: de bolletjes gaan naar hun kolom: alleen kans. A, E en F staan rechts. Ik vraag: "Is dat dezelfde volgorde als jullie stemmen?"
 Klik 2: ook het gevolg. A staat rechtsboven, C linksboven, D en F onderaan. Ik vraag: "Waar zitten de zorgen die jullie kozen?"
-Klik 3: de vakjes krijgen een getal: kans maal gevolg. Donker is hoog (6 of meer), geel midden (3 of 4), licht laag (1 of 2). Ik vraag: "Wat doet het getal met rechtsboven?" Het wordt groot.
+Klik 3: de vakjes krijgen een getal: kans maal gevolg. Donker is hoog (6 of meer), blauw midden (3 of 4), licht laag (1 of 2). Ik vraag: "Wat doet het getal met rechtsboven?" Het wordt groot.
 Klik 4: de lijst op volgorde: A (9), B (6), E (6), C (3), F (3), D (2). Ik vraag: "Wie koos A en B? Wie koos D?" De stemmen op het bord van slide 3 wijken hiervan af; de matrix geeft een goede reden voor de volgorde.
 Dit zijn mijn cijfers. Jullie cijfers mogen anders zijn, als er een reden bij staat.
 De klas let op wat er met de volgorde van hun stemmen gebeurt. Na klik 4 verklaart een leerling waarom C lager staat dan A.

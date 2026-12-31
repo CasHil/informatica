@@ -17,7 +17,7 @@
     "stappen": 2,
     "onderschriften": [
       "Noors werkweek bestaat uit zes taken, samen 36 uur. De balken laten zien hoeveel uur elke taak kost. Producten scannen is de grootste taak: 12 uur.",
-      "Een zelfscankassa neemt 10 van de 12 uur scannen over. Het gele blok is kleiner geworden: nog 2 uur. De andere taken blijven hetzelfde.",
+      "Een zelfscankassa neemt 10 van de 12 uur scannen over. Het blauwe blok is kleiner geworden: nog 2 uur. De andere taken blijven hetzelfde.",
       "Samen: 10 van de 36 uur is ongeveer 28% van Noors week. De andere 26 uur blijven over, ruim 70%. Haar baan wordt kleiner maar verdwijnt niet."
     ],
     "opdrachten": [
@@ -50,11 +50,11 @@
         "uitleg": "Alle waarden bij elkaar opgeteld, gedeeld door het aantal waarden."
       }
     ],
-    "intro": "Hoeveel banen zijn \"in gevaar\" door computers? Je ziet acht beroepen. Klik op **Start** en daarna op **Volgende** en tel de gele balken.",
+    "intro": "Hoeveel banen zijn \"in gevaar\" door computers? Je ziet acht beroepen. Klik op **Start** en daarna op **Volgende** en tel de blauwe balken.",
     "stappen": 4,
     "onderschriften": [
       "Acht beroepen met het deel van de uren dat een programma kan overnemen. Hoeveel van de acht zijn in gevaar? Dat hangt af van de drempel die je kiest.",
-      "Drempel 30%: een beroep telt mee (geel) als minstens 30% van de uren overneembaar is. Dat zijn 4 van de 8 beroepen, dus 50%.",
+      "Drempel 30%: een beroep telt mee (blauw) als minstens 30% van de uren overneembaar is. Dat zijn 4 van de 8 beroepen, dus 50%.",
       "Drempel 50%: alleen kassamedewerker, magazijnmedewerker en administratief medewerker. Dat zijn 3 van de 8, dus 37,5%.",
       "Drempel 70%: alleen de kassamedewerker blijft over. Dat is 1 van de 8, dus 12,5%.",
       "Nu tel je niet beroepen maar uren: gemiddeld kan 34% van alle uren worden overgenomen (33,75%). Weer een ander antwoord op dezelfde vraag."

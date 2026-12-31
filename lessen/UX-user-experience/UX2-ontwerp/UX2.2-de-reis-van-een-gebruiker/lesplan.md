@@ -71,7 +71,7 @@ Ging vraag 3 van het exit-ticket van UX2.1 vaak fout? Zet dan in plaats van vraa
 **Slide 3 tot en met 5, 8 minuten.** Zeg tot slide 5 niets over stappen, rijen of oorzaken.
 
 1. Slide 3: lees de vijf zinnen van Noor voor. Zeg: "Zet bij elke zin een punt: hoe voelt Noor zich? Boven is blij, onderin is boos." Geef drie minuten alleen en daarna een minuut om met de buur te vergelijken.
-2. Slide 4: vraag eerst "Bij welke stap zakken de meeste lijnen van de klas het diepst?" Klik 1 toont vier voorbeeldlijnen, klik 2 de gele band om stap 3. Teken er ook een of twee van je eigen klas op het bord.
+2. Slide 4: vraag eerst "Bij welke stap zakken de meeste lijnen van de klas het diepst?" Klik 1 toont vier voorbeeldlijnen, klik 2 de blauwe band om stap 3. Teken er ook een of twee van je eigen klas op het bord.
 3. Slide 5: "Het laagste punt heet het dalpunt."
 
 Vraag zonder voor te zeggen: "Waarom zakken bijna alle lijnen op dezelfde plek? Wat zou Noor liever hebben?"

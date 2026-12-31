@@ -134,10 +134,10 @@ clicks: 9
 <Band scenario="sprong" />
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Bij klik 3 en 4 laat ik de klas eerst voorspellen: "Welke cel haalt hij nu op, en weet hij al dat hij springt?" Waarop de klas let: de teller en de gele vakjes. Na klik 5 legt een leerling uit waarom cel 2 en 3 weg moeten. Haakt iemand af, dan doe ik klik 3 en 4 opnieuw. Ik loop de cellen regel voor regel na en noem de teller hardop.
+UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Bij klik 3 en 4 laat ik de klas eerst voorspellen: "Welke cel haalt hij nu op, en weet hij al dat hij springt?" Waarop de klas let: de teller en de blauwe vakjes. Na klik 5 legt een leerling uit waarom cel 2 en 3 weg moeten. Haakt iemand af, dan doe ik klik 3 en 4 opnieuw. Ik loop de cellen regel voor regel na en noem de teller hardop.
 Klik 1: cel 0 wordt opgehaald, de teller wordt 1. Klik 2: cel 0 wordt gedecodeerd en hij haalt cel 1 op.
 Klik 3: SPRING 4 wordt gedecodeerd, maar de teller staat nog op 2: de machine haalt cel 2 op. De machine gokt dat het geen sprong is.
-Klik 4: SPRING 4 wordt uitgevoerd, de teller wordt 4. Cel 2 en 3 zitten al in de band, ze zijn fout en gaan weg (gele vakjes).
+Klik 4: SPRING 4 wordt uitgevoerd, de teller wordt 4. Cel 2 en 3 zitten al in de band, ze zijn fout en gaan weg (blauwe vakjes).
 Klik 5: nu pas wordt cel 4 opgehaald. Dat kost twee klokslagen.
 Klik 6 tot en met 8: de pijplijn loopt weer vol met TEL, BEWAAR en STOP.
 Klik 9: vijf instructies, 9 klokslagen. Op het bord: klokslagen = instructies + 2 + 2 per genomen sprong.

@@ -72,7 +72,7 @@ Brug: "De bal viel elke keer hetzelfde. Maar een fietser bij een stoplicht? Vand
 1. Sam fietst langs 5 stoplichten. Iedereen schrijft eerst een voorspelling op: hoeveel minuten wacht Sam?
 2. Iedereen rijdt één rit: vijf keer gooien, een 1 of een 2 is rood. Zonder dobbelsteen gebruikt de leerling de rij cijfers op het werkblad.
 3. Turf alle uitkomsten op het bord (0 tot en met 5). Vraag: "Kun je zeggen hoe lang de volgende rit duurt?" (nee) en "Wat valt je op aan de klas als geheel?" (1 en 2 vaak, 5 bijna nooit).
-4. Slide 6: de klas tekent eerst hoe 1000 ritten eruitzien. Klik dan door 1, 5, 30, 200 en 1000 ritten. De balken worden rustig en de gele driehoek (het gemiddelde) blijft rond 1,7 staan.
+4. Slide 6: de klas tekent eerst hoe 1000 ritten eruitzien. Klik dan door 1, 5, 30, 200 en 1000 ritten. De balken worden rustig en de blauwe driehoek (het gemiddelde) blijft rond 1,7 staan.
 5. Een leerling zegt de ontdekking in eigen woorden. Pas daarna slide 7.
 
 Helpende vragen: "Wat blijft er bij elke klik hetzelfde?" en "Welke balk beweegt het minst?"

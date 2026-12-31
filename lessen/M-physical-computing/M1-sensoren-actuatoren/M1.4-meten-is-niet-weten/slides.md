@@ -150,7 +150,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: de ruis wordt kleiner als je gemiddelden neemt van meer metingen.
 Eerst voorspelt de klas, vóór de eerste klik: "Je neemt 12 keer het gemiddelde van 4 metingen. Liggen de stippen verder uit elkaar, even ver of dichter bij elkaar?" Per antwoord gaat een hand omhoog.
-Klik 1: 12 losse metingen, spreiding 10 (de gele streep is de echte waarde, 204).
+Klik 1: 12 losse metingen, spreiding 10 (de blauwe streep is de echte waarde, 204).
 Klik 2: 12 gemiddelden van 4 metingen. De stippen liggen dichter bij elkaar, spreiding 4,5.
 Klik 3: gemiddelden van 16. Spreiding 2,4. Vwo: "vier keer zoveel metingen, ongeveer de helft van de ruis". Havo: alleen "meer metingen, minder ruis".
 De klas let op de spreiding per rij en op de tijd per rij: 10, 40 en 160 ms. Na klik 3 verklaart een leerling wat het middelen kost. Die kosten komen in controle 2 terug.

@@ -97,9 +97,9 @@ ONTDEKKEN (0:10 tot 0:13). Ik bedien deze slide in het venster dat de klas ziet.
 Eerst terug naar de voorspelling van slide 4: de goede letter is C. Pas na de klik laat ik het zien.
 Klik 0: ronde 1, A 6 en B 8. "Dat was mijn eerste test. Wat zeggen jullie: B is beter?" Ik laat ze reageren. Het is toeval: de knoppen zijn gelijk.
 Klik 1 en 2: ronde 2 (6 tegen 6, geen verschil) en ronde 3 (A 7, B 5: nu is A beter). Het verschil springt heen en weer.
-Klik 3: tien rondes. Klik 4: honderd. Klik 5: duizend. Geel: B minstens 2 hoger. Donker: A minstens 2 hoger.
-De klas voorspelde met de letter van slide 4 en let op hoe vaak geel en donker voorkomen. Een leerling verklaart waarom gelijke knoppen toch een verschil geven.
-Onderaan staat hoe vaak dat was. Ik vergelijk dit met het bord: "Zat onze klas er in de buurt?" Ongeveer 48% van de rondes (24% geel, 24% donker).
+Klik 3: tien rondes. Klik 4: honderd. Klik 5: duizend. Blauw: B minstens 2 hoger. Donker: A minstens 2 hoger.
+De klas voorspelde met de letter van slide 4 en let op hoe vaak blauw en donker voorkomen. Een leerling verklaart waarom gelijke knoppen toch een verschil geven.
+Onderaan staat hoe vaak dat was. Ik vergelijk dit met het bord: "Zat onze klas er in de buurt?" Ongeveer 48% van de rondes (24% blauw, 24% donker).
 Ik zeg hardop: "B is hier in ongeveer een kwart van de rondes minstens 2 hoger, terwijl B niet beter is. Een tester die dan roept dat B beter is, heeft het mis."
 -->
 

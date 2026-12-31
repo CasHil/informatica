@@ -169,7 +169,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: je vergelijkt het netwerkdeel van je eigen adres met dat van de bestemming. Gelijk betekent dezelfde straat: direct bezorgen. Anders ga je via de router van je netwerk, die heet de standaardgateway; die zet er een nieuwe kop verbinding op (L1.2).
 Jouw adres is 192.168.5.20/24: de eerste drie getallen zijn het netwerkdeel (gekleurd). Adressen die met 192.168 beginnen zijn voor gebruik binnen een thuis-, school- of bedrijfsnetwerk; op het internet worden ze niet doorgegeven. Dat werkt via NAT, maar daar ga ik nu niet op in.
-Vóór elke klik vraag ik: "Hetzelfde netwerkdeel?" De klas let op de gele getallen, dat zijn de verschillen. Na klik 3 verklaart een leerling waarom 192.168.6.20 geen buur is. Klik 1: printer 192.168.5.77, alle drie gelijk, direct. Klik 2: server 203.0.113.80, het eerste getal al anders, naar de router (gele getallen zijn de verschillen). Klik 3: laptop van Daan 192.168.6.20, begint ook met 192.168, maar het derde getal verschilt: ander netwerk!
+Vóór elke klik vraag ik: "Hetzelfde netwerkdeel?" De klas let op de blauwe getallen, dat zijn de verschillen. Na klik 3 verklaart een leerling waarom 192.168.6.20 geen buur is. Klik 1: printer 192.168.5.77, alle drie gelijk, direct. Klik 2: server 203.0.113.80, het eerste getal al anders, naar de router (blauwe getallen zijn de verschillen). Klik 3: laptop van Daan 192.168.6.20, begint ook met 192.168, maar het derde getal verschilt: ander netwerk!
 Dat laatste is de valkuil: "bijna gelijk" is niet gelijk. Het hele netwerkdeel moet overeenkomen.
 -->
 

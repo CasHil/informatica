@@ -164,9 +164,9 @@ clicks: 5
 <BurenTeller />
 
 <!--
-VOORDOEN, hardop denken en CONTROLE 2 (0:16 tot 0:23). Het zweefvliegtuig in een rooster van 5 bij 5, generatie 0. Dikke donkere rand: de cel waar ik naar kijk. Gele rand: de acht buren. Ik zeg elke cel dezelfde vier zinnen: "Leeft deze cel?" "Hoeveel van de acht buren leven?" "Welke regel past?" "Wat wordt hij?"
+VOORDOEN, hardop denken en CONTROLE 2 (0:16 tot 0:23). Het zweefvliegtuig in een rooster van 5 bij 5, generatie 0. Dikke donkere rand: de cel waar ik naar kijk. Blauwe rand: de acht buren. Ik zeg elke cel dezelfde vier zinnen: "Leeft deze cel?" "Hoeveel van de acht buren leven?" "Welke regel past?" "Wat wordt hij?"
 Bij klik 0: "Dit is generatie 0. Alle cellen veranderen tegelijk, dus ik kijk steeds naar dit rooster, niet naar het nieuwe."
-Bij klik 1: "De cel bovenaan leeft. Buren: alleen de cel rechtsonder leeft. Dat is één. Te weinig, dus dood." Wisbordvraag (controle 2, doel 1): "Telt een levende cel zichzelf mee als buur, ja of nee?" Goed is nee: alleen de acht gele vakjes eromheen tellen mee.
+Bij klik 1: "De cel bovenaan leeft. Buren: alleen de cel rechtsonder leeft. Dat is één. Te weinig, dus dood." Wisbordvraag (controle 2, doel 1): "Telt een levende cel zichzelf mee als buur, ja of nee?" Goed is nee: alleen de acht blauwe vakjes eromheen tellen mee.
 Bij klik 2: "Deze cel is dood. Ik tel de buren: drie levende. Precies drie, dus hij wordt levend."
 Bij klik 3: "Deze cel is dood. Ik tel vijf levende buren. Dat is niet precies drie. Een dode cel blijft dood."
 Bij klik 4: "Deze cel leeft, drie buren. Twee of drie is goed, dus hij blijft leven."

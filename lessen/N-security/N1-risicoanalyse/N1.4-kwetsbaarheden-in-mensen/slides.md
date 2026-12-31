@@ -58,7 +58,7 @@ clicks: 8
 <Campagne />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Elke klik is één nieuw nepbericht, naar dezelfde twee bedrijven. Gele stippen klikten (kans 5% per persoon, getrokken met een vaste seed, dus altijd hetzelfde).
+ONTDEKKEN (0:05 tot 0:09). Elke klik is één nieuw nepbericht, naar dezelfde twee bedrijven. Blauwe stippen klikten (kans 5% per persoon, getrokken met een vaste seed, dus altijd hetzelfde).
 Voordat ik klik, vraag ik: "Gaat het bericht deze keer mis, links? En rechts?" De klas steekt een duim omhoog of omlaag.
 Na klik 8 staat er links 3 van 8 en rechts 8 van 8. Ik vraag: "Wat is het verschil tussen links en rechts?" (aantal mensen). "Welke persoon is hier dom?" Niemand: iedereen klikt maar 1 op 20 keer.
 Ik gebruik het woord kans nog niet. Het gaat over wat ze zien: in het grote bedrijf lukt het elke keer.
@@ -107,12 +107,12 @@ clicks: 6
 <KansBalk />
 
 <!--
-UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de kans op minstens één misser groeit snel met het aantal mensen. Bij elke klik laat ik de klas eerst voorspellen: "Hoe vol wordt de gele balk bij 10 mensen?" Iedereen schrijft een getal op een briefje.
+UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de kans op minstens één misser groeit snel met het aantal mensen. Bij elke klik laat ik de klas eerst voorspellen: "Hoe vol wordt de blauwe balk bij 10 mensen?" Iedereen schrijft een getal op een briefje.
 Klik 0 (1 persoon): 5%. Klik 1 (2 mensen): 9,8% (bijna dubbel). Klik 2 (5): 22,6%. Klik 3 (10): 40,1%. Klik 4 (20): 64,2%. Klik 5 (50): 92,3%. Klik 6 (100): 99,4%.
-Ik zeg: "De donkere balk is de kans op geen enkele misser. Dat krimpt bij elke persoon erbij met 5%: 95% van 95% van 95% enzovoort. De gele balk is wat er overblijft."
-Ik vraag: "Waarom is de gele balk bij 2 mensen niet precies 10%?" (de kans dat beide klikken telt maar één keer; de som zou te veel zijn).
+Ik zeg: "De donkere balk is de kans op geen enkele misser. Dat krimpt bij elke persoon erbij met 5%: 95% van 95% van 95% enzovoort. De blauwe balk is wat er overblijft."
+Ik vraag: "Waarom is de blauwe balk bij 2 mensen niet precies 10%?" (de kans dat beide klikken telt maar één keer; de som zou te veel zijn).
 Kans (hier: 1 op 20) is een getal tussen 0 en 1 of 0% en 100%.
-De klas let op hoe snel de gele balk groeit. Na klik 6 verklaart een leerling waarom de balk bij 2 mensen niet precies 10% is.
+De klas let op hoe snel de blauwe balk groeit. Na klik 6 verklaart een leerling waarom de balk bij 2 mensen niet precies 10% is.
 -->
 
 ---

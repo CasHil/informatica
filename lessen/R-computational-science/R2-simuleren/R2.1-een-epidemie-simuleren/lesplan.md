@@ -72,7 +72,7 @@ Daarna mondeling: "`totaal = 0`, dan `for i in range(4): totaal = totaal + i`. W
 2. Iedereen voorspelt de vorm van de curve op het wisbordje (slide 6). Klik niet: ga met de pijl omlaag naar slide 7. Kom na de runs terug en klik dan.
 3. Slide 7, klik 1: één run. "Waarom daalt het weer?" Minder gezonde mensen over, en mensen herstellen.
 4. Klik 2 en 3: drie en acht runs. Bij de vijfde run zwijg je even en vraag je: "Wat is daar gebeurd?" Een leerling legt het uit: de eerste besmette herstelde voordat hij iemand besmette.
-5. Klik 4: twintig runs, vier komen niet op gang (geel). Pas daarna slide 8.
+5. Klik 4: twintig runs, vier komen niet op gang (blauw). Pas daarna slide 8.
 
 Zeg op slide 8: "Dit is het idee uit R1.4: één run zegt weinig."
 

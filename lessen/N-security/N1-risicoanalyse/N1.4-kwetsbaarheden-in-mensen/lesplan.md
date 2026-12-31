@@ -68,11 +68,11 @@ Daarna mondeling: "Wat geeft `2 ** 3` in Python?" Acht; wie 6 zegt, verwart `**`
 
 **Slide 3, 2 minuten.** "Elke medewerker let 19 van de 20 keer goed op. Het nepbericht gaat naar 100 medewerkers. Hoe groot is de kans dat het bij minstens één lukt?" Tel de gokken op het bord; bijna iedereen kiest 5% of 25%. Zeg nog niet wat goed is, en zeg tot slide 5 niets over kans of formule.
 
-**Slide 4, 4 minuten.** Links een bakkerij met 10 mensen, rechts een keten met 100; elke klik is een nieuw nepbericht naar allebei, en gele stippen klikten. Vraag voor elke klik: "Gaat het deze keer mis, links? En rechts?" De klas steekt een duim omhoog of omlaag; na acht klikken is het links 3 van de 8 keer misgegaan en rechts 8 van de 8.
+**Slide 4, 4 minuten.** Links een bakkerij met 10 mensen, rechts een keten met 100; elke klik is een nieuw nepbericht naar allebei, en blauwe stippen klikten. Vraag voor elke klik: "Gaat het deze keer mis, links? En rechts?" De klas steekt een duim omhoog of omlaag; na acht klikken is het links 3 van de 8 keer misgegaan en rechts 8 van de 8.
 
 **Slide 5, 1 minuut.** "Eén misser is genoeg." Een leerling zegt het in eigen woorden. Vraag: "Welke persoon is hier dom?" Niemand: ze klikken maar 1 op de 20 keer.
 
-**Slide 7, 3 minuten.** De klas voorspelt bij elke klik de gele balk en let op hoe snel die groeit. Een leerling legt uit waarom 2 mensen niet precies 10% geven.
+**Slide 7, 3 minuten.** De klas voorspelt bij elke klik de blauwe balk en let op hoe snel die groeit. Een leerling legt uit waarom 2 mensen niet precies 10% geven.
 
 **Slide 8, 2 minuten.** Zet de balken naast de som: de kans dat niemand klikt is 0,95 keer zichzelf, zo vaak als er mensen zijn, en "minstens één" is één min dat. Doe rij 1 voor: "`0.95 ** 10` is 0,5987, dus één min dat is 0,4013: dezelfde 40% als op de balk." Haakt iemand af, doe het dan nog eens met 2 mensen: `0.95 ** 2` is 0,9025, dus 0,0975.
 

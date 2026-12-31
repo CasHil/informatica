@@ -33,7 +33,7 @@ De doelen komen pas op slide 6, na de stroomkringen: de klas ziet eerst zelf dat
 | 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:11 | Uitleg: poorten | 7 en 8 | Geeft het idee de naam poort, toont de symbolen | Voorspelt wat het rondje betekent |
 | 0:14 | Controle van begrip | 9 | Wisbordvraag: hoe heet deze poort? | Schrijft op |
-| 0:15 | Voordoen: doorrekenen | 10 | Rekent een schakeling door, één draad per klik | Voorspelt welke draad geel wordt |
+| 0:15 | Voordoen: doorrekenen | 10 | Rekent een schakeling door, één draad per klik | Voorspelt welke draad blauw wordt |
 | 0:19 | Controle van begrip | 11 | Wisbordvraag met andere schakelaars | Schrijft op |
 | 0:21 | Voordoen: bouwen | 12 | Bouwt een schakeling uit een formule | Voorspelt het aantal poorten |
 | 0:25 | Controle van begrip | 13 | Wisbordvraag: schakeling naar formule | Schrijft op |
@@ -81,7 +81,7 @@ Zeg erbij: "Met deze twee schakelaars maak je geen NOT. Op een chip doet een poo
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 4 minuten.** Drie poorten, A = 0, B = 1, C = 1. Laat vóór klik 1 voorspellen welke draad geel wordt.
+**Slide 10, 4 minuten.** Drie poorten, A = 0, B = 1, C = 1. Laat vóór klik 1 voorspellen welke draad blauw wordt.
 
 De zinnen per klik staan in de notities.
 
