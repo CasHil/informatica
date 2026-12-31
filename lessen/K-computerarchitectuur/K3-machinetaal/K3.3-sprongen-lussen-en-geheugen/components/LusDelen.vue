@@ -50,7 +50,7 @@ const klasse = (d: number) => (d === 0 || d > k.value ? '' : `is-d${d}`) + (d ==
 .ld-adres { width: 24px; font-weight: 700; color: var(--c-moss); font-size: 20px; }
 .ld-getal { width: 66px; font-family: var(--f-mono); font-size: 21px; font-weight: 700; }
 .slidev-layout .ld-rij code { background: transparent; font-size: 21px; font-weight: 700; padding: 0; white-space: pre; }
-.ld-rij.is-d1 { background: var(--c-sunflower); }
+.ld-rij.is-d1 { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .ld-rij.is-d2 { background: var(--c-sage); }
 .ld-rij.is-d3 { background: var(--c-moss); color: var(--c-cream); }
 .ld-rij.is-d4 { background: var(--c-forest); color: var(--c-cream); }
