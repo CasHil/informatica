@@ -1,12 +1,4 @@
 <script setup lang="ts">
-/**
- * Kleurdiepte: hoeveel bits per pixel, hoeveel tinten. Een gearceerde bol (licht van linksboven)
- * wordt gemeten in 1, 2, 3, 4 en 8 bits per pixel. Klik 0: nog niets. Klik 1 tot en met 5: de bol met
- * 2, 4, 8, 16 en 256 tinten. De tinten lopen van donkerblauw naar wit (kleuren van de brand).
- * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 5` op de slide.
- *
- *   <Kleurdiepte />
- */
 import { computed } from 'vue'
 import { useStap } from '../../../../../addon/gedeeld/stap'
 

@@ -680,7 +680,6 @@ function nietGevondenPagina() {
 
 // ---------- fonts, CSS and headers ----------
 
-// The site uses cashil.dev's type (Gabarito).
 // Decks and visualisations use the same type through addon/styles/merk.css. The slidev-brand
 // theme still bundles Museo Sans Rounded, which may not be shared: its files are swapped for the
 // free Nunito (OFL, unused by the lessons), and the build fails if a Museo file slips through.
