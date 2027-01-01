@@ -117,7 +117,7 @@ const regels = computed<string[]>(() => {
   min-height: 1.4em;
 }
 .slidev-layout ol.hr-regels > li::marker { content: ''; }
-.slidev-layout ol.hr-regels > li.is-aan { opacity: 1; color: #55617c; }
+.slidev-layout ol.hr-regels > li.is-aan { opacity: 1; color: #50666b; }
 .slidev-layout ol.hr-regels > li.is-nu { opacity: 1; color: var(--c-ink); font-weight: 700; }
 @container dia (max-width: 700px) {
   .hr-rij { gap: 10px; flex-wrap: wrap; }

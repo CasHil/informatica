@@ -173,7 +173,7 @@ const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 .bb-tabel { border-collapse: collapse; font-size: 14px; flex: 0 0 auto; }
 .bb-tabel th, .bb-tabel td { padding: 3px 9px; text-align: left; border-bottom: 1px solid color-mix(in srgb, var(--c-ink) 12%, transparent); }
 .bb-tabel th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; }
-.bb-tabel tr.is-strand td:last-child { color: #1a4a7d; }
+.bb-tabel tr.is-strand td:last-child { color: #12596a; }
 .bb-tabel tr.is-nieuw { background: color-mix(in srgb, var(--c-sunflower) 30%, transparent); }
 .bb-boom { position: relative; flex: 1 1 360px; min-width: 300px; }
 .bb-lijnen { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }

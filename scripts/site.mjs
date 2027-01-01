@@ -587,12 +587,11 @@ function zoekRegel(c) {
   return [c, i.titel, `${c} ${i.titel} ${i.unit.naam} ${i.domein.naam} ${vasteTermen(c)} ${vis}`.replace(/\s+/g, ' '), i.niveau.startsWith('hv') ? '' : niveauTekst(i.niveau.split(' ')[0])]
 }
 
-const vakjesRij = ([van, tot], rij) => Array.from({ length: 16 }, (_, i) => `<rect x="${i * 24}" y="${rij * 48}" width="20" height="40" rx="2"${i >= van && i < tot ? ' class="over"' : ''}/>`).join('')
-const HALVERING = `<svg class="halveer" viewBox="-1 -1 382 234" role="img" aria-label="Zoeken door te halveren: van zestien vakjes blijven er acht over, dan vier, twee en één.">${[[0, 16], [8, 16], [8, 12], [10, 12], [10, 11]].map(vakjesRij).join('')}</svg>`
+const BADEEND = '<img class="badeend" src="/badeend.webp" width="1760" height="1240" alt="Een gele badeend" fetchpriority="high">'
 
 function voorpagina() {
   const inhoud = `<section class="paneel opening">
-${HALVERING}
+${BADEEND}
 <h1>${esc(config.held.titel)}</h1>
 </section>
 <section class="held">
@@ -696,6 +695,7 @@ function stijl() {
     return `@font-face{font-family:"${familie}";font-weight:${g};font-display:swap;src:url(/fonts/${naam}) format("woff2")}`
   })
   for (const g of [300, 700, 900]) copyFileSync(diaFont.bestand(g), join(uit, 'fonts', `${anker(diaFont.familie)}-${g}.woff2`))
+  copyFileSync(join(root, 'scripts', 'badeend.webp'), join(uit, 'badeend.webp'))
   writeFileSync(join(uit, 'site.css'), `${faces.join('\n')}\n${readFileSync(join(root, 'scripts', 'site.css'), 'utf8')}`)
   // The visualisations lived at /vis/ until 12 December 2026; old links keep working.
   writeFileSync(join(uit, '_redirects'), '/vis /visualisaties/ 301\n/vis/* /visualisaties/:splat 301\n/lesmodel/norm/ /lesmodel/ 301\n')
@@ -825,7 +825,7 @@ function bedienUitMap(route) {
   return route.fulfill({ status: 200, contentType: SOORTEN[extname(pad)] ?? 'application/octet-stream', body: readFileSync(pad) })
 }
 
-const pdfVoet = (code) => `<div style="font: 8px Gabarito, sans-serif; color: #55617c; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
+const pdfVoet = (code) => `<div style="font: 8px Gabarito, sans-serif; color: #50666b; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
 
 async function printWerkblad(page, basis, code) {
   await page.goto(`${basis}/les/${code}/werkblad/`, { waitUntil: 'networkidle' })

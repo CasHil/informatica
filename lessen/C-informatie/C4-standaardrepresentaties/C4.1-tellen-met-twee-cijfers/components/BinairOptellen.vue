@@ -120,7 +120,7 @@ const celK = (i: number) => 8 - i
 .bo-raster { display: flex; flex-direction: column; gap: 4px; }
 .bo-rij { display: grid; grid-template-columns: 110px repeat(9, 1fr); gap: 4px; align-items: center; }
 .bo-label { font-weight: 800; font-size: 20px; color: var(--c-ink); text-align: right; padding-right: 8px; }
-.bo-cel { height: 46px; display: grid; place-items: center; font: 800 26px/1 ui-monospace, Menlo, monospace; border-radius: 8px; background: rgb(169 216 245 / 0.35); color: var(--c-forest); transition: background 300ms ease, box-shadow 300ms ease; }
+.bo-cel { height: 46px; display: grid; place-items: center; font: 800 26px/1 ui-monospace, Menlo, monospace; border-radius: 8px; background: rgb(165 216 230 / 0.35); color: var(--c-forest); transition: background 300ms ease, box-shadow 300ms ease; }
 .bo-over .bo-cel { height: 30px; font-size: 20px; background: transparent; color: #d62828; }
 .bo-uit .bo-cel { background: var(--c-sage); }
 .bo-onder .bo-cel { border-bottom: 3px solid var(--c-forest); border-radius: 8px 8px 0 0; }

@@ -1,7 +1,7 @@
 /** Alles wat in de escaperoom getekend is: het schoolbord, het briefje, bordjes, vloer en uitzicht. */
 import * as THREE from 'three'
 
-export const KLEUR = { indigo: '#0a1d47', nacht: '#040a1c', moss: '#42506f', lavendel: '#d3dae6', cream: '#ffffff', zon: '#a9d8f5' }
+export const KLEUR = { indigo: '#0a3d45', nacht: '#04191d', moss: '#3d5a60', lavendel: '#d0dedf', cream: '#ffffff', zon: '#a5d8e6' }
 
 type Teken = (g: CanvasRenderingContext2D, b: number, h: number) => void
 export interface Prent { map: THREE.CanvasTexture; teken: (t: Teken) => void }
@@ -56,7 +56,7 @@ function kaart(g: CanvasRenderingContext2D, waarde: number, x: number) {
 }
 
 export const schoolbord = () => prent(1024, 580, (g, b, h) => {
-  vul(g, '#0a1d47', [0, 0, b, h])
+  vul(g, '#0a3d45', [0, 0, b, h])
   // Wiped chalk.
   g.strokeStyle = 'rgb(255 255 255 / 0.035)'
   g.lineWidth = 60
@@ -68,7 +68,7 @@ export const schoolbord = () => prent(1024, 580, (g, b, h) => {
 
 export const briefje = () => prent(512, 512, (g, b, h) => {
   vul(g, KLEUR.zon, [0, 0, b, h])
-  vul(g, 'rgb(10 29 71 / 0.08)', [0, 0, b, 60])
+  vul(g, 'rgb(10 61 69 / 0.08)', [0, 0, b, 60])
   const regels = ['Deur in het slot', 'gevallen? Zet het', 'nummer van dit', 'lokaal in bits.', 'Aan is 1, uit is 0.']
   regels.forEach((r, i) => schrijf(g, r, [b / 2, 118 + i * 66], { font: '700 50px "Gabarito Variable", sans-serif', kleur: KLEUR.indigo }))
   schrijf(g, 'De conciërge', [b / 2, 462], { font: 'italic 600 38px "Gabarito Variable", sans-serif', kleur: KLEUR.indigo })
@@ -86,7 +86,7 @@ export const scherm = (tekst: string): Teken => (g, b, h) => {
 }
 
 export const cijfer = (bit: '0' | '1') => prent(128, 128, (g, b, h) => {
-  vul(g, bit === '1' ? KLEUR.zon : '#1f3056', [0, 0, b, h])
+  vul(g, bit === '1' ? KLEUR.zon : '#1d3f46', [0, 0, b, h])
   schrijf(g, bit, [b / 2, h / 2 + 6], { font: `800 104px ${TITEL}`, kleur: bit === '1' ? KLEUR.indigo : KLEUR.lavendel })
 })
 
@@ -113,7 +113,7 @@ export function vloer(): THREE.CanvasTexture {
 
 export const uitzicht = () => prent(768, 560, (g, b, h) => {
   const lucht = g.createLinearGradient(0, 0, 0, h)
-  lucht.addColorStop(0, '#0a1d47')
+  lucht.addColorStop(0, '#0a3d45')
   lucht.addColorStop(1, '#3f6fa3')
   g.fillStyle = lucht
   g.fillRect(0, 0, b, h)
@@ -129,7 +129,7 @@ export const uitzicht = () => prent(768, 560, (g, b, h) => {
   // Rooftops with a few lit windows.
   for (let i = 0; i < 9; i++) {
     const top = 370 + ((i * 53) % 90)
-    vul(g, '#040a1c', [i * 90 - 10, top, 92, h - top])
+    vul(g, '#04191d', [i * 90 - 10, top, 92, h - top])
     for (let k = 0; k < 6; k++) if ((i + k * 2) % 5 === 0) vul(g, KLEUR.zon, [i * 90 + 8 + (k % 3) * 24, top + 24 + Math.floor(k / 3) * 38, 12, 18])
   }
 })

@@ -1,8 +1,4 @@
 <script setup lang="ts">
-/**
- * Een rij binaire kaarten, alleen om te tekenen. Een open kaart toont zijn stippen (of zijn getal),
- * een dichte kaart is een donkerblauwe rug. Wordt gebruikt door Kaarten, Omrekenen en Verdubbelen.
- */
 const props = withDefaults(defineProps<{
   waarden: number[]
   open: boolean[]

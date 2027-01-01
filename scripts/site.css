@@ -1,17 +1,16 @@
 :root {
-  --page: #ffffff; --field: #a9d8f5; --field-rule: rgb(10 29 71 / 0.25); --ink: #0a1d47; --ink-rgb: 10 29 71; --body: #1f3056;
-  --accent: #a9d8f5; --on-accent: #0a1d47; --accent-on-ink: #a9d8f5; --tint: #cfe9fa;
-  --muted: #55617c; --rule: #d3d9e4; --track: #eef3fa; --wit: #ffffff;
-  --press: #0a1d47; --on-press: #ffffff; --second: #ffffff; --on-second: #0a1d47; --underline: rgb(10 29 71 / 0.4);
+  --page: #ffffff; --field: #0a3d45; --field-rule: rgb(255 255 255 / 0.25); --ink: #0a3d45; --ink-rgb: 10 61 69; --body: #1d3f46;
+  --accent: #0a3d45; --on-accent: #ffffff; --tint: #dcecee;
+  --muted: #50666b; --rule: #d0dcde; --track: #edf5f6; --wit: #ffffff;
+  --press: #0a3d45; --on-press: #ffffff; --second: #ffffff; --on-second: #0a3d45; --underline: rgb(10 61 69 / 0.4);
   --display: "Gabarito", system-ui, sans-serif;
   --sans: "Gabarito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   /* Motion, as on cashil.dev: what moves takes 560ms on one curve; colours change in 150ms. */
   --curve: cubic-bezier(0.32, 0.72, 0, 1); --zacht: cubic-bezier(0.4, 0, 0.2, 1);
 }
-.home :is(.kop, .paneel) {
-  --field: #0a1d47; --field-rule: rgb(255 255 255 / 0.25); --ink: #ffffff; --body: #e4e9f2;
-  --press: #a9d8f5; --on-press: #0a1d47; --underline: #a9d8f5;
+:is(.kop, .paneel) {
+  --ink: #ffffff; --body: #e0ecee; --press: #ffffff; --on-press: #0a3d45; --second: #ffffff; --on-second: #0a3d45; --underline: rgb(255 255 255 / 0.5);
 }
 * { box-sizing: border-box; }
 /* Long Dutch compounds ("Programmeerparadigma's") break instead of pushing the page wider. */
@@ -23,7 +22,7 @@
 :where(tbody th):where(:not(.vk-maat *)) { white-space: nowrap; }
 :where(img, video):where(:not(.vk-maat *)) { max-width: 100%; height: auto; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; overflow-y: scroll; }
-body { margin: 0; min-height: 100vh; background: var(--page); color: var(--body); font: 500 18px/1.6 var(--sans); }
+body { margin: 0; overflow-x: clip; min-height: 100vh; background: var(--page); color: var(--body); font: 500 18px/1.6 var(--sans); }
 a { color: var(--ink); text-decoration-color: var(--underline); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a { transition: color 150ms var(--zacht), text-decoration-color 150ms var(--zacht); }
 a:hover { text-decoration-color: var(--ink); }
@@ -123,7 +122,7 @@ small { font-size: 16px; }
   .kop-js.open a:nth-child(2) .menu-naam { animation-delay: 35ms; }
   .kop-js.open a:nth-child(3) .menu-naam { animation-delay: 70ms; }
   .kop-js.open [aria-current]:not([data-getikt]) .menu-naam::before { animation: menu-tab 480ms var(--curve) 220ms backwards; }
-  .kop-js.open [aria-current]:not([data-getikt]) .menu-naam { animation: menu-op 440ms var(--curve) backwards, menu-kleur 200ms 300ms backwards; }
+  .kop-js.open [aria-current]:not([data-getikt]) .menu-naam { animation: menu-op 440ms var(--curve) backwards, menu-kleur 90ms 220ms backwards; }
 }
 @media (max-width: 639px) and (hover: hover) { .kop-js .menu-knop:hover { background: var(--field-rule); } }
 @media (max-width: 359px) { .kop-js .merk-sub { display: none; } }
@@ -131,8 +130,8 @@ small { font-size: 16px; }
 @keyframes menu-kleur { from { color: var(--ink); } }
 @keyframes menu-tab { from { transform: translateX(-101%); } }
 main { padding-bottom: 48px; }
-.voet { position: sticky; top: 100vh; padding-top: 32px; padding-bottom: 48px; background: var(--ink); border-image: linear-gradient(var(--ink) 0 0) fill 0 / 0 / 0 100vw; font-size: 16px; color: #b6c0d4; }
-.voet a { color: #ffffff; text-decoration-color: var(--accent-on-ink); }
+.voet { position: sticky; top: 100vh; padding-top: 32px; padding-bottom: 48px; background: var(--ink); border-image: linear-gradient(var(--ink) 0 0) fill 0 / 0 / 0 100vw; font-size: 16px; color: #b0c8cc; }
+.voet a { color: #ffffff; text-decoration-color: rgb(255 255 255 / 0.5); }
 
 .paneel { padding: 8px 0 32px; margin-bottom: 32px; }
 .paneel h1 { line-height: 1; letter-spacing: -0.03em; }
@@ -144,16 +143,16 @@ main { padding-bottom: 48px; }
 .paneel .lead p + p { margin-top: 12px; }
 .code { font-variant-numeric: tabular-nums; }
 .paneel h1 .code { color: var(--body); margin-right: 0.2em; }
-.opening { display: grid; gap: 36px; }
+.opening { --field-end: #10525c; background: var(--field-end); display: grid; gap: 36px; padding-bottom: 0; border-image-source: linear-gradient(var(--field), var(--field-end)); }
 .opening h1 { font-size: 44px; }
-.opening svg { order: 1; }
-.opening svg { display: block; width: 100%; height: auto; max-width: 460px; }
-.halveer rect { fill: none; stroke: #6f82ad; stroke-width: 1.5; }
-.halveer .over { fill: var(--accent); stroke: none; }
+.badeend { order: 1; display: block; width: 124%; max-width: none; height: auto; margin: 0 -24% 8px -3%; }
+@media (min-width: 640px) {
+  .opening { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+  .badeend { width: 118%; margin: -24px -18% 24px 0; }
+}
 .held { display: grid; grid-template-columns: 1fr; gap: 48px; margin-bottom: 56px; }
 .held .lead { font-size: 20px; line-height: 1.45; max-width: 34em; margin: 0; }
 @media (min-width: 960px) {
-  .opening { grid-template-columns: minmax(0, 1fr) 380px; gap: 64px; align-items: end; }
   .opening h1 { font-size: 68px; }
   .held { grid-template-columns: minmax(0, 1fr) 380px; gap: 64px; padding-top: 24px; }
 }
@@ -256,7 +255,7 @@ main { padding-bottom: 48px; }
 /* A worksheet prints as a clean A4 page: no site header, panel, tabs or footer. */
 @media print {
   html, body { background: #fff; }
-  body { font-size: 10.5pt; line-height: 1.5; color: #0a1d47; }
+  body { font-size: 10.5pt; line-height: 1.5; color: #0a3d45; }
   .kop, .paneel, .tabs, .voet, .buren, .melding, .bestanden { display: none; }
   main { max-width: none; padding: 0; }
   .tekst { max-width: none; }
@@ -264,9 +263,9 @@ main { padding-bottom: 48px; }
   .tekst h2 { font-size: 14pt; margin: 18pt 0 6pt; break-after: avoid; }
   .tabel { overflow: visible; }
   .tabel table { font-size: 9.5pt; }
-  .tabel th, .tabel td { border: 1px solid #b4bfd3; padding: 5pt 8pt; height: 22pt; }
-  .tabel thead th { border-bottom: 1.5pt solid #0a1d47; background: #eef3fa; }
-  pre { background: #eef3fa; color: #0a1d47; border-radius: 6px; white-space: pre-wrap; break-inside: avoid; }
+  .tabel th, .tabel td { border: 1px solid #aec4c8; padding: 5pt 8pt; height: 22pt; }
+  .tabel thead th { border-bottom: 1.5pt solid #0a3d45; background: #edf5f6; }
+  pre { background: #edf5f6; color: #0a3d45; border-radius: 6px; white-space: pre-wrap; break-inside: avoid; }
   tr, img { break-inside: avoid; }
   a { text-decoration: none; }
 }
@@ -452,7 +451,7 @@ a.chip { text-decoration: underline; text-decoration-color: var(--underline); te
 @media (min-width: 1100px) { .inhoud a { border-left: 2px solid transparent; margin-left: -12px; padding-left: 10px; transition: color 150ms var(--zacht), border-color 150ms var(--zacht); } .inhoud a[aria-current] { border-left-color: var(--press); } }
 .werkblad-tekst blockquote { margin: 16px 0; padding: 2px 0 2px 18px; }
 .werkblad-tekst blockquote p { margin: 0; }
-@media print { .werkblad-tekst blockquote { background: none; border: 1px solid #b4bfd3; border-radius: 6pt; padding: 6pt 10pt; } }
+@media print { .werkblad-tekst blockquote { background: none; border: 1px solid #aec4c8; border-radius: 6pt; padding: 6pt 10pt; } }
 
 /* Home: search over every lesson. While you type, the matches replace the domain list. */
 .zoek-les { display: flex; flex-direction: column; gap: 8px; margin-top: 28px; max-width: 560px; scroll-margin-top: 12px; }
@@ -476,7 +475,7 @@ a.chip { text-decoration: underline; text-decoration-color: var(--underline); te
 .paneel .zelf a { display: inline-flex; align-items: center; gap: 10px; min-height: 40px; font-weight: 600; font-size: 16px; text-decoration: none; }
 .paneel .zelf a::before { transition: transform 220ms var(--curve); }
 .paneel .zelf a:hover::before { transform: scale(1.1); }
-.paneel .zelf a::before { content: ''; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--press) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%23ffffff'/%3E%3C/svg%3E") center / 16px no-repeat; }
+.paneel .zelf a::before { content: ''; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--press) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%230a3d45'/%3E%3C/svg%3E") center / 16px no-repeat; }
 .paneel .zelf a:hover { text-decoration: underline; text-decoration-color: var(--underline); }
 /* On a phone the two actions share the row at equal width instead of two pills of different lengths. */
 @media (max-width: 639px) { .les .acties { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .les .acties .knop { justify-content: center; padding: 12px 10px; font-size: 16px; } }

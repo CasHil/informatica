@@ -14,7 +14,7 @@ const nr = computed(() => Math.min(momenten.length - 1, Math.max(0, $clicks.valu
 const nu = computed(() => momenten[nr.value])
 const kleur = (w: number) => {
   const a = Math.min(1, Math.abs(w) / 0.9)
-  return w >= 0 ? `rgba(10, 29, 71, ${a})` : `rgba(43, 123, 189, ${a})`
+  return w >= 0 ? `rgba(10, 61, 69, ${a})` : `rgba(43, 123, 189, ${a})`
 }
 </script>
 

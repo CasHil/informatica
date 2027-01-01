@@ -119,9 +119,9 @@ const zin = computed(() => {
 .is-uitkomst .nm-bit:not(.is-net) { background: color-mix(in srgb, var(--c-ink) 4%, transparent); color: var(--c-muted); }
 .nm-getal { font-weight: 800; font-size: 15px; }
 .nm-leeg { color: #d62828; font-weight: 700; }
-.nm-uit { margin: 6px 0; font-size: 15px; color: #1f3056; }
+.nm-uit { margin: 6px 0; font-size: 15px; color: #1d3f46; }
 .nm-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.4; font-weight: 600; padding: 8px 12px; border-radius: 10px; background: rgb(214 40 40 / 0.1); }
-.nm-tekst.is-gelijk { background: rgb(10 29 71 / 0.18); }
+.nm-tekst.is-gelijk { background: rgb(10 61 69 / 0.18); }
 @media (max-width: 560px) { .nm-rij { grid-template-columns: 1fr; gap: 2px; } .nm-bit { font-size: 11px; } .nm-getal { font-size: 13px; } }
 @container dia (max-width: 700px) {
   .nm-bedien label, .nm-voorbeelden, .nm-naam, .nm-getal, .nm-uit { font-size: 16px; }

@@ -137,7 +137,7 @@ const kleur = (l: Laag) => `is-${l}`
 .lr-laag.is-leeg { background: transparent !important; }
 .lr-laag.is-actief { box-shadow: 0 0 0 4px #ffffff, 0 0 0 7px #d62828; transform: scale(1.03); }
 .lr-draad { position: absolute; left: 0; overflow: visible; }
-.lr-draad path, .lr-draad line { fill: none; stroke: #7d8aa8; stroke-width: 3; transition: stroke 300ms ease; }
+.lr-draad path, .lr-draad line { fill: none; stroke: #74939a; stroke-width: 3; transition: stroke 300ms ease; }
 .lr-draad .is-aan { stroke: #a4262c; }
 .lr-draad text { font-size: 13px; fill: var(--c-muted); }
 .lr-band { position: absolute; left: 0; height: 56px; }
