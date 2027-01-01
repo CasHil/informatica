@@ -1,0 +1,1302 @@
+{
+  "version": 5,
+  "sha": "abce51cb40c4decf12a894cce59f5ea716dafc14",
+  "baseSha": "f8ebab8834ac1cdf72af9507a4107700f87092ee",
+  "preview": "https://pr-272.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "A picture that names a colour names the new one",
+      "path": "/visualisaties/I3.1/gewichten-leren-op-een-raster/",
+      "options": {
+        "phone": true
+      },
+      "steps": [
+        "Then see \"donker trekt naar T\""
+      ],
+      "before": {
+        "clip": null,
+        "held": false,
+        "error": "Expected to see \"donker trekt naar T\", but it isn't on the page."
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "1-side-by-side.webp",
+        "stacked": "1-stacked.webp"
+      },
+      "end": null,
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "title": "A lesson still opens its worksheet",
+      "path": "/les/B1.3/",
+      "options": {
+        "phone": true,
+        "kept": true
+      },
+      "steps": [
+        "When click \"Werkblad\"",
+        "Then see \"Opdracht 1: zoek 23\""
+      ],
+      "before": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "2-side-by-side.webp",
+        "stacked": "2-stacked.webp"
+      },
+      "end": {
+        "look": "different",
+        "reason": null,
+        "before": "2-end-before.png",
+        "after": "2-end-after.png",
+        "spots": [
+          {
+            "before": "2-end-spot-1-before.png",
+            "after": "2-end-spot-1-after.png"
+          },
+          {
+            "before": "2-end-spot-2-before.png",
+            "after": "2-end-spot-2-after.png"
+          }
+        ],
+        "moreSpots": 0
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png",
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        },
+        {
+          "before": "page-1-spot-6-before.png",
+          "after": "page-1-spot-6-after.png"
+        },
+        {
+          "before": "page-1-spot-7-before.png",
+          "after": "page-1-spot-7-after.png"
+        },
+        {
+          "before": "page-1-spot-8-before.png",
+          "after": "page-1-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        }
+      ],
+      "path": "/les/B1.1/antwoorden/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png",
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        },
+        {
+          "before": "page-2-spot-6-before.png",
+          "after": "page-2-spot-6-after.png"
+        },
+        {
+          "before": "page-2-spot-7-before.png",
+          "after": "page-2-spot-7-after.png"
+        },
+        {
+          "before": "page-2-spot-8-before.png",
+          "after": "page-2-spot-8-after.png"
+        },
+        {
+          "before": "page-2-spot-9-before.png",
+          "after": "page-2-spot-9-after.png"
+        },
+        {
+          "before": "page-2-spot-10-before.png",
+          "after": "page-2-spot-10-after.png"
+        },
+        {
+          "before": "page-2-spot-11-before.png",
+          "after": "page-2-spot-11-after.png"
+        },
+        {
+          "before": "page-2-spot-12-before.png",
+          "after": "page-2-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        }
+      ],
+      "path": "/les/B1.1/antwoorden/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png",
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        }
+      ],
+      "path": "/les/B1.1/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png",
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        }
+      ],
+      "path": "/les/B1.1/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png",
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        },
+        {
+          "before": "page-5-spot-11-before.png",
+          "after": "page-5-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        }
+      ],
+      "path": "/les/B1.1/werkblad/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png",
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python."
+        }
+      ],
+      "path": "/les/B1.1/werkblad/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png",
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        }
+      ],
+      "path": "/les/B1.10/antwoorden/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png",
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        },
+        {
+          "before": "page-8-spot-9-before.png",
+          "after": "page-8-spot-9-after.png"
+        },
+        {
+          "before": "page-8-spot-10-before.png",
+          "after": "page-8-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        }
+      ],
+      "path": "/les/B1.10/antwoorden/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png",
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        }
+      ],
+      "path": "/les/B1.10/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png",
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        }
+      ],
+      "path": "/les/B1.10/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png",
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        }
+      ],
+      "path": "/les/B1.10/werkblad/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png",
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        },
+        {
+          "before": "page-12-spot-11-before.png",
+          "after": "page-12-spot-11-after.png"
+        },
+        {
+          "before": "page-12-spot-12-before.png",
+          "after": "page-12-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme."
+        }
+      ],
+      "path": "/les/B1.10/werkblad/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png",
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        }
+      ],
+      "path": "/les/B1.2/antwoorden/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png",
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        }
+      ],
+      "path": "/les/B1.2/antwoorden/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png",
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        }
+      ],
+      "path": "/les/B1.2/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png",
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        }
+      ],
+      "path": "/les/B1.2/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png",
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        }
+      ],
+      "path": "/les/B1.2/werkblad/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png",
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen."
+        }
+      ],
+      "path": "/les/B1.2/werkblad/",
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png",
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken."
+        }
+      ],
+      "path": "/les/B1.3/antwoorden/",
+      "options": {}
+    },
+    {
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png",
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken."
+        }
+      ],
+      "path": "/les/B1.3/antwoorden/",
+      "options": {
+        "phone": true
+      }
+    }
+  ]
+}
