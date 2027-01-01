@@ -17,7 +17,7 @@ const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const stap = useStap(props, 4)
 
 const STAPPEN: { rgb: [number, number, number]; tekst: string }[] = [
-  { rgb: [242, 183, 5], tekst: 'Schuif aan rood, groen en blauw. Waar in de kubus komt je kleur terecht?' },
+  { rgb: [169, 216, 245], tekst: 'Schuif aan rood, groen en blauw. Waar in de kubus komt je kleur terecht?' },
   { rgb: [255, 0, 0], tekst: 'Alleen rood, helemaal aan: 255, 0, 0. Een hoek van de kubus.' },
   { rgb: [255, 255, 0], tekst: 'Rood en groen allebei aan: geel. De hoek tussen de rode en de groene as.' },
   { rgb: [255, 255, 255], tekst: 'Alle drie aan: wit. De hoek die het verst van zwart af ligt.' },
