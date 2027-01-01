@@ -117,7 +117,7 @@ const zinnen = [
 .ok-doos b { font-size: 17px; }
 .ok-doos span { font-size: 14px; color: var(--c-forest); font-weight: 700; }
 .ok-doos.is-aan { opacity: 1; }
-.ok-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-sunflower); }
+.ok-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-lijn); }
 .ok-pijl {
   display: flex; align-items: center; justify-content: center;
   font-size: 15px; font-weight: 900; color: var(--c-forest);

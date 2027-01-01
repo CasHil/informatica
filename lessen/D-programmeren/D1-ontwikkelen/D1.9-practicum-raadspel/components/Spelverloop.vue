@@ -163,7 +163,7 @@ const nu = (b: Blok) => beeld.value.blok === b
   stroke-width: 2.5;
   transition: stroke 0.3s ease, stroke-width 0.3s ease;
 }
-.sv-lijn.is-aan { stroke: var(--c-sunflower); stroke-width: 6; }
+.sv-lijn.is-aan { stroke: var(--c-lijn); stroke-width: 6; }
 .sv-punt { fill: var(--c-moss); }
 .sv-punt.is-aan { fill: var(--c-sunflower); }
 .sv-blok rect, .sv-blok path {
@@ -183,7 +183,7 @@ const nu = (b: Blok) => beeld.value.blok === b
 }
 .sv-blok.is-nu rect, .sv-blok.is-nu path { fill: var(--c-forest); stroke: var(--c-forest); }
 .sv-blok.is-nu text { fill: var(--c-cream); }
-.sv-blok.is-eind.is-nu rect { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
+.sv-blok.is-eind.is-nu rect { fill: var(--c-sunflower); stroke: var(--c-lijn); }
 .sv-blok.is-eind.is-nu text { fill: var(--c-ink); }
 .sv-tak, .sv-bij, .sv-einde {
   font-family: var(--f-sans);

@@ -41,7 +41,7 @@ const lijnen = [
 .bl-kop, .bl-rij { display: grid; grid-template-columns: 30px 110px 290px 110px 1fr; gap: 10px; align-items: center; }
 .bl-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); text-align: center; }
 .bl-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 8px 12px; }
-.bl-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.bl-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .bl-nr { font-weight: 900; font-size: 26px; color: var(--c-forest); }
 .bl-doos { border: 2px solid var(--c-forest); border-radius: 6px; padding: 6px 8px; font-size: 18px; text-align: center; line-height: 1.15; }
 .bl-mens.is-leeg { border-style: dashed; border-color: var(--c-muted); color: var(--c-muted); }

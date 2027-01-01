@@ -58,7 +58,7 @@ const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
   line-height: 1.25;
   color: var(--c-forest);
   font-weight: 700;
-  border-left: 5px solid var(--c-sunflower);
+  border-left: 5px solid var(--c-lijn);
   padding-left: 12px;
 }
 .gs-denk:empty { border-left: 0; }

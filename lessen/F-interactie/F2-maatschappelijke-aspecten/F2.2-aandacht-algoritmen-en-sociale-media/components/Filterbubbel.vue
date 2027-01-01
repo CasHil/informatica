@@ -18,8 +18,8 @@ const PUNT_PER_KLIK = 1.5
 const ronde = computed(() => Math.min(RONDES, Math.max(0, $clicks.value ?? 0)))
 
 const ONDERWERPEN = ['Games', 'Muziek', 'Voetbal', 'Koken', 'Nieuws', 'Dieren']
-const KLEUREN = ['#d62828', '#7f95ff', '#54575e', '#8a5a2b', '#141517', '#9fb4e6']
-const TEKSTKLEUR = ['#fff', '#141517', '#fff', '#fff', '#fff', '#141517']
+const KLEUREN = ['#d62828', '#a9d8f5', '#42506f', '#8a5a2b', '#0a1d47', '#9fb4e6']
+const TEKSTKLEUR = ['#fff', '#0a1d47', '#fff', '#fff', '#fff', '#0a1d47']
 
 function plaatsen(punten: number[]): number[] {
   const som = punten.reduce((a, b) => a + b, 0)

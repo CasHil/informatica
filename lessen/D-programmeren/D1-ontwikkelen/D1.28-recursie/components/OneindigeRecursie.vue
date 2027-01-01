@@ -108,7 +108,7 @@ const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 .or-code { background: color-mix(in srgb, var(--c-ink) 4%, transparent); border-radius: 14px; padding: 10px 12px; }
 .or-regel { padding: 2px 8px; border-radius: 8px; border: 2px solid transparent; }
 .or-regel code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 17px; white-space: pre; background: none; padding: 0; }
-.or-regel.is-nu { background: #f9e08b; border-color: #c99700; }
+.or-regel.is-nu { background: #cfe9fa; border-color: #2b7bbd; }
 .or-kop { font-size: 14px; font-weight: 700; color: var(--c-muted); margin-bottom: 4px; }
 .or-toren { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; min-height: 270px; position: relative; border-bottom: 4px solid var(--c-ink); }
 .or-kader { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 8px; border: 2px solid var(--c-ink); background: var(--c-sage); font-size: 15px; }

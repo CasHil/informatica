@@ -38,7 +38,7 @@ const treden = [
 .tp-kop, .tp-rij { display: grid; grid-template-columns: 42px 1fr 210px 230px; gap: 12px; align-items: center; }
 .tp-kop { font-size: 16px; font-weight: 900; color: var(--c-moss); }
 .tp-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 6px 14px; animation: tp-in 0.35s ease both; }
-.tp-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.tp-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .tp-nr { font-weight: 900; font-size: 30px; color: var(--c-forest); }
 .tp-t { font-size: 20px; line-height: 1.2; }
 .tp-w { font-size: 17px; color: var(--c-moss); font-weight: 700; line-height: 1.2; }

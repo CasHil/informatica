@@ -17,10 +17,10 @@ const stap = useStap(props, () => STAPPEN)
 
 interface Kromme { naam: string; kleur: string; f: (n: number) => number }
 const klassen: Kromme[] = [
-  { naam: 'O(1)', kleur: '#8a8f87', f: () => 1 },
-  { naam: 'O(log n)', kleur: '#54575e', f: n => Math.log2(n) },
-  { naam: 'O(n)', kleur: '#141517', f: n => n },
-  { naam: 'O(n²)', kleur: '#7f95ff', f: n => n * n },
+  { naam: 'O(1)', kleur: '#7d8aa8', f: () => 1 },
+  { naam: 'O(log n)', kleur: '#42506f', f: n => Math.log2(n) },
+  { naam: 'O(n)', kleur: '#0a1d47', f: n => n },
+  { naam: 'O(n²)', kleur: '#2b7bbd', f: n => n * n },
   { naam: 'O(2ⁿ)', kleur: '#d62828', f: n => 2 ** n },
 ]
 const MET_CONSTANTE = (n: number) => 3 * n * n + 50 * n
@@ -88,7 +88,7 @@ const tekst = computed(() => {
           <path v-for="k in zichtbaar" :key="k.naam" :d="pad(k.f)" fill="none" :stroke="k.kleur" stroke-width="3.5" stroke-linecap="round" />
           <template v-if="stap >= 6">
             <path :d="pad(MET_CONSTANTE)" fill="none" stroke="#d62828" stroke-width="3.5" />
-            <path :d="pad(KWADRAAT)" fill="none" stroke="var(--c-sunflower)" stroke-width="3.5" />
+            <path :d="pad(KWADRAAT)" fill="none" stroke="var(--c-lijn)" stroke-width="3.5" />
           </template>
         </g>
       </svg>
@@ -97,7 +97,7 @@ const tekst = computed(() => {
       </div>
       <div class="gk-legenda" v-else>
         <span class="gk-item"><i style="background: #d62828" />3n² + 50n</span>
-        <span class="gk-item"><i style="background: var(--c-sunflower)" />n²</span>
+        <span class="gk-item"><i style="background: var(--c-lijn)" />n²</span>
       </div>
     </div>
     <table v-if="stap >= 7" class="gk-tabel">

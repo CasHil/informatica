@@ -161,7 +161,7 @@ const kaart = [
 .mm-kolom { display: flex; flex-direction: column; align-items: center; }
 .mm-cel { box-sizing: border-box; width: 100%; height: 50px; font-size: 22px; font-weight: 700; font-family: var(--f-mono); transition: background-color 0.3s ease; }
 .mm-cel.is-opdracht { background: var(--c-forest); color: var(--c-cream); }
-.mm-cel.is-cel { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.mm-cel.is-cel { box-shadow: 0 0 0 4px var(--c-lijn); }
 .mm-cel.is-gevuld { background: var(--c-sunflower); color: var(--c-ink); }
 .mm-adres { font-size: 18px; font-weight: 700; color: var(--c-moss); margin-top: 2px; margin-bottom: 8px; }
 .slidev-layout p.mm-tekst { font-size: var(--t-body); margin-top: 4px; min-height: 1.6em; }

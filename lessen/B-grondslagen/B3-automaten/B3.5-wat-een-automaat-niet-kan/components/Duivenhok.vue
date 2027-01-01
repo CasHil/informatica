@@ -96,7 +96,7 @@ const hoog = computed(() => 40 + props.k * 64 + 50)
 .dh-chip.is-paar { fill: var(--c-sunflower); }
 .dh-chiptekst { font-family: var(--f-mono); font-size: 24px; font-weight: 700; fill: var(--c-ink); }
 .dh-lijn { stroke: var(--c-moss); stroke-width: 3; opacity: 0.7; }
-.dh-lijn.is-paar { stroke: var(--c-sunflower); stroke-width: 7; opacity: 1; }
+.dh-lijn.is-paar { stroke: var(--c-lijn); stroke-width: 7; opacity: 1; }
 .dh-ring { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; }
 .dh-ring.is-paar { fill: var(--c-sunflower); }
 .dh-naam { font-family: var(--f-sans); font-size: 22px; font-weight: 700; fill: var(--c-ink); }

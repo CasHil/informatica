@@ -99,7 +99,7 @@ const gebruikt = (pad: string) => stand.value.pad !== '' && stand.value.pad.star
 .cb { display: flex; gap: 30px; align-items: flex-start; margin-top: 4px; }
 .cb-boom { flex: none; }
 .cb-kant { stroke: var(--c-sage); stroke-width: 4; }
-.cb-kant.is-pad { stroke: var(--c-sunflower); }
+.cb-kant.is-pad { stroke: var(--c-lijn); }
 .cb-bit { font-family: var(--f-mono); font-weight: 900; font-size: 22px; fill: var(--c-forest); }
 .cb-knoop { fill: var(--c-forest); }
 .cb-knoop.is-nu { fill: var(--c-sunflower); stroke: var(--c-forest); stroke-width: 3; }

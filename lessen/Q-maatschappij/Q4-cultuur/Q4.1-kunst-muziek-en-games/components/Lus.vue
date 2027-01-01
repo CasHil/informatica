@@ -38,7 +38,7 @@ const onder = ['Een nummer krijgt weinig luisteraars', 'Het zakt in de lijst', '
 .lu-rij { display: flex; align-items: center; gap: 10px; }
 .lu-blok { flex: 1 1 0; min-height: 96px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px 12px; font-size: 21px; line-height: 1.2; font-weight: 700; border-radius: var(--r-sm); background: var(--c-forest); color: var(--c-cream); opacity: 0; transform: translateY(8px); transition: opacity 0.35s, transform 0.35s, box-shadow 0.3s; }
 .lu-blok.is-zicht { opacity: 1; transform: none; }
-.lu-blok.is-nu { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.lu-blok.is-nu { box-shadow: 0 0 0 4px var(--c-lijn); }
 .lu-pijl { font-size: 34px; font-weight: 900; color: var(--c-moss); opacity: 0; transition: opacity 0.35s; }
 .lu-pijl.is-zicht { opacity: 1; }
 .lu-terug { font-size: 22px; font-weight: 900; color: var(--c-forest); opacity: 0; transition: opacity 0.35s; }

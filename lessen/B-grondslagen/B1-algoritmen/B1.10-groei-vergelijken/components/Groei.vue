@@ -84,7 +84,7 @@ const ys = [0, 2500, 5000, 7500, 10000]
 .gr-lijn.is-lineair { stroke: var(--c-sage); stroke-width: 5; }
 .gr-lijn.is-kwadraat { stroke: var(--c-moss); }
 .gr-lijn.is-derde { stroke: var(--c-forest); }
-.gr-lijn.is-exp { stroke: var(--c-sunflower); stroke-width: 6; }
+.gr-lijn.is-exp { stroke: var(--c-lijn); stroke-width: 6; }
 .gr-punt { opacity: 0; transition: opacity 0.4s ease; }
 .gr-punt.is-aan { opacity: 1; }
 .gr-streep { stroke: var(--c-ink); stroke-width: 2; stroke-dasharray: 4 6; }
@@ -95,7 +95,7 @@ const ys = [0, 2500, 5000, 7500, 10000]
 .gr-kleur.is-lineair { background: var(--c-sage); }
 .gr-kleur.is-kwadraat { background: var(--c-moss); }
 .gr-kleur.is-derde { background: var(--c-forest); }
-.gr-kleur.is-exp { background: var(--c-sunflower); }
+.gr-kleur.is-exp { background: var(--c-lijn); }
 .gr-legenda p.gr-noot { font-size: 20px; margin-top: 22px; }
 @container dia (max-width: 700px) {
   .gr { grid-template-columns: 1fr; }

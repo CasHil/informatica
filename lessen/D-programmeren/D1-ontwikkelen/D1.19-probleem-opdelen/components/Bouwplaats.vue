@@ -137,7 +137,7 @@ const scherm = computed<Scherm>(() => [
 .bp-functie.is-geen { border: 0; outline: 2px dashed var(--c-moss); outline-offset: -2px; box-shadow: none; }
 .bp-functie.is-voorlopig { background: var(--c-sage); color: var(--c-ink); }
 .bp-functie.is-af { background: var(--c-forest); color: var(--c-cream); }
-.bp-functie.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
+.bp-functie.is-nu { box-shadow: 0 0 0 5px var(--c-lijn); }
 .bp-kop { font-family: var(--f-mono); font-size: 17px; font-weight: 700; }
 .bp-lijf { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-top: 8px; }
 .bp-mono { font-family: var(--f-mono); font-size: 16px; }

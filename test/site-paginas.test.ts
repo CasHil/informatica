@@ -140,7 +140,7 @@ test('lesmodel, lettertypen, sitemap en regels voor de server', () => {
   heeft(model, '<h1>Zo werken ze</h1><p class="lead">Waarom.</p>', '<figure class="golf">', '<svg', '<p>Daarna.</p>')
   heeftNiet(model, '[figuur')
   const css = site.pagina('/site.css')
-  assert.deepEqual(alle(css, /src:url\((\/fonts\/[^)]+)\)/g), ['/fonts/bricolage-grotesque-800.woff2', '/fonts/figtree-400.woff2', '/fonts/figtree-600.woff2', '/fonts/figtree-700.woff2'])
+  assert.deepEqual(alle(css, /src:url\((\/fonts\/[^)]+)\)/g), ['/fonts/gabarito-400-900.woff2'])
   for (const pad of alle(css, /src:url\((\/fonts\/[^)]+)\)/g)) assert.ok(site.bestaat(`dist/site${pad}`), pad)
   const kaart = alle(site.pagina('/sitemap.xml'), /<loc>https:\/\/informatica\.cashil\.dev([^<]+)<\/loc>/g)
   for (const pad of kaart) assert.ok(site.bestaat(`dist/site${pad}index.html`), pad)

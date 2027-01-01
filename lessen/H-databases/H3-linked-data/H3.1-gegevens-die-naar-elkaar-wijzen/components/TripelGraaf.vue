@@ -107,7 +107,7 @@ const kanten = computed(() => getoond.value.map((t, i) => {
     </div>
     <svg :viewBox="`0 0 ${W} ${hoogte}`" :width="W" :height="hoogte" class="tg-svg">
       <defs>
-        <marker v-for="m in [[`${pijl}-0`, 'var(--c-forest)'], [`${pijl}-1`, 'var(--c-moss)'], [`${pijl}-aan`, 'var(--c-sunflower)']]" :id="m[0]" :key="m[0]" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <marker v-for="m in [[`${pijl}-0`, 'var(--c-forest)'], [`${pijl}-1`, 'var(--c-moss)'], [`${pijl}-aan`, 'var(--c-lijn)']]" :id="m[0]" :key="m[0]" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
           <path d="M0,0 L10,5 L0,10 z" :fill="m[1]" />
         </marker>
       </defs>
@@ -158,7 +158,7 @@ const kanten = computed(() => getoond.value.map((t, i) => {
 .tg-svg { display: block; overflow: visible; }
 .tg-lijn { stroke: var(--c-forest); stroke-width: 2.4; fill: none; }
 .tg-lijn.is-stip { stroke: var(--c-moss); stroke-dasharray: 7 6; }
-.tg-lijn.is-aan { stroke: var(--c-sunflower); stroke-width: 5; stroke-dasharray: none; }
+.tg-lijn.is-aan { stroke: var(--c-lijn); stroke-width: 5; stroke-dasharray: none; }
 .tg-pred {
   font-size: 18px; font-family: var(--f-sans); fill: var(--c-ink);
   paint-order: stroke; stroke: var(--c-cream); stroke-width: 7px; stroke-linejoin: round;

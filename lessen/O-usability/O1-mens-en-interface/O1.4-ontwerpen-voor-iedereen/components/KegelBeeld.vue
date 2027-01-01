@@ -79,7 +79,7 @@ const soorten = [
 .kg-balkrij.is-weg span, .kg-balkrij.is-weg em { text-decoration: line-through; }
 .kg-balkrij.is-weg .kg-vak { outline: 2px dashed var(--c-muted); outline-offset: -2px; }
 .kg-balkrij.is-weg .kg-vul { background: repeating-linear-gradient(45deg, var(--c-muted) 0 4px, transparent 4px 8px); }
-.kg-vak { height: 22px; background: #dcdddf; border-radius: 4px; overflow: hidden; }
+.kg-vak { height: 22px; background: #d3d9e4; border-radius: 4px; overflow: hidden; }
 .kg-vul { height: 100%; background: var(--c-forest); transition: width 0.3s; }
 .kg-vul.is-m { background: var(--c-moss); }
 .kg-balkrij em { font-style: normal; font-weight: 700; }

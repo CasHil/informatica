@@ -55,7 +55,7 @@ const zinnen = [
 .et td { padding: 7px 8px; border-bottom: 2px solid var(--c-sage); vertical-align: middle; }
 .et-eis { font-family: var(--f-mono); font-weight: 700; color: var(--c-moss); }
 .et-test { display: inline-block; font-family: var(--f-mono); font-size: 16px; padding: 2px 8px; border-radius: var(--r-sm); min-height: 1.4em; }
-.et-test.is-geen { box-shadow: inset 0 0 0 2px var(--c-sunflower); font-family: var(--f-sans); font-weight: 700; }
+.et-test.is-geen { box-shadow: inset 0 0 0 2px var(--c-lijn); font-family: var(--f-sans); font-weight: 700; }
 .et-test.is-open { box-shadow: inset 0 0 0 2px var(--c-sage); }
 .et-test.is-goed { background: #CDE8C8; }
 .et-test.is-fout { background: #F6D6CD; font-weight: 700; }

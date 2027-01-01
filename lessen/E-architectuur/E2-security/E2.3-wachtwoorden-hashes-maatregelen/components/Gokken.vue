@@ -109,7 +109,7 @@ const zin = computed(() => {
 .gk-uit b { font-size: 21px; line-height: 1.2; overflow-wrap: anywhere; }
 .is-zwak { background: rgb(214 40 40 / 0.15); }
 .is-matig { background: color-mix(in srgb, var(--c-sunflower) 30%, transparent); }
-.is-sterk { background: rgb(74 72 128 / 0.22); }
+.is-sterk { background: rgb(10 29 71 / 0.22); }
 .gk-tekst { margin: 6px 0 8px; font-size: 18px; line-height: 1.4; }
 .gk-tabel { width: 100%; border-collapse: collapse; font-size: 15px; }
 .gk-tabel th { text-align: left; padding: 4px 8px; border-bottom: 2px solid var(--c-ink); font-size: 13px; }

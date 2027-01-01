@@ -39,7 +39,7 @@ const c = computed(() => Math.min(4, Math.max(0, $clicks.value ?? 0)))
 .bs-rij { display: grid; grid-template-columns: 270px 70px 70px 130px 1fr; gap: 14px; align-items: center; }
 .bs-kop { font-size: 16px; font-weight: 900; color: var(--c-moss); }
 .bs-data { background: var(--c-track); border-radius: var(--r-sm); padding: 10px 14px; font-size: 20px; animation: bs-in 0.35s ease both; }
-.bs-data.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.bs-data.is-nu { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .bs-data b { font-size: 26px; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .bs-naam { display: flex; flex-direction: column; font-weight: 700; color: var(--c-forest); line-height: 1.15; }
 .bs-naam small { font-size: 15px; color: var(--c-moss); font-weight: 900; }

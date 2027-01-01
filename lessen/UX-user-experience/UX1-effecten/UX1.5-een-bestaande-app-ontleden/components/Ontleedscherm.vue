@@ -63,6 +63,7 @@ const is = (i: number) => n.value >= i
 
 <style>
 .os { display: grid; grid-template-columns: 250px 1fr; gap: 48px; margin-top: 4px; }
+@container dia (max-width: 700px) { .os { gap: 28px; } }
 .os-telefoon {
   position: relative;
   width: 250px;

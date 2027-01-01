@@ -49,7 +49,7 @@ const rijen = [
 .vd-naam i { font-style: normal; font-size: 19px; color: var(--c-moss); }
 .vd-getal { font-size: 30px; font-weight: 900; color: var(--c-forest); transition: opacity 0.4s ease; }
 .vd-getal.is-uit { opacity: 0; }
-.vd-rij.is-deur { border-left: 6px solid var(--c-sunflower); padding-left: 10px; margin-left: -16px; }
+.vd-rij.is-deur { border-left: 6px solid var(--c-lijn); padding-left: 10px; margin-left: -16px; }
 .vd-noot { font-size: 20px; margin-top: 14px; transition: opacity 0.4s ease; }
 .vd-noot.is-uit { opacity: 0; }
 @container dia (max-width: 700px) {

@@ -1,7 +1,7 @@
 import { defineShikiSetup } from '@slidev/types'
 import vitesseLight from '@shikijs/themes/vitesse-light'
 
-const ACHTERGROND = '#f1f1f2'
+const ACHTERGROND = '#eef3fa'
 const MINIMUM = 4.6
 
 const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))
@@ -21,11 +21,11 @@ export function leesbaar(kleur: string): string {
 }
 
 const MERK: Record<string, string> = {
-  '#1e754f': '#2446f0', '#1c6b48': '#2446f0',
+  '#1e754f': '#1d5f9e', '#1c6b48': '#1d5f9e',
   '#59873a': '#3b5a7d', '#2e8f82': '#3b5a7d',
   '#2f798a': '#8a3fa0',
-  '#393a34': '#141517', '#b07d48': '#3c3e43',
-  '#998418': '#8a6200', '#a0ada0': '#66696f',
+  '#393a34': '#0a1d47', '#b07d48': '#1f3056',
+  '#998418': '#8a6200', '#a0ada0': '#55617c',
 }
 const merk = (k: string) => MERK[k.slice(0, 7).toLowerCase()] ?? k
 

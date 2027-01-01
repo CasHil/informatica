@@ -82,8 +82,8 @@ function zetVeel(v: boolean) { veel.value = v; ronde.value++; toon.value = false
     <p class="opv-opdracht">{{ opdracht }}</p>
     <svg :viewBox="`0 0 ${W} ${H}`" class="opv-bord" role="img" aria-label="Zoekspel">
       <template v-for="it in items.lijst" :key="`${ronde}-${soort}-${veel}-${it.i}`">
-        <circle v-if="it.vorm === 'rond'" :cx="it.x" :cy="it.y" :r="items.maat / 2" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest)'" />
-        <rect v-else :x="it.x - items.maat / 2" :y="it.y - items.maat / 2" :width="items.maat" :height="items.maat" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest)'" />
+        <circle v-if="it.vorm === 'rond'" :cx="it.x" :cy="it.y" :r="items.maat / 2" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest-deep)'" />
+        <rect v-else :x="it.x - items.maat / 2" :y="it.y - items.maat / 2" :width="items.maat" :height="items.maat" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest-deep)'" />
       </template>
       <template v-for="it in items.lijst.filter(d => d.doel)" :key="`ring-${ronde}`">
         <circle v-if="toon" class="opv-ring" :cx="it.x" :cy="it.y" :r="items.maat * 0.95" fill="none" stroke="var(--c-ink)" stroke-width="4" />

@@ -117,7 +117,7 @@ const tekst = computed(() => {
 .tb { width: 880px; max-width: 100%; }
 .tb-tabel { border-collapse: separate; border-spacing: 4px; font: 700 20px ui-monospace, Menlo, monospace; }
 .tb-tabel th { font: 700 15px system-ui, sans-serif; color: color-mix(in srgb, var(--c-ink) 60%, transparent); padding: 0 12px; }
-.tb-tabel td { text-align: center; min-width: 90px; height: 30px; background: rgb(214 211 232 / 0.35); border-radius: 6px; }
+.tb-tabel td { text-align: center; min-width: 90px; height: 30px; background: rgb(169 216 245 / 0.35); border-radius: 6px; }
 .tb-tabel td.tb-cijfer { background: transparent; border: 2px solid color-mix(in srgb, var(--c-ink) 20%, transparent); font-weight: 800; }
 .tb-tabel td.tb-cijfer.is-een { background: var(--c-sage); border-color: transparent; }
 .tb-tabel tr.is-nu td { box-shadow: 0 0 0 3px #d62828; }

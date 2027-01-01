@@ -145,7 +145,7 @@ const tekst = computed(() => {
 .tt-label { font-size: 13px; fill: color-mix(in srgb, var(--c-ink) 80%, transparent); }
 .tt-lijn { fill: none; stroke: #d62828; stroke-width: 3; }
 .tt-train { fill: var(--c-forest); }
-.tt-test { fill: none; stroke: #b07f00; stroke-width: 2.5; }
+.tt-test { fill: none; stroke: #2b7bbd; stroke-width: 2.5; }
 .tt-schuif { margin: 10px auto 0; max-width: 640px; }
 .tt-schuif label { display: block; font-size: 15px; margin-bottom: 4px; }
 .tt-schuif input { width: 100%; accent-color: var(--c-forest); }
@@ -155,7 +155,7 @@ const tekst = computed(() => {
 .tt-fout b { font-size: 24px; font-variant-numeric: tabular-nums; }
 .tt-fout i { position: absolute; left: 0; bottom: 0; height: 6px; transition: width 0.3s ease; }
 .tt-fout.is-train i { background: var(--c-forest); }
-.tt-fout.is-test i { background: #b07f00; }
+.tt-fout.is-test i { background: #2b7bbd; }
 .tt-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .tt-fout i { transition: none; } }
 @container dia (max-width: 700px) {

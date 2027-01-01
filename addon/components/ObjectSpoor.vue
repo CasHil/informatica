@@ -212,7 +212,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   border-left: 5px solid transparent;
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
-.os-regel.is-bladwijzer { border-left-color: var(--c-sunflower); }
+.os-regel.is-bladwijzer { border-left-color: var(--c-lijn); }
 .os-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
 .os-nr {
   width: 2em;
@@ -223,7 +223,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   user-select: none;
 }
 .os-regel.is-bladwijzer .os-nr { color: var(--c-ink); opacity: 1; font-weight: 700; }
-.os-regel.is-bladwijzer .os-bron { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
+.os-regel.is-bladwijzer .os-bron { box-shadow: inset 0 -3px 0 var(--c-lijn); }
 .os-bron b { font-weight: 700; color: var(--c-forest); }
 .os-tekst { color: var(--c-moss); }
 .os-commentaar { color: var(--c-moss); }
@@ -251,7 +251,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   overflow: hidden;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
-.os-kaart.is-bezig { border-color: var(--c-sunflower); box-shadow: 0 0 0 2px var(--c-sunflower); }
+.os-kaart.is-bezig { border-color: var(--c-lijn); box-shadow: 0 0 0 2px var(--c-lijn); }
 .os-klasse {
   display: flex;
   justify-content: space-between;

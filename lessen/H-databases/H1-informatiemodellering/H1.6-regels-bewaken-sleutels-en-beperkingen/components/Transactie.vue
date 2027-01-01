@@ -83,7 +83,7 @@ const mislukkingNu = computed(() => props.mislukt && stap.value === 3)
 .tr { display: flex; flex-direction: column; gap: 12px; }
 .tr-rek { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .tr-kaart, .tr-totaal { background: #fff; border: 2px solid var(--c-sage); border-radius: 14px; padding: 10px 14px; transition: background 0.3s, border-color 0.3s; }
-.tr-kaart.is-voorlopig { border-style: dashed; border-color: var(--c-sunflower); background: #ffffff; }
+.tr-kaart.is-voorlopig { border-style: dashed; border-color: var(--c-lijn); background: #ffffff; }
 .tr-kaart.is-fout { border-color: #a8341f; background: #f6d6cd; }
 .tr-totaal { background: transparent; border-style: dotted; }
 .tr-totaal.is-fout { border-color: #a8341f; background: #f6d6cd; }

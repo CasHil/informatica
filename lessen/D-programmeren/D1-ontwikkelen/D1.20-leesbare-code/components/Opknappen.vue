@@ -187,7 +187,7 @@ const delen = [
   padding: 0 1px;
   font-weight: 700;
 }
-.ok-regel.is-deel-c { border-left-color: var(--c-sunflower); }
+.ok-regel.is-deel-c { border-left-color: var(--c-lijn); }
 .ok-regel.is-deel-f { border-left-color: var(--c-moss); }
 .ok-regel.is-deel-h { border-left-color: var(--c-forest); }
 .ok-kop { font-size: 28px; font-weight: 900; color: var(--c-forest); line-height: 1.1; }
@@ -201,7 +201,7 @@ const delen = [
   border-left: 6px solid transparent;
 }
 .slidev-layout ul.ok-delen > li::before { content: none; display: none; }
-.slidev-layout ul.ok-delen > li.is-deel-c { border-left-color: var(--c-sunflower); }
+.slidev-layout ul.ok-delen > li.is-deel-c { border-left-color: var(--c-lijn); }
 .slidev-layout ul.ok-delen > li.is-deel-f { border-left-color: var(--c-moss); }
 .slidev-layout ul.ok-delen > li.is-deel-h { border-left-color: var(--c-forest); }
 .ok-test {

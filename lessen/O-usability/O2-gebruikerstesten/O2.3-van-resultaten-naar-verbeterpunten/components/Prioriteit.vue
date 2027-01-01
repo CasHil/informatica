@@ -98,7 +98,7 @@ const RIJ = computed(() => (smal.value ? 86 : 46)) // narrow: every row is a car
 .pr-rij.is-grijs .pr-naam { text-decoration: line-through; }
 .pr-rij.is-grijs .pr-cel i { border-color: var(--c-muted); }
 .pr-rij.is-grijs .pr-cel i.is-aan { background: var(--c-muted); }
-.pr-rij.is-ramp { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.pr-rij.is-ramp { box-shadow: 0 0 0 3px var(--c-lijn); }
 .pr-letter { font-weight: 900; color: var(--c-forest); text-align: center; font-size: 22px; }
 .pr-naam { font-size: 18.5px; line-height: 1.15; padding-right: 6px; }
 .pr-cel { display: flex; justify-content: center; }

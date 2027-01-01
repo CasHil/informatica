@@ -58,7 +58,7 @@ const tekst = (p: number) => {
 <style>
 .gg { position: relative; margin-top: 8px; display: flex; flex-direction: column; gap: 14px; padding-top: 30px; }
 .gg-as { position: absolute; top: 30px; bottom: 0; left: 360px; right: 0; pointer-events: none; }
-.gg-lijn { position: absolute; top: -26px; bottom: 0; width: 0; border-left: 3px dashed var(--c-sunflower); }
+.gg-lijn { position: absolute; top: -26px; bottom: 0; width: 0; border-left: 3px dashed var(--c-lijn); }
 .gg-lijn em { position: absolute; top: -4px; left: 6px; font-style: normal; font-weight: 700; font-size: 20px; color: var(--c-ink); }
 .gg-rij { display: grid; grid-template-columns: 360px 1fr; align-items: center; opacity: 1; transition: opacity 0.3s; }
 .gg-rij.is-uit { opacity: 0; }

@@ -64,8 +64,8 @@ const labels = ref<Record<Deel, { x: number; y: number; zicht: boolean }>>({
 })
 
 const KLEUR = {
-  bord: 0x141517, bordDiep: 0x0a0b0c, moss: 0x54575e, sage: 0xd5d6da, cream: 0xffffff,
-  ink: 0x141517, zon: 0x7f95ff, metaal: 0xc9d3c4,
+  bord: 0x0a1d47, bordDiep: 0x040a1c, moss: 0x42506f, sage: 0xd3dae6, cream: 0xffffff,
+  ink: 0x0a1d47, zon: 0xa9d8f5, metaal: 0xc3cede,
 }
 
 const mat = (kleur: number, extra: THREE.MeshStandardMaterialParameters = {}) =>
@@ -86,7 +86,7 @@ const tekstTextuur = (regels: string[], kleur: string, achter: string, [b, h] = 
   g.fillStyle = achter; g.fillRect(0, 0, b, h)
   g.fillStyle = kleur; g.textAlign = 'center'; g.textBaseline = 'middle'
   regels.forEach((r, i) => {
-    g.font = `${i === 0 ? 800 : 600} ${i === 0 ? h * 0.26 : h * 0.11}px Figtree, system-ui, sans-serif`
+    g.font = `${i === 0 ? 800 : 600} ${i === 0 ? h * 0.26 : h * 0.11}px "Gabarito Variable", system-ui, sans-serif`
     g.fillText(r, b / 2, h * (regels.length === 1 ? 0.5 : 0.42 + i * 0.26))
   })
   const t = new THREE.CanvasTexture(c)
@@ -98,7 +98,7 @@ const chipMat = (gloed: number) => new THREE.MeshStandardMaterial({ color: 0x232
 const gloeiMat = () => mat(KLEUR.sage, { roughness: 0.3, metalness: 0.4, emissive: KLEUR.zon, emissiveIntensity: 0 })
 
 function zetLicht(scene: THREE.Scene) {
-  const hemi = new THREE.HemisphereLight(0xffffff, 0x141517, 1.1)
+  const hemi = new THREE.HemisphereLight(0xffffff, 0x0a1d47, 1.1)
   scene.add(hemi)
   const zon = new THREE.DirectionalLight(0xffffff, 2.2)
   zon.position.set(6, 12, 5)
@@ -177,7 +177,7 @@ function bouwProcessor() {
   cpu.add(blok(mat(KLEUR.moss, { roughness: 0.5 }), [2.0, 0.1, 2.0], [0, 0.19, 0]))
   const ihs = new THREE.Mesh(new THREE.BoxGeometry(1.62, 0.16, 1.62), [
     mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
-    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#141517', '#C9D3C4'), roughness: 0.35, metalness: 0.6 }),
+    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#0a1d47', '#c3cede'), roughness: 0.35, metalness: 0.6 }),
     mat(KLEUR.metaal), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
   ])
   ihs.position.y = 0.32
@@ -200,7 +200,7 @@ function bouwReep(x: number, chips: THREE.MeshStandardMaterial[]) {
       reep.add(chip)
     }
   }
-  const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#141517', '#ffffff', [256, 64]), roughness: 0.8 }))
+  const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#0a1d47', '#ffffff', [256, 64]), roughness: 0.8 }))
   sticker.position.set(0.091, 0.42, 1.1)
   sticker.rotation.y = Math.PI / 2
   reep.add(sticker)
@@ -231,7 +231,7 @@ function bouwOpslag() {
     chipsSsd.push(m)
     ssd.add(blok(m, [c === 0 ? 0.7 : 0.9, 0.07, 0.72], [-1.05 + c * 1.05, 0.23, 0]))
   }
-  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#141517', '#ffffff', [256, 160]), roughness: 0.8 }))
+  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#0a1d47', '#ffffff', [256, 160]), roughness: 0.8 }))
   ssdSticker.rotation.x = -Math.PI / 2
   ssdSticker.position.set(1.45, 0.205, 0)
   ssd.add(ssdSticker)
@@ -434,20 +434,20 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 <style>
 .c3 { width: 880px; margin-top: 4px; }
 .c3-doek { position: relative; width: 880px; height: 400px; border-radius: var(--r-sm); overflow: hidden;
-  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 55%, #dcdddf 100%); }
+  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 55%, #d3d9e4 100%); }
 .c3-doek canvas { display: block; cursor: grab; touch-action: none; }
 .c3-doek canvas:active { cursor: grabbing; }
 .c3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }
 .c3-label { position: absolute; transform: translate(-50%, -100%); pointer-events: none; display: flex; flex-direction: column; align-items: center; gap: 4px;
   transition: opacity 0.2s ease; }
 .c3-label.is-onder { transform: translate(-50%, 8px); flex-direction: column-reverse; }
-.c3-doek.is-uit { background: radial-gradient(ellipse at 50% 35%, #5b6258 0%, #3a403a 60%, #262a26 100%); }
+.c3-doek.is-uit { background: radial-gradient(ellipse at 50% 35%, #42506f 0%, #1f3056 60%, #0a1d47 100%); }
 .c3-doek.is-uit .c3-hulp { color: var(--c-sage); }
 .c3-doek { transition: background 0.6s ease; }
 .c3-label b { background: var(--c-forest); color: var(--c-cream); font-size: 17px; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; box-shadow: 0 2px 6px rgb(0 0 0 / 0.18); }
 .c3-label.is-gekozen b { background: var(--c-sunflower); color: var(--c-ink); }
 .c3-ding { background: var(--c-cream); color: var(--c-forest); border: 2px solid var(--c-forest); font-size: 15px; font-weight: 700; padding: 1px 8px; border-radius: 6px; white-space: nowrap; }
-.c3-ding.is-nieuw { background: var(--c-sunflower); border-color: var(--c-sunflower); color: var(--c-ink); }
+.c3-ding.is-nieuw { background: var(--c-sunflower); border-color: var(--c-lijn); color: var(--c-ink); }
 .c3-leeg { font-size: 15px; font-weight: 700; color: var(--c-moss); background: var(--c-cream); padding: 1px 8px; border-radius: 6px; }
 .c3-hulp { position: absolute; left: 14px; bottom: 8px; margin: 0; font-size: 14px; color: var(--c-moss); pointer-events: none; }
 .c3-onder { display: flex; gap: 20px; align-items: flex-start; margin-top: 14px; }

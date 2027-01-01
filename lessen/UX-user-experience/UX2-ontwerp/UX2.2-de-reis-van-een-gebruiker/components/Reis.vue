@@ -106,7 +106,7 @@ const streep = ['none', 'none', 'none', '8 6']
 .rs-rij.is-zicht { opacity: 1; }
 .rs-rij span { padding: 6px; min-height: 52px; }
 .rs-rij .rs-etiket { font-weight: 700; color: var(--c-moss); }
-.rs-rij .is-oorzaak { box-shadow: inset 0 0 0 3px var(--c-sunflower); border-radius: 4px; }
+.rs-rij .is-oorzaak { box-shadow: inset 0 0 0 3px var(--c-lijn); border-radius: 4px; }
 .rs-grafiek { display: block; width: 880px; height: 150px; margin-top: 0; }
 .rs-raster { stroke: var(--c-sage); stroke-width: 1; }
 .rs-band { fill: var(--c-sunflower); opacity: 0; transition: opacity 0.4s; }

@@ -35,5 +35,5 @@ const stap = computed(() => $clicks.value ?? 0)
 .bl-label.is-spam { background: var(--c-forest); color: var(--c-cream); }
 .bl-rij.is-open .bl-vraag { opacity: 0; }
 .bl-rij.is-open .bl-label { opacity: 1; }
-.bl-rij.is-nu .bl-label { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.bl-rij.is-nu .bl-label { box-shadow: 0 0 0 3px var(--c-lijn); }
 </style>

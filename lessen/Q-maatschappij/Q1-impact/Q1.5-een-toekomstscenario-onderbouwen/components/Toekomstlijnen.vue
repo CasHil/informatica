@@ -84,7 +84,7 @@ const assen = [2021, 2026, 2031, 2036]
 .tl-punt { fill: var(--c-forest); }
 .tl-lijn { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; animation: tl-in 0.4s ease both; }
 .tl-lin { stroke: var(--c-moss); stroke-dasharray: 2 9; }
-.tl-exp { stroke: var(--c-sunflower); }
+.tl-exp { stroke: var(--c-lijn); }
 .tl-log { stroke: var(--c-forest); }
 .tl-naam { font-size: 18px; font-weight: 700; fill: var(--c-forest); font-family: var(--f-sans); }
 .tl-aanname { min-height: 34px; display: flex; gap: 26px; font-size: 18px; margin-top: 2px; }

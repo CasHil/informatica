@@ -127,7 +127,7 @@ const strook = computed(() => {
 .kg { display: grid; grid-template-columns: 600px 1fr; gap: 20px; align-items: center; margin-top: 4px; }
 .kg-svg { width: 100%; height: auto; display: block; }
 .kg-as { stroke: var(--c-ink); stroke-width: 2; }
-.kg-doel { stroke: var(--c-sunflower); stroke-width: 3; stroke-dasharray: 8 5; }
+.kg-doel { stroke: var(--c-lijn); stroke-width: 3; stroke-dasharray: 8 5; }
 .kg-doeltekst { font-size: 15px; text-anchor: start; fill: var(--c-ink); font-weight: 700; }
 .kg-tik { font-size: 15px; text-anchor: middle; fill: var(--c-ink); }
 .kg-tik-y { text-anchor: end; }

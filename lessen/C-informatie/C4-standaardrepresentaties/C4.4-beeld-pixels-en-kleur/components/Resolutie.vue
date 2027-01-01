@@ -33,7 +33,7 @@ function teken() {
   g.clearRect(0, 0, S, S)
   g.fillStyle = '#ffffff'
   g.fillRect(0, 0, S, S)
-  g.fillStyle = '#141517'
+  g.fillStyle = '#0a1d47'
   const p = S / k
   for (let j = 0; j < k; j++) {
     for (let i = 0; i < k; i++) {

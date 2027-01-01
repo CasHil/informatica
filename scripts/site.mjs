@@ -313,7 +313,7 @@ function pagina({ titel, inhoud, klasse = '', beschrijving = '', kopExtra = '' }
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(titel)}</title>
-${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/gabarito-400-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v=${CSS_VERSIE}">
 <script>${TABS}</script>
 ${kopExtra}</head>
@@ -680,22 +680,19 @@ function nietGevondenPagina() {
 
 // ---------- fonts, CSS and headers ----------
 
-// The site uses cashil.dev's type (Bricolage Grotesque for headings, Figtree for text).
+// The site uses cashil.dev's type (Gabarito).
 // Decks and visualisations use the same type through addon/styles/merk.css. The slidev-brand
 // theme still bundles Museo Sans Rounded, which may not be shared: its files are swapped for the
 // free Nunito (OFL, unused by the lessons), and the build fails if a Museo file slips through.
 const SITE_FONTS = [
-  ['Bricolage Grotesque', 800, '@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2'],
-  ['Figtree', 400, '@fontsource/figtree/files/figtree-latin-400-normal.woff2'],
-  ['Figtree', 600, '@fontsource/figtree/files/figtree-latin-600-normal.woff2'],
-  ['Figtree', 700, '@fontsource/figtree/files/figtree-latin-700-normal.woff2'],
+  ['Gabarito', '400 900', '@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2'],
 ]
 const diaFont = { familie: 'Nunito', bestand: (g) => require.resolve(`@fontsource/nunito/files/nunito-latin-${g}-normal.woff2`) }
 
 function stijl() {
   mkdirSync(join(uit, 'fonts'), { recursive: true })
   const faces = SITE_FONTS.map(([familie, g, mod]) => {
-    const naam = `${anker(familie)}-${g}.woff2`
+    const naam = `${anker(`${familie} ${g}`)}.woff2`
     copyFileSync(require.resolve(mod), join(uit, 'fonts', naam))
     return `@font-face{font-family:"${familie}";font-weight:${g};font-display:swap;src:url(/fonts/${naam}) format("woff2")}`
   })
@@ -829,7 +826,7 @@ function bedienUitMap(route) {
   return route.fulfill({ status: 200, contentType: SOORTEN[extname(pad)] ?? 'application/octet-stream', body: readFileSync(pad) })
 }
 
-const pdfVoet = (code) => `<div style="font: 8px Figtree, sans-serif; color: #66696f; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
+const pdfVoet = (code) => `<div style="font: 8px Gabarito, sans-serif; color: #55617c; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
 
 async function printWerkblad(page, basis, code) {
   await page.goto(`${basis}/les/${code}/werkblad/`, { waitUntil: 'networkidle' })

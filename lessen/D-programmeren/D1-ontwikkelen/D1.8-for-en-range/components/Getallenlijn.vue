@@ -286,7 +286,7 @@ const min = (n: number) => String(n).replace('-', '−')
   stroke-width: 3;
   transition: fill 0.3s ease, stroke 0.3s ease;
 }
-.gl-punt.is-aan { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
+.gl-punt.is-aan { fill: var(--c-sunflower); stroke: var(--c-lijn); }
 .gl-punt.is-nieuw { stroke: var(--c-forest); }
 .gl-punt.is-stop { fill: var(--c-cream); stroke: var(--c-forest); }
 .gl-punt.is-klaar { stroke-width: 5; }

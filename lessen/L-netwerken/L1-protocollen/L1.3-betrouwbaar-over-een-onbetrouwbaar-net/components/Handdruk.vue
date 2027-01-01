@@ -129,7 +129,7 @@ const bandGegAan = computed(() => stap.value >= 4)
 .hd-kruis { stroke: #d62828; stroke-width: 4; stroke-linecap: round; }
 .hd-label { font-size: 14.5px; font-weight: 700; fill: var(--c-ink); }
 .hd-label.is-weg { fill: #A4262C; }
-.hd-label.is-wacht { fill: #7a4e00; }
+.hd-label.is-wacht { fill: #1a4a7d; }
 .hd-wacht { fill: var(--c-sunflower); }
 .is-nu .hd-pijl, .is-nu .hd-label { stroke-width: 4.5; }
 .is-nu .hd-label { font-size: 16px; }

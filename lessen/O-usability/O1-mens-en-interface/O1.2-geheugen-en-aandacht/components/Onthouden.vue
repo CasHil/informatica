@@ -76,5 +76,5 @@ onBeforeUnmount(() => clearInterval(id))
 .slidev-layout p.onth-tekst { font-family: var(--f-mono); font-size: 76px; font-weight: 700; letter-spacing: 0.04em; margin: 0; color: var(--c-forest); }
 .slidev-layout p.onth-hint { font-size: var(--t-heading); font-weight: 700; margin: 0; }
 .onth-antw { display: flex; gap: 22px; }
-.onth-brok { box-shadow: inset 0 -5px 0 var(--c-sunflower); }
+.onth-brok { box-shadow: inset 0 -5px 0 var(--c-lijn); }
 </style>

@@ -108,7 +108,7 @@ Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herken
   <div v-for="i in 2" :key="'x' + i" style="width: 60px; height: 60px; background: var(--c-sunflower); border-radius: 6px"></div>
 </div>
 
-Zwart is om te trainen: hiervan leert het model.
+Donker is om te trainen: hiervan leert het model.
 
 Blauw is om te testen: die ziet het model niet tijdens het leren.
 

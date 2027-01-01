@@ -239,7 +239,7 @@ function groepen(regel: Tok[]) {
 .ur-groep { display: inline-block; border-radius: var(--r-sm); padding: 0 0.12em; margin: 0 -0.12em; }
 .ur-groep.is-los { margin-left: calc(0.6em - 0.12em); }
 .ur-groep.is-nu { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
-.ur-nieuw { color: var(--c-forest); border-bottom: 4px solid var(--c-sunflower); }
+.ur-nieuw { color: var(--c-forest); border-bottom: 4px solid var(--c-lijn); }
 .ur-vak {
   display: flex;
   flex-direction: column;

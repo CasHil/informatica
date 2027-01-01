@@ -75,7 +75,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
 .pnp-naam { font-size: 24px; font-weight: 700; fill: var(--c-forest); font-family: var(--f-sans); }
 .pnp-naam.is-p { font-size: 21px; }
 .pnp-chip { font-size: 22px; font-weight: 700; fill: var(--c-ink); font-family: var(--f-sans); }
-.pnp-vraag { fill: none; stroke: var(--c-sunflower); stroke-width: 5; stroke-dasharray: 10 8; }
+.pnp-vraag { fill: none; stroke: var(--c-lijn); stroke-width: 5; stroke-dasharray: 10 8; }
 .pnp-vraagtekst { font-size: 20px; font-weight: 700; fill: var(--c-ink); font-family: var(--f-sans); }
 @container dia (max-width: 700px) {
   .pnp-kop { font-size: 17px; }

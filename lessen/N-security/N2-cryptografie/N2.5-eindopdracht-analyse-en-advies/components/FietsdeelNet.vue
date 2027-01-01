@@ -69,7 +69,7 @@ const klasse = (s: number) => (s >= 6 ? 'hoog' : s >= 3 ? 'midden' : 'laag')
 .fd-rij { display: grid; grid-template-columns: 26px 1fr 78px 90px; gap: 6px; align-items: center; padding: 5px 8px; border-left: 6px solid var(--c-sage); font-size: 16px; line-height: 1.15; transition: opacity 0.4s ease; }
 .fd-rij.is-uit { opacity: 0; }
 .fd-rij.is-nu { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
-.fd-rij.is-hoog { border-left-color: var(--c-sunflower); }
+.fd-rij.is-hoog { border-left-color: var(--c-lijn); }
 .fd-id { font-weight: 900; font-size: 20px; color: var(--c-forest); }
 .fd-soort { font-size: 15px; color: var(--c-moss); font-weight: 700; }
 .fd-score { font-size: 16px; text-align: right; white-space: nowrap; }

@@ -97,7 +97,7 @@ function tijd(s: number): string {
 .slidev-layout p.tm-n { font-size: 46px; font-weight: 900; line-height: 1; margin: 0 0 4px; color: var(--c-forest); }
 .tm-as { position: relative; width: 782px; max-width: calc(100% - 56px); height: 270px; margin-left: 56px; margin-top: 36px; padding-top: 14px; border-left: 2px solid var(--c-forest); }
 .tm-merk { position: absolute; top: -28px; bottom: 0; border-left: 2px dashed var(--c-sage); }
-.tm-merk.is-dag { border-left: 3px solid var(--c-sunflower); }
+.tm-merk.is-dag { border-left: 3px solid var(--c-lijn); }
 .tm-merk-tekst { position: absolute; top: 0; left: 4px; font-size: var(--t-caption); color: var(--c-moss); white-space: nowrap; }
 .tm-merk.is-laag .tm-merk-tekst { top: -22px; left: -18px; }
 .tm-merk.is-dag .tm-merk-tekst { font-weight: 700; color: var(--c-ink); }

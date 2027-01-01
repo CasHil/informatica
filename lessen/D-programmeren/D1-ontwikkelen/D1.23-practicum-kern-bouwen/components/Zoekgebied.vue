@@ -87,7 +87,7 @@ const zinnen = [
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 .zg-blok.is-werkte { background: transparent; box-shadow: inset 0 0 0 2px var(--c-muted); }
-.zg-blok.is-zoek { background: var(--c-sunflower); box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.zg-blok.is-zoek { background: var(--c-sunflower); box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .zg-naam { font-family: var(--f-mono); font-size: 15px; font-weight: 700; color: var(--c-ink); line-height: 1.2; }
 .zg-tag { font-size: 13px; font-weight: 700; color: var(--c-forest); line-height: 1.2; }
 .zg-blok.is-zoek .zg-tag { color: var(--c-ink); }

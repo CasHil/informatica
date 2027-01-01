@@ -67,7 +67,7 @@ const mentaalTekst = computed(() => (stap.value >= 4 ? props.mentaal2 : props.me
 .dm-doos.is-uit { background: transparent; outline: 2px dashed var(--c-muted); outline-offset: -2px; }
 .dm-doos > * { transition: opacity 0.3s; }
 .dm-doos.is-uit > * { opacity: 0; }
-.dm-doos.is-fout { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.dm-doos.is-fout { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 .dm-doos.is-nieuw { box-shadow: inset 0 0 0 4px var(--c-moss); }
 .slidev-layout p.dm-kop { font-size: 26px; font-weight: 900; margin: 0; color: var(--c-forest); }
 .slidev-layout p.dm-sub { font-size: 17px; margin: 0 0 10px; color: var(--c-moss); }

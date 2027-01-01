@@ -80,7 +80,7 @@ const pin = (fase: number) => KAARTEN.filter((k, i) => k.fase === fase && (stap.
 .sf-kaart:not(.is-aan) .sf-uit { background: var(--c-track); color: var(--c-muted); }
 .sf-kaart:not(.is-aan) .sf-uit .is-melding { color: var(--c-muted); }
 .sf-kaart.is-aan { background: #ffffff; border-style: solid; border-color: var(--c-ink); }
-.sf-kaart.is-actief { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.sf-kaart.is-actief { box-shadow: 0 0 0 3px var(--c-lijn); }
 .sf-kaart h4 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
 .sf-code { display: flex; flex-direction: column; background: color-mix(in srgb, var(--c-ink) 6%, transparent); border-radius: 8px; padding: 6px 8px; min-height: 88px; }
 .sf-code code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; background: none; padding: 0; white-space: pre-wrap; overflow-wrap: anywhere; }

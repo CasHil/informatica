@@ -70,7 +70,7 @@ const hashOntvanger = computed(() => (klik.value === 5 ? '7f80ba98' : '48719fa9'
 .ot-rij b.is-slot { font-size: 18px; }
 .ot-kaart.is-leeg { box-shadow: none; outline: 2px dashed var(--c-muted); outline-offset: -2px; }
 .ot-kaart.is-leeg, .ot-kaart.is-leeg * { color: var(--c-muted); }
-.ot-kaart.is-veranderd { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.ot-kaart.is-veranderd { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .ot-kaart.is-goed { background: var(--c-sage); box-shadow: none; }
 .ot-kaart.is-fout { background: var(--c-sunflower); box-shadow: none; }
 .ot-sleutel { margin-top: 8px; padding: 3px 10px; font-size: 17px; font-weight: 700; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); display: inline-block; }

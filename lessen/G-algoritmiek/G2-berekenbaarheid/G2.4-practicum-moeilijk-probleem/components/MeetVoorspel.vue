@@ -129,7 +129,7 @@ const controle20 = computed(() => props.spoor === 'rugzak' && k.value >= 3)
 .mv-stap { font-weight: 900; color: var(--c-forest); }
 .mv-doorgestreept { text-decoration: line-through; text-decoration-color: var(--c-moss); }
 .mv-meting { font-weight: 900; color: var(--c-ink); background: var(--c-sunflower); border-radius: 4px; padding: 0 6px; margin-left: 4px; }
-.mv-tabel tr.is-grens td { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
+.mv-tabel tr.is-grens td { box-shadow: inset 0 -3px 0 var(--c-lijn); }
 .slidev-layout p.mv-zin { font-size: 22px; color: var(--c-ink); margin-top: 4px; }
 @container dia (max-width: 700px) {
   .slidev-layout table.mv-tabel { font-size: 18px; }

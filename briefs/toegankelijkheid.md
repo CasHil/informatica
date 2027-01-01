@@ -14,18 +14,18 @@ Read first: `AGENTS.md` (this project) and the component you change. Change only
 
 ## Colours that pass (contrast ratios)
 
-Decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are black, `--c-moss` is dark grey, `--c-sage` is light grey, `--c-cream` is white and `--c-sunflower` is light blue.
+Decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are navy, `--c-moss` is grey-blue, `--c-sage` is light grey-blue, `--c-cream` is white, `--c-sunflower` is sky blue and `--c-lijn` is the darker blue for lines.
 
-| text \ background | white (cream) #ffffff | code (track) #f1f1f2 | light grey (sage) #d5d6da | light blue (sunflower) #7f95ff | black (forest, ink) #141517 |
+| text \ background | white (cream) #ffffff | code (track) #eef3fa | light grey-blue (sage) #d3dae6 | sky blue (sunflower) #a9d8f5 | navy (forest, ink) #0a1d47 |
 | --- | --- | --- | --- | --- | --- |
-| black (forest, ink) #141517 | 18.3 | 16.2 | 12.6 | 6.7 | **1.0** |
-| dark grey (moss) #54575e | 7.2 | 6.4 | 5.0 | **2.6** | **2.5** |
-| muted #66696f | 5.5 | 4.9 | **3.8** | **2.0** | **3.3** |
-| red #a4262c | 7.3 | 6.4 | 5.0 | **2.6** | **2.5** |
-| white (cream) #ffffff | **1.0** | **1.1** | **1.5** | **2.7** | 18.3 |
-| light blue (sunflower) #7f95ff | **2.7** | **2.4** | **1.9** | **1.0** | 6.7 |
+| navy (forest, ink) #0a1d47 | 16.4 | 14.7 | 11.7 | 10.8 | **1.0** |
+| grey-blue (moss) #42506f | 8.1 | 7.2 | 5.7 | 5.3 | **2.0** |
+| muted #55617c | 6.2 | 5.6 | **4.4** | **4.1** | **2.6** |
+| red #a4262c | 7.3 | 6.5 | 5.2 | 4.8 | **2.3** |
+| white (cream) #ffffff | **1.0** | **1.1** | **1.4** | **1.5** | 16.4 |
+| sky blue (sunflower) #a9d8f5 | **1.5** | **1.4** | **1.1** | **1.0** | 10.8 |
 
-Bold numbers fail for normal text. So: dark grey, muted and red text only on white and code, and on light grey only dark grey. On light blue use black: a rule that sets a light blue background also sets `--c-moss` and `--c-muted` to `var(--c-ink)` when it holds quieter text. Light blue is a background or a marker, never text on a light background. For muted ("done") text use `var(--c-muted)`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
+Bold numbers fail for normal text. So: muted text only on white and code. On sky blue use navy: a rule that sets a sky blue background also sets `--c-moss` and `--c-muted` to `var(--c-ink)` when it holds quieter text. Sky blue is a background or a marker, never text on a light background; a thin line or ring on a light background uses `--c-lijn` (4.5:1 on white). For muted ("done") text use `var(--c-muted)`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
 
 ## How to check
 

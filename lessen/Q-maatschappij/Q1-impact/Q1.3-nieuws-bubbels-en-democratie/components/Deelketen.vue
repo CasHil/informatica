@@ -75,7 +75,7 @@ const stand = (i: number) => (zienB(i) && zienC(i) ? 'beide' : zienB(i) ? 'beric
 .dk-punt { fill: var(--c-sage); stroke: var(--c-moss); stroke-width: 1.5; transition: fill 0.35s ease; }
 .dk-punt.is-bericht { fill: var(--c-sunflower); stroke: var(--c-ink); }
 .dk-punt.is-correctie { fill: var(--c-forest); stroke: var(--c-forest); }
-.dk-punt.is-beide { fill: var(--c-forest); stroke: var(--c-sunflower); stroke-width: 5; }
+.dk-punt.is-beide { fill: var(--c-forest); stroke: var(--c-lijn); stroke-width: 5; }
 .dk-tel { display: flex; flex-direction: column; gap: 12px; }
 .dk-ronde { font-size: 20px; font-weight: 900; color: var(--c-moss); }
 .dk-kaartje { display: flex; align-items: center; gap: 12px; background: var(--c-track); border-radius: var(--r-sm); padding: 12px 16px; font-size: 24px; }
@@ -84,7 +84,7 @@ const stand = (i: number) => (zienB(i) && zienC(i) ? 'beide' : zienB(i) ? 'beric
 .dk-b .dk-leg { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-ink); }
 .dk-c .dk-leg { background: var(--c-forest); }
 .dk-uitleg { display: flex; align-items: center; gap: 10px; font-size: 18px; color: var(--c-moss); font-weight: 700; }
-.dk-beide { width: 18px; height: 18px; background: var(--c-forest); box-shadow: 0 0 0 3px var(--c-sunflower); }
+.dk-beide { width: 18px; height: 18px; background: var(--c-forest); box-shadow: 0 0 0 3px var(--c-lijn); }
 .dk-regel { font-size: 24px; line-height: 1.25; color: var(--c-ink); margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .dk-punt { transition: none; } }
 @container dia (max-width: 700px) {

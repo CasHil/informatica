@@ -67,7 +67,7 @@ const zin = ['Elke staaf: hoeveel routes ongeveer zo lang zijn.', 'De beste rout
 .vd-as { stroke: var(--c-forest); stroke-width: 2; }
 .vd-getal { font-family: var(--f-sans); font-size: 20px; fill: var(--c-moss); }
 .vd-merk line { stroke-width: 5; }
-.vd-merk.is-zon line { stroke: var(--c-sunflower); }
+.vd-merk.is-zon line { stroke: var(--c-lijn); }
 .vd-merk.is-bos line { stroke: var(--c-forest); }
 .vd-merk.is-mos line { stroke: var(--c-moss); }
 .vd-etiket { font-family: var(--f-sans); font-size: 22px; font-weight: 900; fill: var(--c-ink); }

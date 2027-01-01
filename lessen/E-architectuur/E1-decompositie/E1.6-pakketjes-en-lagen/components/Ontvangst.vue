@@ -50,7 +50,7 @@ const inSlot = (n: number) => (n === 3 ? stap.value >= 4 : stap.value >= 1)
 .ov-stuk b, .ov-slot b { margin-right: 6px; }
 .ov-slot { font-size: 19px; width: 166px; min-height: 54px; padding: 6px 12px; border: 3px dashed var(--c-sage); border-radius: var(--r-sm); box-sizing: border-box; }
 .ov-slot.is-vol { background: var(--c-sage); border-style: solid; border-color: var(--c-sage); }
-.ov-slot.is-gat { background: var(--c-sunflower); border: 3px solid var(--c-sunflower); }
+.ov-slot.is-gat { background: var(--c-sunflower); border: 3px solid var(--c-lijn); }
 .slidev-layout .ov-tekst { font-size: 26px; font-weight: 700; margin: 6px 0; }
 .slidev-layout .ov-vraag { font-size: 22px; margin: 4px 0; }
 .slidev-layout .ov-zin { font-size: 28px; font-weight: 900; color: var(--c-forest); margin: 8px 0; }

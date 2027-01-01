@@ -1,44 +1,37 @@
-@import '@fontsource/figtree/latin-300.css';
-@import '@fontsource/figtree/latin-400.css';
-@import '@fontsource/figtree/latin-600.css';
-@import '@fontsource/figtree/latin-700.css';
-@import '@fontsource/figtree/latin-800.css';
-@import '@fontsource/figtree/latin-900.css';
-@import '@fontsource/bricolage-grotesque/latin-800.css';
+@import '@fontsource-variable/gabarito/wght.css';
 
 /* :root:root wint van de :root van het thema, ongeacht de volgorde van laden. */
 :root:root {
-  --c-indigo: #141517;
-  --c-indigo-deep: #0a0b0c;
-  --c-slate: #66696f;
-  --c-haze: #c9cace;
+  --c-indigo: #0a1d47;
+  --c-indigo-deep: #040a1c;
+  --c-slate: #55617c;
+  --c-haze: #b6c0d4;
   --c-canvas: #ffffff;
-  --c-border: #dcdddf;
-  --c-highlight: #c9d2fd;
-  --c-forest: #141517;
-  --c-forest-deep: #0a0b0c;
-  --c-moss: #54575e;
-  --c-sage: #d5d6da;
+  --c-border: #d3d9e4;
+  --c-highlight: #cfe9fa;
+  --c-forest: #0a1d47;
+  --c-forest-deep: #040a1c;
+  --c-moss: #42506f;
+  --c-sage: #d3dae6;
   --c-cream: #ffffff;
-  --c-ink: #141517;
-  --c-sunflower: #7f95ff;
-  --c-track: #f1f1f2;
-  --c-rule: #dcdddf;
-  --c-muted: #66696f;
-  --c-body: #3c3e43;
-  --c-mark: #c9d2fd;
+  --c-ink: #0a1d47;
+  --c-sunflower: #a9d8f5;
+  --c-lijn: #2b7bbd;
+  --c-track: #eef3fa;
+  --c-rule: #d3d9e4;
+  --c-muted: #55617c;
+  --c-body: #1f3056;
+  --c-mark: #cfe9fa;
 
-  --f-sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --f-display: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  --f-sans: 'Gabarito Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --f-display: var(--f-sans);
   --r-sm: 8px;
 }
 
-/* Tekst: Figtree 400 leest op een beamer beter dan een lichte 300. */
 .slidev-layout {
   font-weight: 400;
 }
 
-/* Koppen in Bricolage Grotesque 800, zoals op de site. */
 .slidev-layout h1,
 .slidev-layout h2,
 .slidev-layout.display-h1 h1 {
@@ -50,6 +43,8 @@
   font-family: var(--f-sans);
   font-weight: 800;
 }
+
+.slidev-layout.is-dark { --c-lijn: var(--c-sunflower); }
 
 .slidev-layout .marker {
   display: inline;
@@ -69,7 +64,7 @@
 }
 
 .slidev-layout ul > li::before {
-  background: var(--c-sunflower);
+  background: var(--c-lijn);
   border-radius: 50%;
   width: 10px;
   height: 10px;

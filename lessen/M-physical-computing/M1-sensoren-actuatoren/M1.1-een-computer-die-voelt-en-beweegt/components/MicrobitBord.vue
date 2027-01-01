@@ -26,7 +26,7 @@ const s = computed(() => $clicks.value ?? 0)
       <rect x="10" y="10" width="340" height="260" rx="26" fill="var(--c-forest)" />
       <text x="180" y="34" text-anchor="middle" class="mbd-svgtekst" fill="var(--c-cream)">microcontroller</text>
       <!-- 25 lampjes -->
-      <rect x="95" y="55" width="170" height="170" rx="14" fill="none" stroke="var(--c-sunflower)" stroke-width="5"
+      <rect x="95" y="55" width="170" height="170" rx="14" fill="none" stroke="var(--c-lijn)" stroke-width="5"
             class="mbd-ring" :class="{ 'is-zichtbaar': s >= 2 }" />
       <g fill="var(--c-cream)" opacity="0.8">
         <template v-for="r in 5" :key="r">
@@ -56,7 +56,7 @@ const s = computed(() => $clicks.value ?? 0)
       <g class="mbd-svgtekst" fill="var(--c-forest)" text-anchor="middle">
         <text x="87" y="302">0</text><text x="157" y="302">1</text><text x="227" y="302">2</text>
       </g>
-      <rect x="34" y="272" width="292" height="48" rx="8" fill="none" stroke="var(--c-sunflower)" stroke-width="5"
+      <rect x="34" y="272" width="292" height="48" rx="8" fill="none" stroke="var(--c-lijn)" stroke-width="5"
             class="mbd-ring" :class="{ 'is-zichtbaar': s >= 3 }" />
     </svg>
 

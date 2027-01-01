@@ -117,7 +117,7 @@ const focus = (e: FocusEvent, p: Plek) => { if (e.target instanceof HTMLElement 
 let weg = false
 onMounted(async () => {
   // The signs are drawn once, so the fonts have to be there first.
-  await Promise.allSettled(['800 40px "Bricolage Grotesque"', '700 40px Figtree'].map((f) => document.fonts.load(f)))
+  await Promise.allSettled(['800 40px "Gabarito Variable"', '700 40px "Gabarito Variable"'].map((f) => document.fonts.load(f)))
   if (weg || !doek.value) return
   try {
     beeld = new Beeld(doek.value, lokaal.value, matchMedia('(prefers-reduced-motion: reduce)').matches, (v) => { vakken.value = v })
@@ -168,7 +168,7 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.er3-doek { position: relative; overflow: hidden; overflow: clip; border-radius: var(--r-sm); background: #0a0b0c; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
+.er3-doek { position: relative; overflow: hidden; overflow: clip; border-radius: var(--r-sm); background: #040a1c; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
 .er3-doek.is-kamer { cursor: grab; }
 .er3-doek.is-kamer:active { cursor: grabbing; }
 .er3-doek canvas { display: block; }
@@ -182,7 +182,7 @@ onBeforeUnmount(() => {
 .er3-plek.is-slot i { left: calc(75% - 8px); bottom: 34%; }
 .er3-plek i { width: 16px; height: 16px; border-radius: 50%; background: var(--c-cream); box-shadow: 0 0 0 3px var(--c-ink), 0 0 0 7px color-mix(in srgb, var(--c-cream) 75%, transparent); cursor: pointer; transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1); }
 @media (hover: hover) { .er3-plek:hover i { transform: scale(1.3); } .er3-knop:hover { background: color-mix(in srgb, var(--c-cream) 12%, transparent); } }
-.er3-plek:focus-visible, .er3-knop:focus-visible { outline: 3px solid var(--c-sunflower); outline-offset: -3px; }
+.er3-plek:focus-visible, .er3-knop:focus-visible { outline: 3px solid var(--c-lijn); outline-offset: -3px; }
 .er3-klaar { position: absolute; left: 50%; bottom: 24px; width: min(420px, calc(100% - 32px)); box-sizing: border-box; transform: translateX(-50%); padding: 20px 24px; border-radius: 20px; background: var(--c-ink); text-align: center; animation: er3-op 500ms cubic-bezier(0.32, 0.72, 0, 1) 1500ms both; }
 .slidev-layout .er3-klaar h3 { margin: 0 0 6px; font-size: 32px; line-height: 1.1; color: var(--c-sunflower); }
 .slidev-layout .er3-klaar p { margin: 0 0 6px; font-size: 20px; line-height: 1.35; color: var(--c-cream); }

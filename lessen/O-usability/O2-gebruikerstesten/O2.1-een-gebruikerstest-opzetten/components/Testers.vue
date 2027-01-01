@@ -50,7 +50,7 @@ const uitleg = [
 .te-stip.g1 { background: var(--c-moss); }
 .te-stip.g2 { background: var(--c-sage); }
 .te-stip.is-dim { transform: scale(0.55); }
-.te-stip.is-gekozen { box-shadow: 0 0 0 5px var(--c-cream), 0 0 0 9px var(--c-sunflower); }
+.te-stip.is-gekozen { box-shadow: 0 0 0 5px var(--c-cream), 0 0 0 9px var(--c-lijn); }
 .te-leg p { display: flex; align-items: center; gap: 12px; font-size: 24px; margin: 0 0 14px; }
 .te-leg .te-stip { width: 26px; height: 26px; flex: none; }
 .te-zin { grid-column: 1 / 3; font-size: 28px; font-weight: 700; color: var(--c-forest); margin-top: 24px; }

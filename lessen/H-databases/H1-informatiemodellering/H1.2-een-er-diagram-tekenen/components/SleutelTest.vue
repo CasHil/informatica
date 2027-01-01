@@ -62,7 +62,7 @@ const zin = computed(() => {
 .slidev-layout .slt-tabel th, .slidev-layout .slt-tabel td { padding: 6px 22px; text-align: left; border: 0; background: transparent; }
 .slidev-layout .slt-tabel th { color: var(--c-moss); font-weight: 700; border-bottom: 3px solid var(--c-forest); }
 .slidev-layout .slt-tabel td { color: var(--c-ink); border-bottom: 1px solid var(--c-sage); }
-.slidev-layout .slt-tabel th.is-getest { color: var(--c-forest); border-bottom-color: var(--c-sunflower); }
+.slidev-layout .slt-tabel th.is-getest { color: var(--c-forest); border-bottom-color: var(--c-lijn); }
 .slidev-layout .slt-tabel td.is-getest { font-weight: 700; }
 .slidev-layout .slt-tabel tr.is-dubbel td { background: var(--c-sunflower); }
 .slidev-layout p.slt-zeg { font-size: 24px; font-weight: 700; color: var(--c-forest); margin: 14px 0 0; min-height: 32px; }

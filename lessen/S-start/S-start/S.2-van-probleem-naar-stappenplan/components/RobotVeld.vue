@@ -118,5 +118,5 @@ const lijn = computed(() => props.spoor.map(s => `${cx(s.kolom)},${cy(s.rij)}`).
 .veld-draai { transition: transform 0.4s ease; }
 .veld-plek.is-na-elkaar .veld-draai { transition-delay: 0.5s; }
 .veld-robot { fill: var(--c-forest); stroke: var(--c-forest); stroke-width: 3; stroke-linejoin: round; }
-.veld-robot.is-botsing { stroke: var(--c-sunflower); stroke-width: 5; }
+.veld-robot.is-botsing { stroke: var(--c-lijn); stroke-width: 5; }
 </style>

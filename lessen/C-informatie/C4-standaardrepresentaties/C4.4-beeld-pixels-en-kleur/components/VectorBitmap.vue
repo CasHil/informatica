@@ -26,7 +26,7 @@ const N = computed(() => Math.max(4, Math.round(props.pixels)))
 const ps = computed(() => 100 / N.value)
 
 // De tekening, in een vlak van 0 tot 100. Eerst de cirkel, dan de rechthoek, dan de lijn.
-const BLAUW = '#7f95ff', GRIJS = '#54575e', ZWART = '#141517', ACHTER = '#ffffff'
+const BLAUW = '#a9d8f5', GRIJS = '#666666', ZWART = '#000000', ACHTER = '#ffffff'
 const cirkel = { cx: 50, cy: 50, r: 34, kleur: BLAUW, naam: 'blauw' }
 const rechthoek = { x: 52, y: 56, b: 34, h: 28, kleur: GRIJS, naam: 'grijs' }
 const lijn = { x1: 10, y1: 90, x2: 90, y2: 10, dikte: 4, kleur: ZWART, naam: 'zwart' }

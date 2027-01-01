@@ -36,10 +36,10 @@ export async function bouwVis(paginas, uit, werk = join(root, 'dist', 'vis-bron'
     plugins: [
       vue(),
       {
-        // Museo Sans Rounded may not be shared: a component that names it gets Figtree, the site font.
+        // Museo Sans Rounded may not be shared: a component that names it gets Gabarito, the site font.
         name: 'vis-font',
         enforce: 'pre',
-        transform: (code) => (code.includes('Museo Sans Rounded') ? code.replace(/'Museo Sans Rounded'|"Museo Sans Rounded"|Museo Sans Rounded/g, "'Figtree'") : null),
+        transform: (code) => (code.includes('Museo Sans Rounded') ? code.replace(/'Museo Sans Rounded'|"Museo Sans Rounded"|Museo Sans Rounded/g, "'Gabarito Variable'") : null),
       },
       {
         name: 'vis-register',

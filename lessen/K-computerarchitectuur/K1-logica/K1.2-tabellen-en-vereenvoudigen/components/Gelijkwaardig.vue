@@ -114,7 +114,7 @@ const tekst = computed(() => (eind.value ? besluit() : uitlegBijStap(stap.value)
 .gw-keuze button.is-aan { background: var(--c-forest); color: var(--c-cream); }
 .gw-tabel { border-collapse: separate; border-spacing: 4px; font-size: 22px; }
 .gw-tabel th { font-size: 18px; padding: 4px 12px; text-align: center; color: var(--c-forest); }
-.gw-tabel td { height: 44px; min-width: 56px; text-align: center; border-radius: 8px; font: 800 24px/1 ui-monospace, Menlo, monospace; background: rgb(214 211 232 / 0.35); padding: 0 12px; }
+.gw-tabel td { height: 44px; min-width: 56px; text-align: center; border-radius: 8px; font: 800 24px/1 ui-monospace, Menlo, monospace; background: rgb(169 216 245 / 0.35); padding: 0 12px; }
 .gw-tabel td.gw-u { min-width: 190px; background: transparent; border: 2px dashed color-mix(in srgb, var(--c-ink) 20%, transparent); transition: background 300ms ease; }
 .gw-tabel td.gw-u.is-een { background: var(--c-sage); border-style: solid; border-color: transparent; }
 .gw-tabel td.gw-gelijk { background: transparent; color: #2e7d32; }

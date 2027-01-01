@@ -76,7 +76,7 @@ const ticks = Array.from({ length: TOT - VAN + 1 }, (_, i) => VAN + i)
 .md-naam span { font-size: var(--t-caption); color: var(--c-moss); }
 .md-svg { width: 100%; height: auto; display: block; }
 .md-as { stroke: var(--c-ink); stroke-width: 2; }
-.md-echt { stroke: var(--c-sunflower); stroke-width: 4; stroke-dasharray: 6 4; }
+.md-echt { stroke: var(--c-lijn); stroke-width: 4; stroke-dasharray: 6 4; }
 .md-stip { fill: var(--c-forest); fill-opacity: 0.55; stroke: var(--c-forest); stroke-width: 1.5; }
 .md-rij.is-nu .md-stip { fill-opacity: 0.85; }
 .md-spreiding { font-size: 22px; }

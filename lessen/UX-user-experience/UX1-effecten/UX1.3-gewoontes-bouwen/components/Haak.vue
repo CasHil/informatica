@@ -57,7 +57,7 @@ const zichtbaar = computed(() => props.vooraf + Math.max(0, ($clicks.value ?? 0)
   transition: opacity 0.35s ease, transform 0.35s ease;
 }
 .hk-doos.is-open { opacity: 1; transform: none; }
-.hk-doos.is-nu { background: color-mix(in srgb, var(--c-sunflower) 30%, transparent); border-top-color: var(--c-sunflower); }
+.hk-doos.is-nu { background: color-mix(in srgb, var(--c-sunflower) 30%, transparent); border-top-color: var(--c-lijn); }
 .hk-naam { font-weight: 900; font-size: 24px; color: var(--c-forest); }
 .hk-tekst { font-size: 21px; line-height: 1.25; margin-top: 4px; color: var(--c-ink); }
 .hk-pijl { align-self: center; font-size: 30px; font-weight: 900; color: var(--c-moss); opacity: 0; transition: opacity 0.35s ease; }

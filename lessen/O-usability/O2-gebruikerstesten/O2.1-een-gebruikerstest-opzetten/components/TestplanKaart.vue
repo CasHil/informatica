@@ -33,5 +33,5 @@ const vakken = [
 .tk-vak b { color: var(--c-forest); font-size: 24px; }
 .tk-vak span { opacity: 0; transition: opacity 0.3s; }
 .tk-vak.is-open span { opacity: 1; }
-.tk-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.tk-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 </style>

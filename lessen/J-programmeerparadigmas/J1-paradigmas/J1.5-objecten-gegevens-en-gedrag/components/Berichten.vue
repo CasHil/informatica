@@ -87,7 +87,7 @@ const geweigerd = computed(() => (stand.value.log.length > 0 && !stand.value.log
   background: var(--c-sage); border-radius: var(--r-sm);
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
-.bs-kaart.is-doel { background: var(--c-forest); box-shadow: 0 0 0 4px var(--c-sunflower); }
+.bs-kaart.is-doel { background: var(--c-forest); box-shadow: 0 0 0 4px var(--c-lijn); }
 .bs-kaart.is-doel .bs-naam, .bs-kaart.is-doel .bs-saldo, .bs-kaart.is-doel .bs-label { color: var(--c-cream); }
 .bs-kaart.is-nee { background: var(--c-sunflower); }
 .bs-kaart.is-nee .bs-naam, .bs-kaart.is-nee .bs-saldo, .bs-kaart.is-nee .bs-label { color: var(--c-ink); }
@@ -96,8 +96,8 @@ const geweigerd = computed(() => (stand.value.log.length > 0 && !stand.value.log
 .bs-label { margin: 4px 0 0; font-size: 17px; color: var(--c-forest); }
 .bs-log { flex: 1; min-width: 0; }
 .bs-regel { display: flex; justify-content: space-between; gap: 16px; margin: 0 0 8px; padding: 6px 12px; font-size: 20px; font-weight: 700; color: var(--c-forest); border-left: 6px solid var(--c-forest); background: var(--c-sage); border-radius: var(--r-sm); }
-.bs-regel.is-nee { border-left-color: var(--c-sunflower); background: var(--c-track); color: var(--c-ink); }
-.bs-regel.is-nieuw { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.bs-regel.is-nee { border-left-color: var(--c-lijn); background: var(--c-track); color: var(--c-ink); }
+.bs-regel.is-nieuw { box-shadow: 0 0 0 3px var(--c-lijn); }
 .bs-regel code { font-family: var(--f-mono); background: transparent; font-size: 20px; }
 .bs-leeg { margin: 0; font-size: 20px; color: var(--c-moss); }
 @container dia (max-width: 700px) {

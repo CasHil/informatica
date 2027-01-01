@@ -116,13 +116,13 @@ const letter = (r: Rij, k: number) => {
 .bd { width: 848px; margin-top: 2px; }
 .bd-raster { display: grid; gap: 4px; align-items: center; }
 .bd-kop { text-align: center; font-weight: 700; font-size: 20px; color: var(--c-moss); border-bottom: 3px solid transparent; }
-.bd-kop.is-nu { color: var(--c-forest); border-bottom-color: var(--c-sunflower); }
+.bd-kop.is-nu { color: var(--c-forest); border-bottom-color: var(--c-lijn); }
 .bd-naam { font-family: var(--f-mono); font-size: 19px; font-weight: 700; white-space: nowrap; }
 .bd-cel { height: 34px; border-radius: var(--r-sm); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; box-shadow: inset 0 0 0 1px var(--c-sage); transition: background-color 0.3s ease; }
 .bd-cel.is-s0, .bd-legenda i.is-s0 { background: var(--c-sage); color: var(--c-ink); box-shadow: none; }
 .bd-cel.is-s1, .bd-legenda i.is-s1 { background: var(--c-moss); color: var(--c-cream); box-shadow: none; }
 .bd-cel.is-s2, .bd-legenda i.is-s2 { background: var(--c-forest); color: var(--c-cream); box-shadow: none; }
-.bd-cel.is-weg, .bd-legenda i.is-weg { background: transparent; color: var(--c-forest); box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.bd-cel.is-weg, .bd-legenda i.is-weg { background: transparent; color: var(--c-forest); box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .bd-legenda { display: flex; gap: 22px; margin-top: 10px; font-size: 18px; color: var(--c-moss); align-items: center; }
 .bd-legenda i { display: inline-block; width: 22px; height: 22px; border-radius: 4px; vertical-align: middle; margin-right: 6px; }
 .bd-eenheid { margin-left: auto; }

@@ -62,7 +62,7 @@ const VOLLEDIG: Record<string, string> = { Denken: 'cognitief', Doen: 'gedragsma
 .eb-doos.is-open { opacity: 1; transform: none; }
 .eb-doos.is-denken { border-top-color: var(--c-forest); }
 .eb-doos.is-doen { border-top-color: var(--c-moss); }
-.eb-doos.is-voelen { border-top-color: var(--c-sunflower); }
+.eb-doos.is-voelen { border-top-color: var(--c-lijn); }
 .eb-doos.is-nu { background: color-mix(in srgb, var(--c-sunflower) 30%, transparent); }
 .eb-soort { font-weight: 900; font-size: 24px; color: var(--c-forest); }
 .eb-tekst { font-size: 22px; line-height: 1.25; margin-top: 4px; color: var(--c-ink); }

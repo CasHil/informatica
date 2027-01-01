@@ -148,9 +148,8 @@ export function maakProefsite(): Proefsite {
   zet('curriculum.md', CURRICULUM)
   mkdirSync(join(root, 'node_modules'))
   symlinkSync(join(REPO, 'lint', 'node_modules', 'markdown-it'), join(root, 'node_modules', 'markdown-it'), 'junction')
-  for (const [familie, diktes] of Object.entries({ 'bricolage-grotesque': [800], figtree: [400, 600, 700], nunito: [300, 700, 900] })) {
-    for (const g of diktes) zet(`node_modules/@fontsource/${familie}/files/${familie}-latin-${g}-normal.woff2`, `${familie} ${g}`)
-  }
+  for (const g of [300, 700, 900]) zet(`node_modules/@fontsource/nunito/files/nunito-latin-${g}-normal.woff2`, `nunito ${g}`)
+  zet('node_modules/@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2', 'gabarito')
   for (const [map, [code, eindtermen]] of Object.entries(LESSEN)) {
     zet(`lessen/${map}/lesplan.md`, lesplan(code, eindtermen, code === 'B1.1' ? LES_B11 : ''))
     zet(`lessen/${map}/slides.md`, `---\ntheme: x\n---\n# ${code}\n`)

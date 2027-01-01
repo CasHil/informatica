@@ -203,7 +203,7 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
 .fm-regel.is-oud { color: var(--c-moss); font-weight: 400; }
 .fm-stuk { border-radius: var(--r-sm); transition: background-color 0.3s ease; }
 .fm-stuk.is-aanroep { background: var(--c-sage); box-shadow: 0 0 0 3px var(--c-sage); }
-.fm-stuk.is-waarde { background: var(--c-sunflower); box-shadow: 0 0 0 3px var(--c-sunflower); animation: fm-terug 0.45s ease; }
+.fm-stuk.is-waarde { background: var(--c-sunflower); box-shadow: 0 0 0 3px var(--c-lijn); animation: fm-terug 0.45s ease; }
 @keyframes fm-terug { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
 .fm-stuk.is-waarde, .fm-stuk.is-aanroep { display: inline-block; line-height: 1.3; }
 .fm-scherm {

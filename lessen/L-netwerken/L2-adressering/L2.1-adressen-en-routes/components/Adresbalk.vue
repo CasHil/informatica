@@ -69,7 +69,7 @@ const tekst = (x: number) => x.toLocaleString('en-US').replace(/,/g, ' ')
 }
 .ab-bit.is-net { background: var(--c-forest); color: var(--c-cream); box-shadow: none; }
 .ab-bit.is-app { background: var(--c-sage); color: var(--c-ink); box-shadow: none; }
-.ab-bit.is-streep { box-shadow: -4px 0 0 var(--c-sunflower); }
+.ab-bit.is-streep { box-shadow: -4px 0 0 var(--c-lijn); }
 .ab-uit { display: flex; align-items: center; gap: 28px; margin-top: 22px; }
 .ab-n { font-size: 76px; font-weight: 700; line-height: 1; color: var(--c-moss); min-width: 150px; font-variant-numeric: tabular-nums; }
 .ab-n.is-aan { color: var(--c-forest); }

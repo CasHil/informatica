@@ -80,20 +80,20 @@ const ASSEN = [
 const asLabels = ref(ASSEN.map(() => ({ x: 0, y: 0 })))
 
 function bouwDecor(scene: THREE.Scene) {
-  const vloer = new THREE.Mesh(new THREE.PlaneGeometry(S * 1.5, S * 1.5), new THREE.MeshStandardMaterial({ color: 0xe2e2e4, roughness: 1, side: THREE.DoubleSide }))
+  const vloer = new THREE.Mesh(new THREE.PlaneGeometry(S * 1.5, S * 1.5), new THREE.MeshStandardMaterial({ color: 0xdbe6f1, roughness: 1, side: THREE.DoubleSide }))
   vloer.rotation.x = -Math.PI / 2
   vloer.position.y = -0.5 * S - 0.2
   scene.add(vloer)
-  const raster = new THREE.GridHelper(S * 1.5, 6, 0x8d9096, 0xc2c3c7)
+  const raster = new THREE.GridHelper(S * 1.5, 6, 0x7d8aa8, 0xb4bfd3)
   raster.position.y = -0.5 * S - 0.198
   scene.add(raster)
-  const kubus = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineDashedMaterial({ color: 0x141517, dashSize: 0.08, gapSize: 0.07, transparent: true, opacity: 0.35 }))
+  const kubus = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineDashedMaterial({ color: 0x0a1d47, dashSize: 0.08, gapSize: 0.07, transparent: true, opacity: 0.35 }))
   kubus.computeLineDistances()
   scene.add(kubus)
   const nul = wereld(0, 0, 0)
   return [wereld(1.35, 0, 0), wereld(0, 0, 1.35), wereld(0, 1.3, 0)].map((eind, i) => {
     const d = eind.clone().sub(nul)
-    const p = new THREE.ArrowHelper(d.clone().normalize(), nul, d.length(), i === 2 ? 0x54575e : 0x141517, 0.16, 0.1)
+    const p = new THREE.ArrowHelper(d.clone().normalize(), nul, d.length(), i === 2 ? 0x42506f : 0x0a1d47, 0.16, 0.1)
     scene.add(p)
     return p
   })
@@ -101,9 +101,9 @@ function bouwDecor(scene: THREE.Scene) {
 
 function bouwBollen(scene: THREE.Scene) {
   return PUNTEN.map((p) => {
-    const m = new THREE.Mesh(new THREE.SphereGeometry(0.17, 32, 20), new THREE.MeshStandardMaterial({ color: doelVan(p) ? 0x7f95ff : 0x141517, roughness: 0.4 }))
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.17, 32, 20), new THREE.MeshStandardMaterial({ color: doelVan(p) ? 0xa9d8f5 : 0x0a1d47, roughness: 0.4 }))
     const fout = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.035, 10, 40), new THREE.MeshBasicMaterial({ color: 0xd62828 }))
-    const stok = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), new THREE.LineDashedMaterial({ color: 0x54575e, dashSize: 0.07, gapSize: 0.05 }))
+    const stok = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), new THREE.LineDashedMaterial({ color: 0x42506f, dashSize: 0.07, gapSize: 0.05 }))
     scene.add(m, fout, stok)
     return { m, fout, stok, h: 0 }
   })
@@ -117,10 +117,10 @@ function bouwVlak(scene: THREE.Scene) {
     new THREE.Plane(new THREE.Vector3(0, 1, 0), h2 + 0.0), new THREE.Plane(new THREE.Vector3(0, -1, 0), h2),
     new THREE.Plane(new THREE.Vector3(0, 0, 1), h2), new THREE.Plane(new THREE.Vector3(0, 0, -1), h2),
   ]
-  const vlakMat = new THREE.MeshStandardMaterial({ color: 0x54575e, transparent: true, opacity: 0.42, side: THREE.DoubleSide, depthWrite: false, clippingPlanes: klem, roughness: 0.6 })
+  const vlakMat = new THREE.MeshStandardMaterial({ color: 0x42506f, transparent: true, opacity: 0.42, side: THREE.DoubleSide, depthWrite: false, clippingPlanes: klem, roughness: 0.6 })
   const vlak = new THREE.Mesh(new THREE.PlaneGeometry(S * 4, S * 4), vlakMat)
   scene.add(vlak)
-  const randMat = new THREE.LineBasicMaterial({ color: 0x141517, clippingPlanes: klem })
+  const randMat = new THREE.LineBasicMaterial({ color: 0x0a1d47, clippingPlanes: klem })
   const vlakRand = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(S * 4, S * 4, 16, 16)), randMat)
   vlak.add(vlakRand)
   return vlak
@@ -182,7 +182,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   controls.minDistance = 4
   controls.maxDistance = 16
   controls.update()
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x66696f, 1.5))
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x55617c, 1.5))
   const zon = new THREE.DirectionalLight(0xffffff, 1.4)
   zon.position.set(3, 6, 4)
   scene.add(zon)
@@ -251,11 +251,11 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 
 <style>
 .x3 { display: grid; grid-template-columns: 520px 1fr; gap: 22px; width: 882px; margin-top: 4px; align-items: start; }
-.x3-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 70%, #e2e2e4 100%); }
+.x3-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 70%, #dbe6f1 100%); }
 .x3-doek canvas { display: block; cursor: grab; touch-action: none; }
 .x3-doek canvas:active { cursor: grabbing; }
 .x3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
-.x3-punt { position: absolute; transform: translate(-50%, -170%); font-family: var(--f-mono); font-size: 14px; font-weight: 700; color: var(--c-ink); background: rgb(255 253 246 / 0.85); padding: 0 5px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
+.x3-punt { position: absolute; transform: translate(-50%, -170%); font-family: var(--f-mono); font-size: 14px; font-weight: 700; color: var(--c-ink); background: rgb(255 255 255 / 0.85); padding: 0 5px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
 .x3-as { position: absolute; transform: translate(-50%, -50%); font-size: 17px; font-weight: 900; font-style: italic; color: var(--c-ink); pointer-events: none; white-space: nowrap; }
 .x3-hulp { position: absolute; left: 10px; bottom: 6px; margin: 0; font-size: 14px; color: var(--c-moss); pointer-events: none; }
 .x3-paneel { display: flex; flex-direction: column; gap: 8px; }

@@ -108,6 +108,6 @@ const totaal = computed(() => BREEDTE.value * 2 + TUSSEN.value)
 .vbd-kaart.is-aan { background: var(--c-sunflower); font-weight: 700; }
 .vbd-lijn { stroke: var(--c-forest); stroke-width: 2.5; stroke-linecap: round; transition: stroke 0.3s, opacity 0.3s; }
 .vbd-lijn.is-stil { stroke: var(--c-sage); opacity: 0.8; stroke-width: 2; }
-.vbd-lijn.is-aan { stroke: var(--c-sunflower); stroke-width: 5; }
+.vbd-lijn.is-aan { stroke: var(--c-lijn); stroke-width: 5; }
 .slidev-layout p.vbd-zeg { font-size: 24px; font-weight: 700; color: var(--c-forest); margin: 12px 0 0; min-height: 32px; }
 </style>

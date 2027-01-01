@@ -81,7 +81,7 @@ const notitie = [
 .tp-kolom { width: 168px; }
 .tp-scherm { height: 74px; border: 3px solid var(--c-forest); border-radius: 10px; background: var(--c-cream); padding: 8px 10px; display: flex; flex-direction: column; font-size: 17px; line-height: 1.2; transition: box-shadow 0.4s; }
 .tp-scherm b { color: var(--c-forest); }
-.tp-scherm.is-dal { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.tp-scherm.is-dal { box-shadow: 0 0 0 4px var(--c-lijn); }
 .tp-pijl { font-size: 34px; color: var(--c-forest); padding-top: 14px; width: 40px; text-align: center; }
 .tp-tikken { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; min-height: 40px; }
 .tp-cirkel { width: 36px; height: 36px; border-radius: 50%; background: var(--c-forest); color: var(--c-cream); font-weight: 700; font-size: 18px; display: flex; align-items: center; justify-content: center; }
@@ -97,7 +97,7 @@ const notitie = [
 .tp-groot { font-size: 34px; font-weight: 900; }
 .tp-kaart { font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-moss); background: var(--c-track); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .tp-kaart b, .tp-vers b { color: var(--c-forest); display: block; font-size: 18px; }
-.tp-kaart.tp-uit { border-left-color: var(--c-sunflower); }
+.tp-kaart.tp-uit { border-left-color: var(--c-lijn); }
 .tp-kaart.is-zicht { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .tp-regel, .tp-kaart, .tp-scherm { transition: none; } }
 @container dia (max-width: 700px) {

@@ -148,7 +148,7 @@ function klasse(t: Toestand) {
 <style>
 .at { display: block; max-width: 100%; height: auto; overflow: visible; }
 .at-pijl { fill: none; stroke: var(--c-moss); stroke-width: 3; }
-.at-gloed { fill: none; stroke: var(--c-sunflower); stroke-width: 11; stroke-linecap: round; opacity: 0.85; }
+.at-gloed { fill: none; stroke: var(--c-lijn); stroke-width: 11; stroke-linecap: round; opacity: 0.85; }
 .at g.is-actief > .at-pijl { stroke: var(--c-forest); stroke-width: 4; }
 .at-kop { fill: var(--c-moss); }
 .at-kop.is-actief { fill: var(--c-forest); }

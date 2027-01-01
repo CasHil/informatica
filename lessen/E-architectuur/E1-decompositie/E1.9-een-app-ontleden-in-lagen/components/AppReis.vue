@@ -126,7 +126,7 @@ const rijLabels = computed(() => (smal.value
   transition: background-color 0.4s ease, border-color 0.4s ease;
 }
 .ar-doos.is-gehad { background: var(--c-sage); }
-.ar-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-sunflower); }
+.ar-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-lijn); }
 .slidev-layout p.ar-zin { margin: 14px 0 0; font-size: 22px; line-height: 1.3; min-height: 2.6em; max-width: 840px; }
 @container dia (max-width: 700px) {
   .ar-grid { grid-template-columns: 1fr 1fr; grid-template-rows: none; column-gap: 8px; row-gap: 4px; }

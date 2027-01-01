@@ -111,7 +111,7 @@ const nieuw = (i: number) => (props.modus === 'bouw' ? klik.value === i : klik.v
 }
 .gk-knoop.is-zichtbaar { opacity: 1; transform: none; }
 .gk-knoop.is-root { background: var(--c-forest); color: var(--c-cream); }
-.gk-knoop.is-nieuw:not(.is-root) { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.gk-knoop.is-nieuw:not(.is-root) { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .gk-knoop.gk-k1::before,
 .gk-knoop.gk-k2::before {
   content: '→';

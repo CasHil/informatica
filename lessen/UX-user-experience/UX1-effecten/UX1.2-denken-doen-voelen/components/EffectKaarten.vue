@@ -78,7 +78,7 @@ const banen = computed(() => [0, 1, 2].map(b => KAARTEN.slice(0, geplaatst.value
   border-bottom: 3px solid var(--c-sage);
   padding-bottom: 4px;
 }
-.ek-kop.is-naam { color: var(--c-forest); border-bottom-color: var(--c-sunflower); font-size: 26px; }
+.ek-kop.is-naam { color: var(--c-forest); border-bottom-color: var(--c-lijn); font-size: 26px; }
 .ek-kaart {
   font-size: 21px;
   line-height: 1.25;

@@ -74,7 +74,7 @@ const kaarten = [
   transition: box-shadow 0.3s ease;
   overflow: hidden;
 }
-.ob-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.ob-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 .slidev-layout .ob-vak h4 {
   font-size: 17px;
   font-weight: 900;

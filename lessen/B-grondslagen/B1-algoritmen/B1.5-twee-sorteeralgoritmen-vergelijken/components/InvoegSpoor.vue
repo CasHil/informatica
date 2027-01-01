@@ -151,7 +151,7 @@ function plekVan(id: number) {
 }
 .inv-kaart.is-gesorteerd .inv-staaf { background: var(--c-forest); color: var(--c-cream); }
 .inv-kaart.is-hand .inv-staaf { background: var(--c-sunflower); color: var(--c-ink); transform: translateY(-14px); }
-.inv-kaart.is-buur .inv-staaf { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.inv-kaart.is-buur .inv-staaf { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 .slidev-layout p.inv-gedachte {
   font-size: var(--t-body);
   min-height: 2.7em;

@@ -100,7 +100,7 @@ const toonTwee = computed(() => props.modus === 'ontdek' && stap.value > n.value
 .slidev-layout ol.ss-lijst > li.is-open { opacity: 1; color: var(--c-muted); }
 .slidev-layout ol.ss-lijst > li.is-nu { opacity: 1; font-weight: 700; }
 .ss-lijst b { color: var(--c-forest); font-variant-numeric: tabular-nums; }
-.ss-lijst .soort-fout span { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-sunflower); text-decoration-thickness: 3px; }
+.ss-lijst .soort-fout span { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-lijn); text-decoration-thickness: 3px; }
 .ss-klein { font-size: 18px; margin-top: 6px; }
 .ss-vraag { font-size: 22px; font-weight: 700; margin-top: 16px; }
 .ss-klok { font-size: 64px; font-weight: 900; line-height: 1; color: var(--c-forest); margin: 0; font-variant-numeric: tabular-nums; }

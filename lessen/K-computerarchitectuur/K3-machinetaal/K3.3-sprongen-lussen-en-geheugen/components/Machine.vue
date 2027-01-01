@@ -136,7 +136,7 @@ const zone = (i: number) => (i < lengte.value ? 'is-programma' : i >= 12 && i <=
 .km-cel.is-gegevens { background: var(--c-sage); color: var(--c-ink); }
 .km-cel.is-vrij { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
 .km-cel.is-leeg { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
-.km-cel.is-van, .km-cel.is-cel { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.km-cel.is-van, .km-cel.is-cel { box-shadow: 0 0 0 4px var(--c-lijn); }
 .km-cel.is-gevuld { background: var(--c-sunflower); color: var(--c-ink); }
 .km-cel.is-teller:not(.is-van) { box-shadow: 0 0 0 3px var(--c-moss); }
 .km-adres { font-size: 16px; font-weight: 700; color: var(--c-moss); margin-top: 2px; }

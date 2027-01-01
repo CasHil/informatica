@@ -66,7 +66,7 @@ const metIndex = computed(() => lijst.value.map((p, i) => ({ ...p, i })))
 .wv-kaart { background: var(--c-cream); border-radius: 6px; padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; font-size: 18px; line-height: 1.15; opacity: 0; transform: translateY(-6px); transition: opacity 0.3s, transform 0.3s; }
 .wv-kaart > b { font-size: 20px; }
 .wv-kaart.is-zichtbaar { opacity: 1; transform: none; }
-.wv-kaart.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.wv-kaart.is-nu { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .wv-kol.is-verliest .wv-kaart.is-zichtbaar { background: var(--c-sunflower); }
 .wv-doen { background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); padding: 10px 16px; font-size: 22px; display: flex; gap: 14px; opacity: 0; transition: opacity 0.4s; }
 .wv-doen.is-zichtbaar { opacity: 1; }

@@ -13,15 +13,15 @@ const H = 3.1
 
 const verf = (kleur: THREE.ColorRepresentation, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color: kleur, roughness: 0.75, ...extra })
 const STOF = {
-  muur: verf('#6f6ca8', { roughness: 0.95 }),
-  lambri: verf('#3b3972', { roughness: 0.8 }),
+  muur: verf('#7fa3c7', { roughness: 0.95 }),
+  lambri: verf('#274a7a', { roughness: 0.8 }),
   lijst: verf(KLEUR.cream),
   hout: verf('#b98556', { roughness: 0.6 }),
-  donker: verf('#2a2860', { roughness: 0.5 }),
-  beige: verf('#dcdddf', { roughness: 0.65 }),
-  metaal: verf('#c9c6dd', { roughness: 0.3, metalness: 0.85 }),
+  donker: verf('#12285c', { roughness: 0.5 }),
+  beige: verf('#d3d9e4', { roughness: 0.65 }),
+  metaal: verf('#c3cede', { roughness: 0.3, metalness: 0.85 }),
   zon: verf(KLEUR.zon, { roughness: 0.45 }),
-  blad: verf('#5e5aa6', { roughness: 0.7, side: THREE.DoubleSide }),
+  blad: verf('#3f82b8', { roughness: 0.7, side: THREE.DoubleSide }),
 }
 
 function zet(groep: THREE.Object3D, vorm: THREE.BufferGeometry, stof: THREE.Material, plek: Drie) {
@@ -52,7 +52,7 @@ function muren(kamer: THREE.Group) {
   zet(kamer, new THREE.ExtrudeGeometry(vorm, { depth: 0.2, bevelEnabled: false }), STOF.muur, [0, 0, -D - 0.2])
   const grond = zet(kamer, new THREE.PlaneGeometry(B * 2, D * 2), verf('#ffffff', { map: vloer(), roughness: 0.55 }), [0, 0, 0])
   grond.rotation.x = -Math.PI / 2
-  zet(kamer, new THREE.BoxGeometry(B * 2, 0.1, D * 2), verf('#9a97cf', { roughness: 1 }), [0, H + 0.05, 0])
+  zet(kamer, new THREE.BoxGeometry(B * 2, 0.1, D * 2), verf('#b9d3ea', { roughness: 1 }), [0, H + 0.05, 0])
   for (const kant of [-1, 1]) {
     zet(kamer, new THREE.BoxGeometry(0.2, H, D * 2 + 0.4), STOF.muur, [kant * (B + 0.1), H / 2, 0])
     zet(kamer, new THREE.BoxGeometry(0.04, 0.95, D * 2), STOF.lambri, [kant * (B - 0.02), 0.475, 0])
@@ -77,7 +77,7 @@ function deur(kamer: THREE.Group) {
   scharnier.position.set(-0.54, 0, -D - 0.08)
   kamer.add(scharnier)
   blok(scharnier, STOF.zon, [1.07, 2.17, 0.07], [0.54, 1.1, 0])
-  const paneel = verf('#d79f00', { roughness: 0.5 })
+  const paneel = verf('#a9d8f5', { roughness: 0.5 })
   for (const [y, h] of [[0.5, 0.62], [1.5, 0.98]]) blok(scharnier, paneel, [0.76, h, 0.03], [0.54, y, 0.035])
   const knop = zet(scharnier, new THREE.SphereGeometry(0.05, 24, 16), STOF.metaal, [0.96, 1.02, 0.1])
   knop.scale.z = 0.8
@@ -90,7 +90,7 @@ function deur(kamer: THREE.Group) {
   const gang = new THREE.MeshBasicMaterial({ color: '#ffe9a8', toneMapped: false })
   const licht = zet(kamer, new THREE.PlaneGeometry(6, 4), gang, [0, 1.6, -D - 3.2])
   licht.castShadow = false
-  const loper = zet(kamer, new THREE.PlaneGeometry(6, 3), verf('#e9c25a'), [0, 0, -D - 1.7])
+  const loper = zet(kamer, new THREE.PlaneGeometry(6, 3), verf('#8fc3e6'), [0, 0, -D - 1.7])
   loper.rotation.x = -Math.PI / 2
   return { scharnier, uitgang: uitgang.material }
 }
@@ -165,7 +165,7 @@ function rek(kamer: THREE.Group) {
   const g = new THREE.Group()
   g.position.set(2.85, 0, -2.6)
   kamer.add(g)
-  blok(g, verf('#141517', { roughness: 0.45, metalness: 0.3 }), [0.9, 2.05, 0.7], [0, 1.03, 0])
+  blok(g, verf('#0a1d47', { roughness: 0.45, metalness: 0.3 }), [0.9, 2.05, 0.7], [0, 1.03, 0])
   const lampje = new THREE.MeshBasicMaterial({ color: KLEUR.zon })
   for (let i = 0; i < 8; i++) {
     const y = 0.28 + i * 0.215
@@ -176,7 +176,7 @@ function rek(kamer: THREE.Group) {
 }
 
 function aankleding(kamer: THREE.Group) {
-  const kleed = zet(kamer, new THREE.CylinderGeometry(1.25, 1.25, 0.02, 64), verf('#54575e', { roughness: 1 }), [0, 0.01, -0.9])
+  const kleed = zet(kamer, new THREE.CylinderGeometry(1.25, 1.25, 0.02, 64), verf('#42506f', { roughness: 1 }), [0, 0.01, -0.9])
   kleed.castShadow = false
   const rand = zet(kamer, new THREE.TorusGeometry(1.12, 0.025, 8, 80), STOF.zon, [0, 0.018, -0.9])
   rand.rotation.x = Math.PI / 2
@@ -233,7 +233,7 @@ function slot(kamer: THREE.Group) {
 }
 
 function lampen(kamer: THREE.Group) {
-  kamer.add(new THREE.HemisphereLight('#cfcaf5', '#6b4a34', 1.15))
+  kamer.add(new THREE.HemisphereLight('#d6e9f7', '#6b4a34', 1.15))
   buis(kamer, STOF.donker, [0.012, 0.012, 0.5], [0, H - 0.25, -0.8])
   const kap = zet(kamer, new THREE.ConeGeometry(0.34, 0.26, 40, 1, true), verf(KLEUR.zon, { side: THREE.DoubleSide, roughness: 0.5 }), [0, H - 0.6, -0.8])
   kap.castShadow = false

@@ -53,15 +53,15 @@ const zinnen = [
 
 <style>
 .od { margin-top: 8px; }
-.od-band { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; padding: 6px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-sunflower); transition: box-shadow 0.3s ease; }
-.od-band.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
+.od-band { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; padding: 6px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-lijn); transition: box-shadow 0.3s ease; }
+.od-band.is-nu { box-shadow: 0 0 0 5px var(--c-lijn); }
 .od-kopregel { position: relative; height: 74px; }
-.od-kop { position: absolute; top: 0; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; padding: 4px 10px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-sunflower); transition: box-shadow 0.3s ease; }
-.od-kop.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
-.od-toestand { box-shadow: 0 0 0 0 var(--c-sunflower); transition: box-shadow 0.3s ease; }
-.od-toestand.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
-.slidev-layout table.od-regels { font-size: 19px; margin-top: 2px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-sunflower); transition: box-shadow 0.3s ease; }
-.slidev-layout table.od-regels.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
+.od-kop { position: absolute; top: 0; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; padding: 4px 10px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-lijn); transition: box-shadow 0.3s ease; }
+.od-kop.is-nu { box-shadow: 0 0 0 5px var(--c-lijn); }
+.od-toestand { box-shadow: 0 0 0 0 var(--c-lijn); transition: box-shadow 0.3s ease; }
+.od-toestand.is-nu { box-shadow: 0 0 0 5px var(--c-lijn); }
+.slidev-layout table.od-regels { font-size: 19px; margin-top: 2px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-lijn); transition: box-shadow 0.3s ease; }
+.slidev-layout table.od-regels.is-nu { box-shadow: 0 0 0 5px var(--c-lijn); }
 .od-regels th { font-size: 15px; font-weight: 700; color: var(--c-moss); padding: 2px 14px 4px 6px; }
 .od-regels td { font-family: var(--f-mono); padding: 3px 14px 3px 6px; border-bottom: 1px solid var(--c-sage); }
 .slidev-layout p.od-zin { font-size: 24px; margin-top: 14px; min-height: 2.6em; max-width: 860px; }

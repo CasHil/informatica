@@ -154,7 +154,7 @@ const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 * fs.value / 22 + 18)
 .ob-knoop.is-zichtbaar { opacity: 1; }
 .ob-knoop rect { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 2.5; }
 .ob-knoop.is-blad rect { fill: var(--c-sage); stroke: var(--c-sage); }
-.ob-knoop.is-open rect { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
+.ob-knoop.is-open rect { fill: var(--c-sunflower); stroke: var(--c-lijn); }
 .ob-knoop text { font-size: var(--ob-fs, 22px); font-weight: 900; fill: var(--c-ink); font-family: var(--f-sans); }
 .ob-knoop.is-blad text { font-family: var(--f-mono); font-weight: 700; }
 @container dia (max-width: 700px) {

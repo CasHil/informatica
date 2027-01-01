@@ -177,7 +177,7 @@ const klaar = computed(() => stap.value.r === rondes.value.length - 1
 .vq-feit.is-past { background: var(--c-sage); border-left-color: var(--c-forest); font-weight: 700; }
 .vq-feit.is-niet { color: var(--c-muted); border-left-style: dashed; border-left-color: var(--c-muted); }
 .vq-feit.is-niet .vq-tekst { color: var(--c-muted); }
-.vq-feit.is-nu { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.vq-feit.is-nu { box-shadow: 0 0 0 3px var(--c-lijn); }
 .vq-uitslag { font-family: var(--f-sans); font-size: 18px; font-weight: 700; color: var(--c-forest); }
 .vq-feit.is-niet .vq-uitslag { color: var(--c-moss); font-weight: 400; }
 .vq-antwoorden { flex: 1; display: flex; flex-direction: column; gap: 6px; }

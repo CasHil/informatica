@@ -119,7 +119,7 @@ const html = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 .vt-mails { flex: 1 1 280px; display: flex; flex-direction: column; gap: 3px; }
 .vt-mail { display: flex; align-items: center; gap: 8px; padding: 3px 8px; border-radius: 6px; font-size: 14px; border: 1px solid color-mix(in srgb, var(--c-ink) 12%, transparent); transition: background-color 0.25s ease; }
 .vt-mail:not(.is-klaar):not(.is-nu) { color: var(--c-muted); border: 1px dashed var(--c-muted); }
-.vt-mail.is-nu { background: color-mix(in srgb, var(--c-sunflower) 35%, transparent); border-color: var(--c-sunflower); }
+.vt-mail.is-nu { background: color-mix(in srgb, var(--c-sunflower) 35%, transparent); border-color: var(--c-lijn); }
 .vt-nr { font-weight: 800; width: 1.4em; text-align: right; }
 .vt-ond { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .vt-chip { font-size: 12px; font-weight: 800; padding: 0 6px; border-radius: 8px; color: #fff; }

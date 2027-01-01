@@ -97,7 +97,7 @@ const zeg = computed(() => {
 .nb-rij:not(.is-verdeeld) .nb-regel,
 .nb-rij:not(.is-verdeeld) .nb-teken { min-width: 0; padding: 0; }
 .nb-groep.is-verdeeld.is-even { background: var(--c-sage); }
-.nb-groep.is-nu { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.nb-groep.is-nu { box-shadow: 0 0 0 4px var(--c-lijn); }
 .slidev-layout .nb-bits {
   font-family: var(--f-mono);
   font-size: 38px;

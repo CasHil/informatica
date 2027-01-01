@@ -128,9 +128,9 @@ function bouwLand(scene: THREE.Scene) {
   geo.rotateX(-Math.PI / 2)
   const pos = geo.getAttribute('position') as THREE.BufferAttribute
   const kleuren = new Float32Array(pos.count * 3)
-  const laag = new THREE.Color(0x141517)
-  const mid = new THREE.Color(0x6f9a6a)
-  const hoog = new THREE.Color(0x7f95ff)
+  const laag = new THREE.Color(0x0a1d47)
+  const mid = new THREE.Color(0x3f82b8)
+  const hoog = new THREE.Color(0xa9d8f5)
   const top = new THREE.Color(0xffffff)
   const c = new THREE.Color()
   for (let i = 0; i < pos.count; i++) {
@@ -151,15 +151,15 @@ function bouwLand(scene: THREE.Scene) {
 }
 
 function bouwRaster(scene: THREE.Scene) {
-  const rasterMat = new THREE.LineBasicMaterial({ color: 0x141517, transparent: true, opacity: 0.22 })
+  const rasterMat = new THREE.LineBasicMaterial({ color: 0x0a1d47, transparent: true, opacity: 0.22 })
   const lijnOver = (punten: [number, number][]) => {
     scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(punten.map(([a, b]) => new THREE.Vector3(wx(a), wy(fout(a, b)) + 0.012, wz(b)))), rasterMat))
   }
   for (let a = 0; a <= 1.5 + 1e-9; a += 0.25) lijnOver(Array.from({ length: 81 }, (_, i) => [a, B0 + (i / 80) * (B1 - B0)]))
   for (let b = -1; b <= 6 + 1e-9; b += 1) lijnOver(Array.from({ length: 81 }, (_, i) => [A0 + (i / 80) * (A1 - A0), b]))
-  const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x141517, transparent: true, opacity: 0.35 }))
+  const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x0a1d47, transparent: true, opacity: 0.35 }))
   scene.add(vloer)
-  const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x141517, 0.2, 0.12)
+  const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x0a1d47, 0.2, 0.12)
   scene.add(foutAs)
   return foutAs
 }
@@ -170,7 +170,7 @@ function bouwSnee(scene: THREE.Scene) {
       const a = A0 + (i / 80) * (A1 - A0)
       return new THREE.Vector3(wx(a), wy(fout(a, 2.7)) + 0.03, wz(2.7))
     })), 160, 0.035, 8, false),
-    new THREE.MeshBasicMaterial({ color: 0x7f95ff }),
+    new THREE.MeshBasicMaterial({ color: 0xa9d8f5 }),
   )
   scene.add(snee)
   return snee
@@ -192,9 +192,9 @@ function bouwSpoor(scene: THREE.Scene) {
   const MAXP = 2100
   const spoorGeo = new THREE.BufferGeometry()
   spoorGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(MAXP * 3), 3))
-  const spoor = new THREE.Line(spoorGeo, new THREE.LineBasicMaterial({ color: 0x141517 }))
+  const spoor = new THREE.Line(spoorGeo, new THREE.LineBasicMaterial({ color: 0x0a1d47 }))
   scene.add(spoor)
-  const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x141517 }), 60)
+  const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x0a1d47 }), 60)
   scene.add(stippen)
   let getekend: [number, number][] | null = null
   const zetLijn = (p: [number, number][]) => {
@@ -261,7 +261,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   controls.maxPolarAngle = Math.PI * 0.49
   controls.update()
 
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x66696f, 1.6))
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x55617c, 1.6))
   const zon = new THREE.DirectionalLight(0xffffff, 1.6)
   zon.position.set(4, 9, 6)
   scene.add(zon)
@@ -349,7 +349,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 <style>
 .dl { display: grid; grid-template-columns: 560px 1fr; gap: 22px; width: 882px; margin-top: 4px; align-items: start; }
 .dl-links { display: flex; flex-direction: column; gap: 6px; }
-.dl-doek { position: relative; width: 560px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 70%, #e2e2e4 100%); }
+.dl-doek { position: relative; width: 560px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 70%, #dbe6f1 100%); }
 .dl-doek canvas { display: block; cursor: grab; touch-action: none; }
 .dl-doek canvas:active { cursor: grabbing; }
 .dl-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
@@ -383,7 +383,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 .dl-schakel[aria-checked=true] span { background: var(--c-ink); }
 .dl-schakel[aria-checked=true] span::after { transform: translateX(14px); }
 .dl-zelf .les-knop { margin-left: auto; }
-.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid var(--c-sunflower); outline-offset: 2px; }
+.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid var(--c-lijn); outline-offset: 2px; }
 @container dia (max-width: 700px) {
   .dl { grid-template-columns: 1fr; width: 100%; gap: 14px; }
   .dl-as, .dl-min { font-size: 16px; }

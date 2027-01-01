@@ -76,7 +76,7 @@ const dec = (s: string) => parseInt(s, 2)
 .re-rij .re-bits b { background: var(--c-track); color: var(--c-muted); }
 .re-rij .re-bits b.is-aan { background: var(--c-muted); color: var(--c-cream); }
 .re-rij .re-code, .re-rij .re-dec, .re-rij .re-naam, .re-rij .re-pijl { color: var(--c-muted); }
-.re-rij.is-gekozen { color: var(--c-ink); outline: none; box-shadow: inset 0 0 0 3px var(--c-forest); background: rgba(214, 211, 232, 0.35); }
+.re-rij.is-gekozen { color: var(--c-ink); outline: none; box-shadow: inset 0 0 0 3px var(--c-forest); background: rgba(169, 216, 245, 0.35); }
 .re-code { font-size: 20px; font-weight: 700; color: var(--c-moss); width: 36px; font-family: var(--f-mono); }
 .re-naam { font-size: 24px; font-weight: 700; width: 130px; }
 .re-pijl { font-size: 20px; font-weight: 700; color: var(--c-forest); }

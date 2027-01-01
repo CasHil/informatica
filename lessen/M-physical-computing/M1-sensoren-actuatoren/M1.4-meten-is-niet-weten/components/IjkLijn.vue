@@ -88,7 +88,7 @@ const ty = [0, 10, 20, 30, 40, 50]
 .ij-punt { fill: var(--c-forest); }
 .ij-lijn { stroke: var(--c-moss); stroke-width: 4; }
 .ij-tekst { font-size: 18px; font-weight: 700; fill: var(--c-ink); }
-.ij-nieuw line { stroke: var(--c-sunflower); stroke-width: 4; stroke-dasharray: 8 5; }
+.ij-nieuw line { stroke: var(--c-lijn); stroke-width: 4; stroke-dasharray: 8 5; }
 .ij-nieuw circle { fill: var(--c-sunflower); stroke: var(--c-forest); stroke-width: 2; }
 .ij-uitleg p { font-size: var(--t-body); line-height: 1.3; margin: 0; }
 @container dia (max-width: 700px) {

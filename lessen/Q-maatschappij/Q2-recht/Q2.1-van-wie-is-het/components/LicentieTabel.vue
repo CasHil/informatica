@@ -49,7 +49,7 @@ const klik = computed(() => $clicks.value ?? 0)
 .lt-c { font-size: 20px; font-weight: 700; display: flex; align-items: center; justify-content: center; border-radius: var(--r-sm); background: var(--c-sage); min-height: 48px; text-align: center; }
 .lt-c.is-ja { background: var(--c-forest); color: var(--c-cream); }
 .lt-c.is-nee { background: var(--c-sunflower); color: var(--c-ink); }
-.lt-rij.is-nieuw .lt-naam { text-decoration: underline; text-decoration-color: var(--c-sunflower); text-decoration-thickness: 4px; }
+.lt-rij.is-nieuw .lt-naam { text-decoration: underline; text-decoration-color: var(--c-lijn); text-decoration-thickness: 4px; }
 @media (prefers-reduced-motion: reduce) { .lt-rij:not(.lt-kop) { transition: none; } }
 @container dia (max-width: 700px) {
 .lt-rij { grid-template-columns: repeat(4, 1fr); }

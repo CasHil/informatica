@@ -108,7 +108,7 @@ const spatie = (g: number) => g.toLocaleString('nl-NL').replace(/\./g, ' ')
   padding: 5px 0; border-radius: var(--r-sm); background: var(--c-track); animation: pj-in 0.25s ease;
 }
 .pj-cel.is-door { background: var(--c-sage); font-weight: 700; }
-.pj-cel.is-nu { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.pj-cel.is-nu { box-shadow: 0 0 0 3px var(--c-lijn); }
 .pj-cel.pj-next { background: none; font-family: var(--f-sans); font-size: 16px; font-weight: 700; color: var(--c-forest); padding: 0; }
 .pj-vergelijk { font-size: 22px; font-weight: 700; color: var(--c-forest); }
 @container dia (max-width: 700px) {
