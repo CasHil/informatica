@@ -129,7 +129,7 @@ td { padding: 3px 8px; border-bottom: 1px solid var(--c-rule); }
 tr.is-weg td { background: #f6d6cd; text-decoration: line-through; text-decoration-color: #a8341f; }
 tr.is-nieuw td { background: var(--c-sunflower); font-weight: 700; }
 tr.is-geweigerd td { background: #f6d6cd; font-weight: 700; }
-tr.is-blokkeert td { background: #cfe9fa; font-weight: 700; }
+tr.is-blokkeert td { background: #cfeaf1; font-weight: 700; }
 .ws-zin { margin: 0; font-size: 18px; line-height: 1.4; min-height: 4.2em; color: var(--c-ink); }
 @media (max-width: 640px) { .ws-boven, .ws-tabellen { grid-template-columns: 1fr; } }
 </style>

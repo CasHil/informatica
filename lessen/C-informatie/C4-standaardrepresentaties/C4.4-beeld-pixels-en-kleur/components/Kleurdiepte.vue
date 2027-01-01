@@ -8,7 +8,7 @@ const bitsLijst = [1, 2, 3, 4, 8]
 const n = computed(() => (stap.value ? bitsLijst[stap.value - 1] : 0))
 const tinten = computed(() => (n.value ? 2 ** n.value : 0))
 const N = 30
-const donker = [10, 29, 71]
+const donker = [10, 61, 69]
 const licht = [255, 255, 255]
 const kleurVan = (niveau: number, max: number) =>
   `rgb(${donker.map((d, i) => Math.round(d + (licht[i] - d) * (niveau / max))).join(',')})`
@@ -60,7 +60,7 @@ const swatches = computed(() => (n.value && n.value <= 4 ? Array.from({ length: 
 .kd-rechts .les-bijschrift { font-size: 26px; color: var(--c-ink); margin: 0 0 22px; }
 .kd-tinten { display: flex; flex-wrap: wrap; gap: 4px; width: 330px; }
 .kd-tinten i { display: block; width: 36px; height: 36px; border-radius: 4px; box-shadow: inset 0 0 0 2px var(--c-forest); }
-.kd-verloop { width: 330px; height: 36px; border-radius: 4px; background: linear-gradient(to right, rgb(10,29,71), rgb(255,255,255)); box-shadow: inset 0 0 0 2px var(--c-forest); }
+.kd-verloop { width: 330px; height: 36px; border-radius: 4px; background: linear-gradient(to right, rgb(10,61,69), rgb(255,255,255)); box-shadow: inset 0 0 0 2px var(--c-forest); }
 @container dia (max-width: 700px) {
   .kd { flex-direction: column; gap: 14px; }
   .kd-bol { width: 100%; max-width: 330px; height: auto; aspect-ratio: 1; grid-template-columns: repeat(30, 1fr) !important; }

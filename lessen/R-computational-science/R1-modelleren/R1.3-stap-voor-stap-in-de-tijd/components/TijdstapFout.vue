@@ -35,7 +35,7 @@ const runs = computed(() => props.stappen.map((dt) => {
 const B = 520, H = 300, L = 56, T = 14, R = 14
 const X = (t: number) => L + (t / props.duur) * (B - L - R)
 const Y = (y: number) => T + (1 - y / (exact.value * 1.05)) * (H - T - 36)
-const KLEUREN = ['#d62828', '#42506f', '#0a1d47']
+const KLEUREN = ['#d62828', '#3d5a60', '#0a3d45']
 const echteLijn = computed(() => Array.from({ length: 61 }, (_, i) => {
   const t = (i / 60) * props.duur
   return `${i ? 'L' : 'M'}${X(t).toFixed(1)},${Y(0.5 * props.g * t * t).toFixed(1)}`

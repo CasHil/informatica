@@ -99,7 +99,7 @@ const tekst = computed(() => {
 .xp-tabel { border-collapse: separate; border-spacing: 3px; font: 800 20px ui-monospace, Menlo, monospace; }
 .xp-tabel caption { font: 800 20px system-ui, sans-serif; color: var(--c-forest); text-align: left; padding-bottom: 2px; }
 .xp-tabel th { font-size: 15px; color: var(--c-muted); }
-.xp-tabel td { text-align: center; min-width: 44px; height: 32px; background: rgb(169 216 245 / 0.35); border-radius: 6px; }
+.xp-tabel td { text-align: center; min-width: 44px; height: 32px; background: rgb(165 216 230 / 0.35); border-radius: 6px; }
 .xp-tabel td.xp-uit { background: transparent; border: 2px solid color-mix(in srgb, var(--c-ink) 20%, transparent); }
 .xp-tabel td.xp-uit.is-een { background: var(--c-sage); border-color: transparent; }
 .xp-tabel tr.is-nu td { box-shadow: 0 0 0 3px #d62828; }

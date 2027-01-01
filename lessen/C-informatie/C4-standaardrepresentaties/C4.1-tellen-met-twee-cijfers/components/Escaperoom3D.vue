@@ -168,7 +168,7 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.er3-doek { position: relative; overflow: hidden; overflow: clip; border-radius: var(--r-sm); background: #040a1c; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
+.er3-doek { position: relative; overflow: hidden; overflow: clip; border-radius: var(--r-sm); background: #04191d; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
 .er3-doek.is-kamer { cursor: grab; }
 .er3-doek.is-kamer:active { cursor: grabbing; }
 .er3-doek canvas { display: block; }

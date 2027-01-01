@@ -2,26 +2,26 @@
 
 /* :root:root wint van de :root van het thema, ongeacht de volgorde van laden. */
 :root:root {
-  --c-indigo: #0a1d47;
-  --c-indigo-deep: #040a1c;
-  --c-slate: #55617c;
-  --c-haze: #b6c0d4;
+  --c-indigo: #0a3d45;
+  --c-indigo-deep: #04191d;
+  --c-slate: #50666b;
+  --c-haze: #b0c8cc;
   --c-canvas: #ffffff;
-  --c-border: #d3d9e4;
-  --c-highlight: #cfe9fa;
-  --c-forest: #0a1d47;
-  --c-forest-deep: #040a1c;
-  --c-moss: #42506f;
-  --c-sage: #d3dae6;
+  --c-border: #d0dcde;
+  --c-highlight: #cfeaf1;
+  --c-forest: #0a3d45;
+  --c-forest-deep: #04191d;
+  --c-moss: #3d5a60;
+  --c-sage: #d0dedf;
   --c-cream: #ffffff;
-  --c-ink: #0a1d47;
-  --c-sunflower: #a9d8f5;
-  --c-lijn: #2b7bbd;
-  --c-track: #eef3fa;
-  --c-rule: #d3d9e4;
-  --c-muted: #55617c;
-  --c-body: #1f3056;
-  --c-mark: #cfe9fa;
+  --c-ink: #0a3d45;
+  --c-sunflower: #a5d8e6;
+  --c-lijn: #1b7a99;
+  --c-track: #edf5f6;
+  --c-rule: #d0dcde;
+  --c-muted: #50666b;
+  --c-body: #1d3f46;
+  --c-mark: #cfeaf1;
 
   --f-sans: 'Gabarito Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --f-display: var(--f-sans);

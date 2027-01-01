@@ -71,7 +71,7 @@ const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 .to-code { background: color-mix(in srgb, var(--c-ink) 4%, transparent); border-radius: 14px; padding: 10px 12px; min-height: 190px; }
 .to-regel { padding: 3px 8px; border-radius: 8px; border: 2px solid transparent; }
 .to-regel code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 17px; white-space: pre-wrap; overflow-wrap: anywhere; background: none; padding: 0; }
-.to-regel.is-nu { background: #cfe9fa; border-color: #2b7bbd; }
+.to-regel.is-nu { background: #cfeaf1; border-color: #1b7a99; }
 .to-regel.is-fout { background: #f6c9c4; border-color: #d62828; }
 .to-fout { margin: 8px 0 0; padding: 8px 10px; border-radius: 8px; background: var(--c-ink); color: #ff9d94; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
 .to-geheugen { display: flex; flex-direction: column; gap: 22px; padding-top: 6px; }

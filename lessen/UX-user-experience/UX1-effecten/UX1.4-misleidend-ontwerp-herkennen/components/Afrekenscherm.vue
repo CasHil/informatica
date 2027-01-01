@@ -80,7 +80,7 @@ const tekst = computed(() => {
 .as-verz { cursor: pointer; }
 .as-verz input { margin-right: 6px; }
 .as-totaal { border-bottom: 0; font-size: 18px; }
-.as-aanbod { margin-top: 12px; background: #eef3fa; border-radius: 8px; padding: 8px 12px; }
+.as-aanbod { margin-top: 12px; background: #edf5f6; border-radius: 8px; padding: 8px 12px; }
 .as-aanbod p { margin: 0 0 6px; font-size: 15px; }
 .as-keuze { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .as-ja { background: var(--c-forest); color: #fff; font-weight: 800; padding: 6px 14px; border-radius: 8px; font-size: 15px; }

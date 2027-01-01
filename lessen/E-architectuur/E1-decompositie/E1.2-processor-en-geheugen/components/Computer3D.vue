@@ -64,8 +64,8 @@ const labels = ref<Record<Deel, { x: number; y: number; zicht: boolean }>>({
 })
 
 const KLEUR = {
-  bord: 0x0a1d47, bordDiep: 0x040a1c, moss: 0x42506f, sage: 0xd3dae6, cream: 0xffffff,
-  ink: 0x0a1d47, zon: 0xa9d8f5, metaal: 0xc3cede,
+  bord: 0x0a3d45, bordDiep: 0x04191d, moss: 0x3d5a60, sage: 0xd0dedf, cream: 0xffffff,
+  ink: 0x0a3d45, zon: 0xa5d8e6, metaal: 0xbcd0d4,
 }
 
 const mat = (kleur: number, extra: THREE.MeshStandardMaterialParameters = {}) =>
@@ -98,7 +98,7 @@ const chipMat = (gloed: number) => new THREE.MeshStandardMaterial({ color: 0x232
 const gloeiMat = () => mat(KLEUR.sage, { roughness: 0.3, metalness: 0.4, emissive: KLEUR.zon, emissiveIntensity: 0 })
 
 function zetLicht(scene: THREE.Scene) {
-  const hemi = new THREE.HemisphereLight(0xffffff, 0x0a1d47, 1.1)
+  const hemi = new THREE.HemisphereLight(0xffffff, 0x0a3d45, 1.1)
   scene.add(hemi)
   const zon = new THREE.DirectionalLight(0xffffff, 2.2)
   zon.position.set(6, 12, 5)
@@ -177,7 +177,7 @@ function bouwProcessor() {
   cpu.add(blok(mat(KLEUR.moss, { roughness: 0.5 }), [2.0, 0.1, 2.0], [0, 0.19, 0]))
   const ihs = new THREE.Mesh(new THREE.BoxGeometry(1.62, 0.16, 1.62), [
     mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
-    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#0a1d47', '#c3cede'), roughness: 0.35, metalness: 0.6 }),
+    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#0a3d45', '#bcd0d4'), roughness: 0.35, metalness: 0.6 }),
     mat(KLEUR.metaal), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
   ])
   ihs.position.y = 0.32
@@ -200,7 +200,7 @@ function bouwReep(x: number, chips: THREE.MeshStandardMaterial[]) {
       reep.add(chip)
     }
   }
-  const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#0a1d47', '#ffffff', [256, 64]), roughness: 0.8 }))
+  const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#0a3d45', '#ffffff', [256, 64]), roughness: 0.8 }))
   sticker.position.set(0.091, 0.42, 1.1)
   sticker.rotation.y = Math.PI / 2
   reep.add(sticker)
@@ -231,7 +231,7 @@ function bouwOpslag() {
     chipsSsd.push(m)
     ssd.add(blok(m, [c === 0 ? 0.7 : 0.9, 0.07, 0.72], [-1.05 + c * 1.05, 0.23, 0]))
   }
-  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#0a1d47', '#ffffff', [256, 160]), roughness: 0.8 }))
+  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#0a3d45', '#ffffff', [256, 160]), roughness: 0.8 }))
   ssdSticker.rotation.x = -Math.PI / 2
   ssdSticker.position.set(1.45, 0.205, 0)
   ssd.add(ssdSticker)
@@ -434,14 +434,14 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 <style>
 .c3 { width: 880px; margin-top: 4px; }
 .c3-doek { position: relative; width: 880px; height: 400px; border-radius: var(--r-sm); overflow: hidden;
-  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 55%, #d3d9e4 100%); }
+  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 55%, #d0dcde 100%); }
 .c3-doek canvas { display: block; cursor: grab; touch-action: none; }
 .c3-doek canvas:active { cursor: grabbing; }
 .c3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }
 .c3-label { position: absolute; transform: translate(-50%, -100%); pointer-events: none; display: flex; flex-direction: column; align-items: center; gap: 4px;
   transition: opacity 0.2s ease; }
 .c3-label.is-onder { transform: translate(-50%, 8px); flex-direction: column-reverse; }
-.c3-doek.is-uit { background: radial-gradient(ellipse at 50% 35%, #42506f 0%, #1f3056 60%, #0a1d47 100%); }
+.c3-doek.is-uit { background: radial-gradient(ellipse at 50% 35%, #3d5a60 0%, #1d3f46 60%, #0a3d45 100%); }
 .c3-doek.is-uit .c3-hulp { color: var(--c-sage); }
 .c3-doek { transition: background 0.6s ease; }
 .c3-label b { background: var(--c-forest); color: var(--c-cream); font-size: 17px; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; box-shadow: 0 2px 6px rgb(0 0 0 / 0.18); }

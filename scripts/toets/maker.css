@@ -96,7 +96,7 @@
 
 .kiezer { width: 100%; max-width: none; height: 92dvh; max-height: none; margin: auto 0 0; padding: 0; border: 0; border-radius: 18px 18px 0 0; background: var(--page); color: var(--body); overflow: hidden; }
 .kiezer[open] { display: flex; flex-direction: column; animation: omhoog 320ms var(--curve); }
-.kiezer::backdrop { background: rgb(10 29 71 / 0.45); animation: verschijn 200ms; }
+.kiezer::backdrop { background: rgb(10 61 69 / 0.45); animation: verschijn 200ms; }
 @keyframes omhoog { from { transform: translateY(60px); opacity: 0; } }
 @keyframes opzij { from { transform: translateX(60px); opacity: 0; } }
 @keyframes verschijn { from { opacity: 0; } }

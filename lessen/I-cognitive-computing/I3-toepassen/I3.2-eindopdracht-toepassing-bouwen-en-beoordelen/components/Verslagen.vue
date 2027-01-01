@@ -40,5 +40,5 @@ const stand = computed(() => Math.max(0, Math.min(rijen.length, $clicks.value ??
 .vl-naam { font-weight: 900; font-size: 20px; color: var(--c-moss); }
 .vl-a, .vl-b { padding: 6px 12px; border-radius: var(--r-sm); background: var(--c-sage); transition: background 0.3s; }
 .vl-rij.is-nu .vl-b { background: var(--c-sunflower); color: var(--c-ink); }
-.vl-rij.is-open:not(.is-nu) .vl-b { background: #cfe9fa; }
+.vl-rij.is-open:not(.is-nu) .vl-b { background: #cfeaf1; }
 </style>
