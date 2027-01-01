@@ -178,7 +178,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 - Gebruikte artikelen van de AVG (Verordening (EU) 2016/679, sinds 25 mei 2018): art. 4 (persoonsgegeven), 6 (grondslagen), 7 en 8 (toestemming, kinderen), 9 (bijzondere categorieën), 12 (termijn), 15 tot 17, 20 en 21 (de rechten), 77 (klacht bij de toezichthouder). Verder de Uitvoeringswet AVG (art. 5) en autoriteitpersoonsgegevens.nl.
 - Bronnen (nagekeken op 26 december 2026):
   - Toestemming: vanaf 12 jaar zelf intrekken sinds 1 september 2026 ([Stb. 2026, 196](https://zoek.officielebekendmakingen.nl/stb-2026-196.odt), [NJB](https://www.njb.nl/wetgeving/staatsbladen/verzamelwet-gegevensbescherming/)).
-  - Termijn van een maand, twee maanden verlengen: [AVG art. 12 lid 3](https://gdpr.algolia.com/gdpr-article-12).
+  - Termijn van een maand, twee maanden verlengen: [AVG art. 12 lid 3](https://gdpr-text.com/nl/read/article-12).
   - Pasfoto en BSN afschermen: [Rijksoverheid](https://www.rijksoverheid.nl/vraag-en-antwoord/identiteitsfraude/ben-ik-verplicht-om-een-kopie-van-mijn-identiteitsbewijs-te-geven-aan-een-bedrijf).
   - Zeven jaar bewaren: [AWR art. 52 lid 4](https://wetten-overheid.nl/wet/BWBR0002320/artikel/52).
   - Boetes: [AVG art. 83 lid 5](https://gdpr-info.eu/art-83-gdpr/).
