@@ -10,7 +10,7 @@ const pagina = () => {
   const vraag = (url) => new Promise((klaar) => regel({ request: () => ({ url: () => url }), fulfill: (r) => klaar(r.status + ' ' + r.contentType + ' ' + r.body), abort: () => klaar('geblokkeerd') }))
   return {
     route: async (patroon, r) => { regel = r },
-    goto: async (url) => { inhoud = [url, await vraag(url), await vraag(new URL('/fonts/figtree-400.woff2', url).href), await vraag('https://elders.example/x'), await vraag(new URL('/weg.png', url).href)].join('\\n') },
+    goto: async (url) => { inhoud = [url, await vraag(url), await vraag(new URL('/fonts/gabarito-400-900.woff2', url).href), await vraag('https://elders.example/x'), await vraag(new URL('/weg.png', url).href)].join('\\n') },
     evaluate: async () => {}, close: async () => {},
     pdf: async (o) => writeFileSync(o.path, inhoud + o.footerTemplate),
   }
@@ -143,7 +143,7 @@ test('werkbladen: elke les krijgt een pdf van zijn eigen pagina, alleen opnieuw 
   assert.match(run.log, /pdf's: 6 te maken, 0 ongewijzigd/)
   const pdf = site.pagina('/les/B1.1/werkblad-B1.1.pdf')
   assert.ok(pdf.startsWith('https://informatica.cashil.dev/les/B1.1/werkblad/\n200 text/html; charset=utf-8 <!doctype html>'))
-  assert.match(pdf, /\n200 font\/woff2 figtree 400\ngeblokkeerd\n404 /)
+  assert.match(pdf, /\n200 font\/woff2 gabarito\ngeblokkeerd\n404 /)
   assert.match(pdf, /<span>B1\.1 Tellen &amp; zo · informatica\.cashil\.dev · CC BY-NC-SA 4\.0<\/span>/)
   assert.match(site.bouw('--zonder-dia').log, /pdf's: 0 te maken, 6 ongewijzigd/)
   site.zet(`${B11}/werkblad.md`, '# Werkblad\n\n## Opdracht 1\n\nAnders.\n')

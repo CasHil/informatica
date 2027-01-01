@@ -60,7 +60,7 @@ const rechts = 'def genoeg_spelers(aantal, minimum):\n    return aantal >= minim
   font-family: var(--f-mono);
   font-size: 16px;
   line-height: 1.45;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 10px 14px;
   margin: 0;
@@ -103,7 +103,7 @@ const rechts = 'def genoeg_spelers(aantal, minimum):\n    return aantal >= minim
   font-size: 20px;
   line-height: 1.3;
   background: var(--c-sage);
-  border-left: 8px solid var(--c-sunflower);
+  border-left: 8px solid var(--c-lijn);
   border-radius: var(--r-sm);
   padding: 8px 14px;
   opacity: 0;

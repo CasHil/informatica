@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * SQL stap voor stap: links de opdrachten die tot nu toe getypt zijn (de laatste is geel),
+ * SQL stap voor stap: links de opdrachten die tot nu toe getypt zijn (de laatste is blauw),
  * rechts de tabellen van de database zoals ze er na die opdracht uitzien, onder de code een
  * uitkomst of een foutmelding. Eén klik per stap. Het beeld hangt alleen af van het kliknummer:
  * klik 0 is stappen[0], enzovoort. Elke stap beschrijft de hele stand van de tabellen.
@@ -13,7 +13,7 @@
  * - `fout`: de foutmelding die de opdracht geeft (de opdracht telt dan niet mee in de tabellen).
  * - `uit`: { kolommen, rijen } het resultaat van een SELECT.
  * - `tabellen`: [{ naam, kolommen: [{ naam, type, sleutel? }], rijen, nieuw?, vers? }].
- *   `nieuw`: de tabel is net gemaakt (kop geel). `vers`: rijnummers (vanaf 0) die net zijn toegevoegd.
+ *   `nieuw`: de tabel is net gemaakt (kop blauw). `vers`: rijnummers (vanaf 0) die net zijn toegevoegd.
  * - `zeg`: een korte zin onder het beeld.
  * `een`: alles in één kolom (voor een brede uitkomst).
  * `uitkomsten`: onder elke opdracht staat of hij gelukt is (Gedaan.) of welke fout hij gaf.
@@ -99,7 +99,7 @@ const isGetal = (v: Cel) => typeof v === 'number'
 .slidev-layout table.ss-tab th { background: var(--c-cream); font-family: var(--f-mono); }
 .slidev-layout table.ss-tab th.is-sleutel { text-decoration: underline; text-underline-offset: 3px; }
 .slidev-layout table.ss-tab tr.ss-type th { font-weight: 400; font-size: 14px; color: var(--c-moss); }
-.slidev-layout table.ss-tab.is-nieuw th { background: var(--c-sunflower); }
+.slidev-layout table.ss-tab.is-nieuw th { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .slidev-layout table.ss-tab tr.is-vers td { background: var(--c-sunflower); font-weight: 700; }
 .slidev-layout table.ss-tab td.is-getal { text-align: right; }
 .slidev-layout table.ss-uit { margin-top: 10px; }

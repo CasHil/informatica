@@ -19,7 +19,7 @@
       "De daling: hoeveel graden de thee per stap van 5 minuten zakt. Dat is 6, 5, 5, 5 en 4. De daling wordt kleiner.",
       "Het verschil: hoeveel warmer de thee aan het begin van de stap is dan de kamer. Dat is 60, 54, 49, 44 en 39. Ook dat wordt kleiner.",
       "De daling gedeeld door het verschil: steeds ongeveer 0,10. Per stap verdwijnt dus ongeveer 10% van het verschil met de kamer.",
-      "De gele cirkels zijn wat de regel geeft vanaf 80 graden: 80, 74, 68,6, 63,7, 59,4 en 55,4. Ze liggen bijna op de metingen."
+      "De blauwe cirkels zijn wat de regel geeft vanaf 80 graden: 80, 74, 68,6, 63,7, 59,4 en 55,4. Ze liggen bijna op de metingen."
     ],
     "instellingen": {
       "factor": {
@@ -43,7 +43,7 @@
         "antwoord": "Steeds ongeveer 0,10 (0,10, 0,09, 0,10, 0,11 en 0,10). Per stap verdwijnt dus ongeveer 10% van het verschil met de kamer."
       },
       {
-        "vraag": "Ga naar de laatste stap. Hoe goed passen de gele cirkels bij de metingen?",
+        "vraag": "Ga naar de laatste stap. Hoe goed passen de blauwe cirkels bij de metingen?",
         "antwoord": "Heel goed: het model geeft 80, 74, 68,6, 63,7, 59,4 en 55,4, gemeten is 80, 74, 69, 64, 59 en 55. Het verschil is steeds minder dan een halve graad."
       },
       {
@@ -57,7 +57,7 @@
     "component": "ModelLijn",
     "slug": "de-juiste-factor-kiezen",
     "titel": "De juiste factor kiezen",
-    "intro": "Welke factor past bij deze thee? De punten zijn metingen, de gele lijn is het model. Kies een **factor**.",
+    "intro": "Welke factor past bij deze thee? De punten zijn metingen, de blauwe lijn is het model. Kies een **factor**.",
     "begrippen": [
       {
         "term": "Factor",

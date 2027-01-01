@@ -64,11 +64,11 @@ const telling = computed(() => (stap.value ? uitkomst[stap.value - 1].filter((u)
 .tt-sub { font-size: 16px; color: #555; margin: 6px 18px 0; }
 .tt-knoppen { display: flex; gap: 10px; margin: 18px 18px 14px; }
 .tt-knop { background: var(--c-forest); color: #fff; font-size: 18px; font-weight: 700; padding: 8px 14px; border-radius: 6px; }
-.tt-knop.is-stil { background: #E7E0CC; color: var(--c-ink); }
+.tt-knop.is-stil { background: #d3d9e4; color: var(--c-ink); }
 .tt-taak { font-size: 24px; margin: 0 0 12px; }
 .tt-taak b { color: var(--c-forest); margin-right: 8px; }
 .tt-testers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.tt-tester { background: #E7E0CC; border-radius: var(--r-sm); padding: 8px 12px; font-size: 18px; display: flex; flex-direction: column; }
+.tt-tester { background: #d3d9e4; border-radius: var(--r-sm); padding: 8px 12px; font-size: 18px; display: flex; flex-direction: column; }
 .tt-tester b { font-size: 20px; }
 .tt-tester em { font-style: normal; color: #444; }
 .tt-tester.is-ok { background: var(--c-sage); }

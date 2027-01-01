@@ -122,9 +122,9 @@ clicks: 12
 
 <!--
 ONTDEKKEN (0:10 tot 0:12). Het woord krijgt een naam: de toestand. Het hek onthoudt alleen zijn toestand.
-Eén klik per invoer van ronde 2. De gele cirkel is de toestand van nu; de strook onderaan is de invoer (bekend uit D1.3: wat er binnenkomt).
+Eén klik per invoer van ronde 2. De blauwe cirkel is de toestand van nu; de strook onderaan is de invoer (bekend uit D1.3: wat er binnenkomt).
 Ik doe de eerste vier klikken langzaam. Bij de rest laat ik de klas zeggen: "open, open, dicht ..."
-Voor elke klik zegt de klas de toestand (voorspellen). Ik zeg waar ze op moet letten: de gele cirkel en de strook met invoer (waarnemen). Na de laatste klik verklaart een leerling waarom de cirkel soms op dezelfde plek blijft (verklaren).
+Voor elke klik zegt de klas de toestand (voorspellen). Ik zeg waar ze op moet letten: de blauwe cirkel en de strook met invoer (waarnemen). Na de laatste klik verklaart een leerling waarom de cirkel soms op dezelfde plek blijft (verklaren).
 Bij de laatste klik zeg ik: "Dicht. Dat stond ook op jullie bordje." Het plaatje leren tekenen doen we volgende les; nu is het alleen een lampje voor de toestand.
 -->
 
@@ -412,5 +412,5 @@ layout: end
 Volgende les: automaten tekenen en lezen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 6 en 11 leren jullie dan zelf tekenen en lezen.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B3.2. Het plaatje met de blauwe cirkel op slide 6 en 11 leren jullie dan zelf tekenen en lezen.
 -->

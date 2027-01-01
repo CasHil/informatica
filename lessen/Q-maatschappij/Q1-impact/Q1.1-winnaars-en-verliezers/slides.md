@@ -147,7 +147,7 @@ clicks: 3
 .wl { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .wl-kop, .wl-rij { display: grid; grid-template-columns: 330px 220px 1fr; gap: 14px; align-items: center; }
 .wl-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.wl-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.wl-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
 .wl-rij b { color: var(--c-forest); }
 .wl-hoog { background: var(--c-sunflower); }
 .wl-hoog b { color: var(--c-ink); }
@@ -156,7 +156,7 @@ clicks: 3
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: bij een effect hoort een groep, en een groep kan winnen of verliezen zonder de techniek te gebruiken. Eerst vraag ik: "Welke groepen zie je in de wijk?" Ik neem drie of vier antwoorden aan voordat ik klik.
 Bij elke klik vult de klas die groep in bij opdracht 1c.
-Klik 1: bestuurders met de app (30 naar 18). Klik 2: bestuurders zonder de app (30 naar 18 bij zes apps; bij één app 28). Klik 3: de bewoners, de gele rij. Zij verliezen rust en veiligheid.
+Klik 1: bestuurders met de app (30 naar 18). Klik 2: bestuurders zonder de app (30 naar 18 bij zes apps; bij één app 28). Klik 3: de bewoners, de blauwe rij. Zij verliezen rust en veiligheid.
 Ik zeg: "Winnaar" en "verliezer" zijn hier korte woorden voor "wint iets" en "levert iets in". Een groep kan van allebei iets hebben. Niet iedereen past in één woord.
 Wat er niet bij komt: wie de verliezers moet helpen of vergoeden.
 -->
@@ -201,7 +201,7 @@ clicks: 3
 .bn-kol h3 { font-size: 28px; color: var(--c-forest); margin: 0 0 4px; }
 .bn-kol p { font-size: 22px; margin: 0; color: var(--c-moss); }
 .bn-vb { display: flex; flex-direction: column; gap: 10px; }
-.bn-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
+.bn-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
 .bn-rij b { color: var(--c-forest); }
 .bn-slecht { background: var(--c-sunflower); }
 .bn-slecht b { color: var(--c-ink); }
@@ -246,7 +246,7 @@ clicks: 3
 
 <style>
 .kt { display: flex; flex-direction: column; gap: 34px; margin-top: 22px; }
-.kt-s { position: relative; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
+.kt-s { position: relative; background: var(--c-track); border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
 .kt-s + .kt-s { margin-left: 0; }
 .kt-s:not(:last-child)::after { content: 'dus ↓'; position: absolute; left: 24px; bottom: -30px; font-size: 22px; font-weight: 900; color: var(--c-moss); }
 .kt-hoog { background: var(--c-sunflower); }
@@ -255,7 +255,7 @@ clicks: 3
 <!--
 UITLEG stap 3 (0:20 tot 0:23). Eén nieuw idee: een effect verklaar je door de keten terug te volgen: oorzaak, effect, vervolgeffect. Elke pijl is een "dus".
 Eerst vraag ik: "Bewoners vinden de straat onveilig. Hoe kwam dat?" De klas noemt de schakels zelf voordat ik klik.
-Klik 1 (oorzaak), klik 2 (effect), klik 3 (vervolgeffect, geel): schakel voor schakel, steeds met "dus". Dat zijn de drie schakels van doel 3. Heb ik tijd over, dan vraag ik: "En dan? Wat zou de gemeente doen?" Een vierde schakel (gemeente sluit de straat in de spits) is dan een nieuw vervolgeffect, maar het staat niet op de slide.
+Klik 1 (oorzaak), klik 2 (effect), klik 3 (vervolgeffect, blauw): schakel voor schakel, steeds met "dus". Dat zijn de drie schakels van doel 3. Heb ik tijd over, dan vraag ik: "En dan? Wat zou de gemeente doen?" Een vierde schakel (gemeente sluit de straat in de spits) is dan een nieuw vervolgeffect, maar het staat niet op de slide.
 Ik zeg: "Verklaren is terugkijken: je volgt de pijlen naar achteren. Voorspellen is vooruitkijken: je volgt de pijlen naar voren. Vooruitkijken doen we later in dit thema, vandaag volgen we een keten die al gebeurd is."
 Wat er niet bij komt: kansen en zekerheid bij het voorspellen.
 -->
@@ -293,7 +293,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: var(--c-track); border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
 .vd-rij b { color: var(--c-forest); }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 .vd-zeker b { color: var(--c-ink); }

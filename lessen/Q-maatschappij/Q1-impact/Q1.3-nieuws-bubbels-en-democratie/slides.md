@@ -87,9 +87,9 @@ clicks: 8
 
 <!--
 ONTDEKKEN (0:06 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde. Werkblad opdracht 1b: de tabel invullen.
-Klik 0: één geel punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
+Klik 0: één blauw punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
 Ik zeg waarop de klas let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
-Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag beide.
+Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met blauwe rand zag beide.
 In het model zagen de 28 mensen die beide berichten zagen, de correctie gemiddeld ongeveer drie rondes na het bericht.
 Ik zeg: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte groep gebeurt (kan en vinden uit F2.1). Of in het echt onjuist nieuws verder reist dan juist nieuws, is onderzocht: één bekende studie (2018) vond van wel, op Twitter in 2006–2017. Bron: Vosoughi, Roy en Aral, The spread of true and false news online, Science 359(6380), 2018.
 -->
@@ -139,7 +139,7 @@ clicks: 2
 
 <style>
 .rd { display: flex; flex-direction: column; gap: 14px; margin-top: 14px; }
-.rd-rij { display: grid; grid-template-columns: 300px 1fr; gap: 18px; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.25; }
+.rd-rij { display: grid; grid-template-columns: 300px 1fr; gap: 18px; align-items: center; background: var(--c-track); border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.25; }
 .rd-rij b { color: var(--c-forest); font-size: 28px; }
 </style>
 
@@ -189,7 +189,7 @@ Een schakel is een stap in de reis van nieuws.
 .sk { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .sk-kop, .sk-rij { display: grid; grid-template-columns: 190px 1fr 1fr; gap: 14px; align-items: center; }
 .sk-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.sk-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
+.sk-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
 .sk-rij b { color: var(--c-forest); font-size: 26px; }
 </style>
 
@@ -235,7 +235,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
-.vd-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 18px; font-size: 23px; line-height: 1.25; }
+.vd-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 12px 18px; font-size: 23px; line-height: 1.25; }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 </style>
 
@@ -267,7 +267,7 @@ clicks: 3
 .mt { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .mt-kop, .mt-rij { display: grid; grid-template-columns: 290px 1fr 1fr; gap: 14px; align-items: center; }
 .mt-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.mt-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
+.mt-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
 .mt-rij b { color: var(--c-forest); }
 </style>
 

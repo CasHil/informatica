@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "tikken-tellen",
     "titel": "Tikken tellen",
-    "intro": "Hoeveel tikken heeft iemand nodig die de app niet kent? De maker van Fietsklaar doet het in 3. Voorspel, klik op **Start** en daarna op **Volgende**: geel is extra.",
+    "intro": "Hoeveel tikken heeft iemand nodig die de app niet kent? De maker van Fietsklaar doet het in 3. Voorspel, klik op **Start** en daarna op **Volgende**: blauw is extra.",
     "begrippen": [
       {
         "term": "Extra tik",
@@ -20,7 +20,7 @@
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel tikken heeft een tester nodig die het nooit zag? Klik dan door tot het eind.",
-        "antwoord": "Zes tikken, van wie drie nodig zijn. De drie extra tikken zijn gele cirkels."
+        "antwoord": "Zes tikken, van wie drie nodig zijn. De drie extra tikken zijn blauwe cirkels."
       },
       {
         "vraag": "Op welke schermen zitten de extra tikken?",

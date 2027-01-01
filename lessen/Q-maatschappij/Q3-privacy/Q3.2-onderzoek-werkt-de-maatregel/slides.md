@@ -99,7 +99,7 @@ clicks: 3
 
 <style>
 .dr { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.dr-rij { display: grid; grid-template-columns: 190px 1fr; gap: 6px 22px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
+.dr-rij { display: grid; grid-template-columns: 190px 1fr; gap: 6px 22px; background: var(--c-track); border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
 .dr-rij b { font-size: 30px; color: var(--c-forest); grid-row: span 2; }
 .dr-rij span { font-size: 21px; color: var(--c-moss); font-weight: 700; }
 .dr-rij i { font-size: 26px; font-style: normal; line-height: 1.2; }
@@ -142,9 +142,9 @@ Vervolgvraag: "Waarmee zou je vergelijken?" (mensen zonder de app, of dezelfde m
 <!--
 UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Nieuw idee: toeval testen door te schudden.
 Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die [aantal D samen] D's gewoon mensen die D schreven, ongeacht hun kaartje. Ik schud alle kaartjes opnieuw en verdeel ze willekeurig over A en B. Hoe groot is het verschil dan?"
-Dit heet de schudtest. De klas let op de gele balken, de beurten met een even groot verschil. Een leerling verklaart wat veel of weinig gele balken betekent.
+Dit heet de schudtest. De klas let op de blauwe balken, de beurten met een even groot verschil. Een leerling verklaart wat veel of weinig blauwe balken betekent.
 Knop "Schud 1 keer": de vakjes veranderen (gevuld is D). "Dit verschil was ... Ik schud nog een keer."
-Knop "10 keer", dan "100 keer". Het staafdiagram laat zien hoe vaak welk verschil voorkomt. De gele balken zijn "even groot of groter dan ons verschil".
+Knop "10 keer", dan "100 keer". Het staafdiagram laat zien hoe vaak welk verschil voorkomt. De blauwe balken zijn "even groot of groter dan ons verschil".
 "Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" Dan de conclusie, die eerst de klas zegt: alleen bij "zelden" komt dit verschil waarschijnlijk niet door toeval. Iedereen vult werkblad opdracht 1c in.
 Wat de getallen betekenen: ik noem geen p-waarde. De klas ziet gewoon "hoe vaak". Heeft de klas O2.4 gehad, dan zeg ik: "Dit is de schudtest van O2.4: het deel van de rondes met een even groot verschil is de toevalskans." Anders gebruik ik dat woord niet.
 Achtergrond voor mezelf: dit is een permutatietest. Bron: SciPy-documentatie, scipy.stats.permutation_test.
@@ -165,7 +165,7 @@ Elke groep heeft 12 kaartjes. Schrijf de letter op je wisbordje.
 CONTROLE 2 (0:23 tot 0:25), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed is C: 11 tegen 3 is een verschil van 67 procentpunten; bij schudden komt zo'n verschil in ongeveer 0,3% van de keren voor (python3). Het verschil bij B (25 procentpunten) komt bij 12 tegen 12 in ongeveer 40% van de schudbeurten voor, dus dat kan heel goed toeval zijn. A en D zijn nog kleiner.
 Wie A, B of D kiest, kijkt naar "er is een verschil" in plaats van naar hoe groot het is vergeleken met wat toeval doet. Ik vraag: "Welk verschil is het grootst? Zou je het ook zien als niets uitmaakt?"
-Heeft minder dan 80% het goed, dan zet ik op de schud-slide beide groepen op 12, typ ik 9 en 6, schud ik 100 keer en tel ik de gele balken.
+Heeft minder dan 80% het goed, dan zet ik op de schud-slide beide groepen op 12, typ ik 9 en 6, schud ik 100 keer en tel ik de blauwe balken.
 -->
 
 ---
@@ -232,7 +232,7 @@ clicks: 3
 
 <style>
 .kg-lijst { display: flex; gap: 10px; margin-top: 4px; }
-.kg-lijst span { display: flex; flex-direction: column; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 16px; font-size: 24px; line-height: 1.2; }
+.kg-lijst span { display: flex; flex-direction: column; align-items: center; background: var(--c-track); border-radius: var(--r-sm); padding: 6px 16px; font-size: 24px; line-height: 1.2; }
 .kg-lijst b { color: var(--c-forest); }
 .kg :deep(.vs-code) { font-size: 26px; }
 .kg :deep(.vs) { margin-top: 14px; gap: 10px; }
@@ -261,7 +261,7 @@ clicks: 3
 
 <style>
 .co { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.co-rij { display: grid; grid-template-columns: 200px 1fr; gap: 22px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.co-rij { display: grid; grid-template-columns: 200px 1fr; gap: 22px; background: var(--c-track); border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
 .co-rij b { font-size: 30px; color: var(--c-forest); }
 .co-rij span { font-size: 26px; line-height: 1.2; }
 </style>
@@ -306,7 +306,7 @@ Een school zet de tweede stap bij het inloggen (een extra code naast je wachtwoo
 
 <style>
 .bi { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
-.bi-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
+.bi-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: var(--c-track); border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
 .bi-rij b { font-size: 26px; color: var(--c-forest); }
 .bi-nu { background: var(--c-sunflower); color: var(--c-ink); }
 </style>

@@ -313,7 +313,7 @@ function pagina({ titel, inhoud, klasse = '', beschrijving = '', kopExtra = '' }
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(titel)}</title>
-${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : ''}<link rel="preload" href="/fonts/gabarito-400-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v=${CSS_VERSIE}">
 <script>${TABS}</script>
 ${kopExtra}</head>
@@ -488,7 +488,8 @@ ${bestanden}`]
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
 <p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
-${lead}<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+${lead}
 ${vis.length ? `<div class="zelf"><p>Zelf proberen</p><ul>${vis.map((v) => `<li><a href="${visPad(v)}">${esc(v.titel)}</a></li>`).join('')}</ul></div>` : ''}
 </section>
 <nav class="tabs" aria-label="Onderdelen van de les" style="--count:${delen.length};--at:${hier}"><div class="tabs-rij">${tabs}</div><div class="pil" aria-hidden="true"><div class="pil-labels">${labels}</div></div></nav>
@@ -586,10 +587,16 @@ function zoekRegel(c) {
   return [c, i.titel, `${c} ${i.titel} ${i.unit.naam} ${i.domein.naam} ${vasteTermen(c)} ${vis}`.replace(/\s+/g, ' '), i.niveau.startsWith('hv') ? '' : niveauTekst(i.niveau.split(' ')[0])]
 }
 
+const vakjesRij = ([van, tot], rij) => Array.from({ length: 16 }, (_, i) => `<rect x="${i * 24}" y="${rij * 48}" width="20" height="40" rx="2"${i >= van && i < tot ? ' class="over"' : ''}/>`).join('')
+const HALVERING = `<svg class="halveer" viewBox="-1 -1 382 234" role="img" aria-label="Zoeken door te halveren: van zestien vakjes blijven er acht over, dan vier, twee en één.">${[[0, 16], [8, 16], [8, 12], [10, 12], [10, 11]].map(vakjesRij).join('')}</svg>`
+
 function voorpagina() {
-  const inhoud = `<section class="paneel held">
-<div class="held-tekst">
+  const inhoud = `<section class="paneel opening">
+${HALVERING}
 <h1>${esc(config.held.titel)}</h1>
+</section>
+<section class="held">
+<div class="held-tekst">
 <p class="lead">${volgorde.length} lessen van 50 minuten voor havo en vwo, elk met dia's, een lesplan, een werkblad${config.antwoorden ? ' en de antwoorden' : ''}. ${esc(config.held.lead)}</p>
 <form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><span class="zoek-veld"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="les-zoek" type="search" placeholder="Onderwerp of code" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></span></form>
 </div>
@@ -673,22 +680,18 @@ function nietGevondenPagina() {
 
 // ---------- fonts, CSS and headers ----------
 
-// The site uses cashil.dev's type (Bricolage Grotesque for headings, Figtree for text).
 // Decks and visualisations use the same type through addon/styles/merk.css. The slidev-brand
 // theme still bundles Museo Sans Rounded, which may not be shared: its files are swapped for the
 // free Nunito (OFL, unused by the lessons), and the build fails if a Museo file slips through.
 const SITE_FONTS = [
-  ['Bricolage Grotesque', 800, '@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2'],
-  ['Figtree', 400, '@fontsource/figtree/files/figtree-latin-400-normal.woff2'],
-  ['Figtree', 600, '@fontsource/figtree/files/figtree-latin-600-normal.woff2'],
-  ['Figtree', 700, '@fontsource/figtree/files/figtree-latin-700-normal.woff2'],
+  ['Gabarito', '400 900', '@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2'],
 ]
 const diaFont = { familie: 'Nunito', bestand: (g) => require.resolve(`@fontsource/nunito/files/nunito-latin-${g}-normal.woff2`) }
 
 function stijl() {
   mkdirSync(join(uit, 'fonts'), { recursive: true })
   const faces = SITE_FONTS.map(([familie, g, mod]) => {
-    const naam = `${anker(familie)}-${g}.woff2`
+    const naam = `${anker(`${familie} ${g}`)}.woff2`
     copyFileSync(require.resolve(mod), join(uit, 'fonts', naam))
     return `@font-face{font-family:"${familie}";font-weight:${g};font-display:swap;src:url(/fonts/${naam}) format("woff2")}`
   })
@@ -822,7 +825,7 @@ function bedienUitMap(route) {
   return route.fulfill({ status: 200, contentType: SOORTEN[extname(pad)] ?? 'application/octet-stream', body: readFileSync(pad) })
 }
 
-const pdfVoet = (code) => `<div style="font: 8px Figtree, sans-serif; color: #5F5D84; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
+const pdfVoet = (code) => `<div style="font: 8px Gabarito, sans-serif; color: #55617c; width: 100%; padding: 0 14mm; display: flex; justify-content: space-between;"><span>${esc(code)} ${esc(info.get(code).titel)} · ${esc(config.domein.replace(/^https?:\/\//, ''))} · ${esc(lic.naam)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
 
 async function printWerkblad(page, basis, code) {
   await page.goto(`${basis}/les/${code}/werkblad/`, { waitUntil: 'networkidle' })

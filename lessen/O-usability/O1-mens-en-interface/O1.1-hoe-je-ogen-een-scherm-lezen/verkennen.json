@@ -16,16 +16,16 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kies **Kleur** en **Weinig**. Zoek het gele rondje. Klik daarna op **Veel** en zoek opnieuw.",
-        "antwoord": "In beide borden zie je het gele rondje meteen, ook tussen 72 donkerblauwe rondjes. Alleen het doel is geel, en dat kenmerk verschilt van de rest."
+        "vraag": "Kies **Kleur** en **Weinig**. Zoek het blauwe rondje. Klik daarna op **Veel** en zoek opnieuw.",
+        "antwoord": "In beide borden zie je het blauwe rondje meteen, ook tussen 72 zwarte rondjes. Alleen het doel is blauw, en dat kenmerk verschilt van de rest."
       },
       {
-        "vraag": "Kies **Vorm**. Is het vierkant net zo snel te vinden als het gele rondje?",
+        "vraag": "Kies **Vorm**. Is het vierkant net zo snel te vinden als het blauwe rondje?",
         "antwoord": "Ja. Het vierkant is het enige vierkant tussen de rondjes, dus ook een afwijkende vorm valt op."
       },
       {
-        "vraag": "Kies **Kleur en vorm** en **Veel**. Zoek het gele rondje. Wat is nu anders?",
-        "antwoord": "Nu moet je zoeken. Er zijn ook gele vierkanten en donkerblauwe rondjes, dus geel alleen is niet genoeg en rond ook niet."
+        "vraag": "Kies **Kleur en vorm** en **Veel**. Zoek het blauwe rondje. Wat is nu anders?",
+        "antwoord": "Nu moet je zoeken. Er zijn ook blauwe vierkanten en zwarte rondjes, dus blauw alleen is niet genoeg en rond ook niet."
       },
       {
         "vraag": "Blijf bij **Kleur en vorm** en kies **Weinig**. Gaat zoeken nu sneller?",
@@ -75,7 +75,7 @@
     "opdrachten": [
       {
         "vraag": "Voorspel waar je het eerst kijkt. Klik daarna op **Start**.",
-        "antwoord": "Stip 1 staat op de knop. Geel komt verder nergens op de pagina voor, dus de knop valt op."
+        "antwoord": "Stip 1 staat op de knop. Blauw komt verder nergens op de pagina voor, dus de knop valt op."
       },
       {
         "vraag": "Stip 2 is de titel en stip 3 de prijs. Wat bepaalt deze volgorde?",
@@ -114,7 +114,7 @@
       },
       {
         "vraag": "Stap 3: de afstanden zijn weer gelijk. Wat maakt nu toch de groepen?",
-        "antwoord": "De kleur: om en om is een kolom geel. Dat is gelijkheid."
+        "antwoord": "De kleur: om en om is een kolom blauw. Dat is gelijkheid."
       }
     ],
     "kern": "Je brein groepeert wat dicht bij elkaar staat (nabijheid) en wat op elkaar lijkt (gelijkheid). Een ontwerper stuurt dat met afstand en kleur."
@@ -153,12 +153,12 @@
     ],
     "onderschriften": [
       "Alles is even groot, even grijs en even ver uit elkaar. Je weet niet wat je eerst moet lezen en waar je moet klikken.",
-      "De titel is groot en dik, met de prijs er vlak onder. De knop is groot en geel, het kleine lettertje onderaan klein en grijs. Er is niets bijgekomen: alleen kleur, grootte en afstand zijn anders."
+      "De titel is groot en dik, met de prijs er vlak onder. De knop is groot en blauw, het kleine lettertje onderaan klein en grijs. Er is niets bijgekomen: alleen kleur, grootte en afstand zijn anders."
     ],
     "opdrachten": [
       {
         "vraag": "Schrijf op wat je zou veranderen. Klik daarna op **Start**. Welke veranderingen zie je?",
-        "antwoord": "De knop is groot en geel, de titel groter en dikgedrukt, en de prijs staat dicht bij de titel. Het lettertje onderaan is klein en grijs, want het is minder belangrijk."
+        "antwoord": "De knop is groot en blauw, de titel groter en dikgedrukt, en de prijs staat dicht bij de titel. Het lettertje onderaan is klein en grijs, want het is minder belangrijk."
       },
       {
         "vraag": "Zijn er elementen bijgekomen of weggegaan in de verbeterde pagina?",

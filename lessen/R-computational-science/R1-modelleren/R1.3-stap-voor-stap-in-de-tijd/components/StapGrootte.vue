@@ -90,7 +90,7 @@ const stapTekst = computed(() => (n.value ? fmt(dt.value) : '?'))
 .sg-grafiek { width: 100%; height: auto; overflow: visible; }
 .sg-raster { stroke: var(--c-sage); stroke-width: 1; }
 .sg-as { font-size: 16px; fill: var(--c-moss); font-family: var(--f-sans); }
-.sg-echt { fill: none; stroke: var(--c-sunflower); stroke-width: 6; stroke-linecap: round; }
+.sg-echt { fill: none; stroke: var(--c-lijn); stroke-width: 6; stroke-linecap: round; }
 .sg-lijn { fill: none; stroke: var(--c-forest); stroke-width: 3; stroke-linejoin: round; }
 .sg-punt { fill: var(--c-forest); }
 @container dia (max-width: 700px) {

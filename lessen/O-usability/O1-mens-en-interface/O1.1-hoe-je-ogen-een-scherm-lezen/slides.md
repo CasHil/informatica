@@ -105,7 +105,7 @@ clicks: 1
 
 # Welke zoektaak blijft snel, ook met honderd elementen?
 
-<Keuze :opties="['Geel rondje tussen gele vierkanten en donkerblauwe rondjes', 'De letter p tussen veel letters q', 'Eén geel rondje tussen donkerblauwe rondjes', 'Rood vierkant tussen rode rondjes en blauwe vierkanten']" :goed="2" />
+<Keuze :opties="['Blauw rondje tussen blauwe vierkanten en zwarte rondjes', 'De letter p tussen veel letters q', 'Eén blauw rondje tussen zwarte rondjes', 'Rood vierkant tussen rode rondjes en blauwe vierkanten']" :goed="2" />
 
 <!--
 UITLEG stap 1 (0:13 tot 0:17). CONTROLE 2 (doel 2). Eén nieuw idee: één kenmerk valt op, een combinatie niet.
@@ -240,7 +240,7 @@ clicks: 6
 <!--
 VOORDOEN, hardop denken (0:30 tot 0:34). Bij elke klik hoort één stap. Het is een voorspelling uit het model, geen meting met een oogvolger. Dat zeg ik er ook bij.
 Vóór klik 1: "Wat valt het eerst op?" Ik laat de klas even kort stemmen met handen. De klas let op welk kenmerk de blik trekt. Na klik 1 verklaart een leerling (naamstokje) waarom de blik daar begint.
-Klik 1: "Eerst zoek ik: wat heeft een kenmerk dat de rest niet heeft? De knop is de enige gele vlek. Dat valt op, dus mijn eerste fixatie is daar."
+Klik 1: "Eerst zoek ik: wat heeft een kenmerk dat de rest niet heeft? De knop is de enige blauwe vlek. Dat valt op, dus mijn eerste fixatie is daar."
 Klik 2: "Dan het grootste: de titel. Grootte valt op."
 Klik 3: "Wat staat dicht bij de titel? De prijs. Nabijheid: hij hoort bij de titel, dus ik lees hem mee."
 Klik 4: "Dan het grote vlak links: de foto. Veel oppervlak, dus mijn oog gaat er langs."
@@ -259,7 +259,7 @@ clicks: 1
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:34 tot 0:37). Wij doen: de pagina is "slecht": alles even groot, even grijs en even ver uit elkaar.
-Schrijf in tweetallen op het wisbordje drie veranderingen, bijvoorbeeld "knop geel en groot", "titel groter", "prijs bij de titel". Loopt een tweetal vast, dan help ik met een vraag ("Wat moet de bezoeker als eerste zien?"). Op mijn teken tegelijk omhoog.
+Schrijf in tweetallen op het wisbordje drie veranderingen, bijvoorbeeld "knop blauw en groot", "titel groter", "prijs bij de titel". Loopt een tweetal vast, dan help ik met een vraag ("Wat moet de bezoeker als eerste zien?"). Op mijn teken tegelijk omhoog.
 De klas zag de goede pagina net op slide 15. Daarom telt vooral het waarom: welk kenmerk of welke afstand.
 Ik loop langs en kies twee bordjes die ik laat zien. Dan klik: de verbeterde pagina, met dezelfde elementen.
 Let op: goed als er een verandering in kleur of grootte bij zit én een verandering in afstand.

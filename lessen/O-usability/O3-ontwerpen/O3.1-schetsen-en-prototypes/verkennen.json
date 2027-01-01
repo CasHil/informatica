@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "een-prototype-met-schermen",
     "titel": "Een prototype met schermen",
-    "intro": "Wat zie je nadat je op Verleng tikt? Dit is de app Leenbox, en de gele rand wijst de knop aan. Klik op **Start** en daarna op **Volgende**.",
+    "intro": "Wat zie je nadat je op Verleng tikt? Dit is de app Leenbox, en de blauwe rand wijst de knop aan. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Prototype",
@@ -16,7 +16,7 @@
       }
     ],
     "onderschriften": [
-      "Scherm 1 is Mijn leningen, met een lijst en bij elk ding een knop Verleng. De gele knop is die van de oplader. Wat moet de gebruiker tikken, en wat gebeurt er dan?",
+      "Scherm 1 is Mijn leningen, met een lijst en bij elk ding een knop Verleng. De blauwe knop is die van de oplader. Wat moet de gebruiker tikken, en wat gebeurt er dan?",
       "Scherm 2: de gebruiker tikte Verleng en ziet de nieuwe datum, met de knoppen Bevestig en Annuleer. De pijl tussen de schermen laat zien welke tik hierheen leidt.",
       "Scherm 3: de gebruiker tikte Bevestig en ziet dat het gelukt is. Elke pijl is één tik van de gebruiker.",
       "Elke knop heeft een pijl nodig, ook Annuleer: die gaat terug naar scherm 1. Anders weet een tester niet wat er gebeurt als hij die knop tikt."
@@ -24,7 +24,7 @@
     "opdrachten": [
       {
         "vraag": "Kijk naar scherm 1. Wat moet de gebruiker tikken? Wat denk je dat er daarna moet gebeuren?",
-        "antwoord": "Verleng (geel omrand). Daarna moet er een scherm komen waar je de nieuwe datum ziet en bevestigt."
+        "antwoord": "Verleng (blauw omrand). Daarna moet er een scherm komen waar je de nieuwe datum ziet en bevestigt."
       },
       {
         "vraag": "Klik op **Volgende** tot scherm 3. Welke tik brengt je van scherm 2 naar scherm 3?",

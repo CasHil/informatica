@@ -53,7 +53,7 @@ const tekst = computed(() => [
 .kp-naam { margin: 0 0 8px; font-size: 22px; font-weight: 700; color: var(--c-forest); }
 .kp-methode { margin: 0 0 8px; padding: 10px 14px; font-family: var(--f-mono); font-size: 22px; background: var(--c-sage); border-radius: var(--r-sm); color: var(--c-ink); transition: background-color 0.3s ease, box-shadow 0.3s ease; }
 .kp-methode.is-anders { background: var(--c-sunflower); font-weight: 700; }
-.kp-methode.is-let { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.kp-methode.is-let { box-shadow: 0 0 0 4px var(--c-lijn); }
 .kp-methode.is-erft { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); color: var(--c-moss); font-family: var(--f-sans); font-size: 18px; }
 .kp-tekst { margin: 14px 0 0; font-size: 26px; font-weight: 700; color: var(--c-forest); }
 @container dia (max-width: 700px) {

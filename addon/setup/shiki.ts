@@ -1,14 +1,7 @@
-/**
- * Code colours for the lesson decks: vitesse-light in the colours of informatica.cashil.dev (its
- * greens become indigo, violet and blue, see MERK), with every token colour darkened until it
- * reaches WCAG AA contrast (4.5:1, with a little margin) on the code background #F3EDDD from
- * ../styles/les.css. Hues stay the same; only lightness goes down. Transparent token colours
- * (vitesse uses a few) become solid first.
- */
 import { defineShikiSetup } from '@slidev/types'
 import vitesseLight from '@shikijs/themes/vitesse-light'
 
-const ACHTERGROND = '#F3EDDD'
+const ACHTERGROND = '#eef3fa'
 const MINIMUM = 4.6
 
 const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))
@@ -27,15 +20,12 @@ export function leesbaar(kleur: string): string {
   return hex(c)
 }
 
-// vitesse colour -> brand colour. Keywords violet-indigo, functions and types blue, numbers purple,
-// names and plain text indigo, built-ins (print, len) amber; strings and constants keep their warm
-// vitesse tones. Diff colours (markup.inserted) stay green on purpose.
 const MERK: Record<string, string> = {
-  '#1e754f': '#4b3fb8', '#1c6b48': '#4b3fb8',
-  '#59873a': '#2f5fa8', '#2e8f82': '#2f5fa8',
+  '#1e754f': '#1d5f9e', '#1c6b48': '#1d5f9e',
+  '#59873a': '#3b5a7d', '#2e8f82': '#3b5a7d',
   '#2f798a': '#8a3fa0',
-  '#393a34': '#1f1d52', '#b07d48': '#383664',
-  '#998418': '#8a6200', '#a0ada0': '#6e6b91',
+  '#393a34': '#0a1d47', '#b07d48': '#1f3056',
+  '#998418': '#8a6200', '#a0ada0': '#55617c',
 }
 const merk = (k: string) => MERK[k.slice(0, 7).toLowerCase()] ?? k
 

@@ -63,7 +63,7 @@ ONTDEKKEN (0:06 tot 0:11). Eén klik per kolom. Bij elke klik stel ik eerst een 
 Bij klik 1: de daling per stap. 6, 5, 5, 5, 4. Ik vraag: "Wordt de daling groter of kleiner? Waarom zou dat zijn?" Een warmer kopje geeft meer warmte af.
 Bij klik 2: het verschil met de kamer, begin van de stap min 20. 60, 54, 49, 44, 39. Ik vraag: "Welke twee kolommen lijken op elkaar?" Daling en verschil gaan allebei omlaag.
 Bij klik 3: daling gedeeld door verschil. 0,10, 0,09, 0,10, 0,11, 0,10. Ik vraag: "Wat valt je op?" Steeds ongeveer 0,1. Metingen zijn afgerond op hele graden, dus 0,09 en 0,11 horen erbij.
-Bij klik 4: de gele cirkels zijn wat je krijgt als je steeds 10% van het verschil laat afgaan. De punten vallen er bijna op.
+Bij klik 4: de blauwe cirkels zijn wat je krijgt als je steeds 10% van het verschil laat afgaan. De punten vallen er bijna op.
 De klas let hierop: welke twee kolommen op elkaar lijken. Na klik 3 verklaart een leerling waarom het steeds ongeveer 0,1 is.
 Hint voor wie vastloopt: eerst de daling, dan "waar zou die van afhangen?", dan delen.
 -->
@@ -172,8 +172,8 @@ Daarna op slide 11 zien we het effect.
 
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Ik bedien deze slide in het venster dat de klas ziet. Eerst voorspelt de klas, dan klik ik.
-De punten zijn dertien metingen tot 60 minuten, de gele lijn is het model. Ik begin op 0,1: de lijn gaat vrijwel door alle punten. Na 60 minuten 37 graden, gemeten ook 37.
-De klas let hierop: of de gele lijn door de punten gaat. Een leerling verklaart waarom de lijn bij 0,2 te snel zakt.
+De punten zijn dertien metingen tot 60 minuten, de blauwe lijn is het model. Ik begin op 0,1: de lijn gaat vrijwel door alle punten. Na 60 minuten 37 graden, gemeten ook 37.
+De klas let hierop: of de blauwe lijn door de punten gaat. Een leerling verklaart waarom de lijn bij 0,2 te snel zakt.
 Ik klik op 0,2: de dunne mok. De lijn zakt veel te snel (24 graden na een uur). Dan klik ik op 0,05: de lijn zakt te langzaam (52 graden).
 Ik vraag: "Welke factor past?" 0,1. Bij 35 minuten is de meting 48 en het model 49: of dat goed genoeg is, onderzoeken we later in dit thema, niet vandaag.
 Dan ga ik terug naar slide 3 en vraag ik: "Wie had 52 voorspeld?" De meting bij 30 minuten is 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.

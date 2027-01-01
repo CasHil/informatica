@@ -15,9 +15,9 @@
  *   staat standaard boven de toestand; zet `lus: 'onder'` voor eronder. Boven of onder
  *   een lus is ongeveer 90 pixels ruimte nodig.
  * - `huidig`: de toestand waar de automaat nu is (donker). `stijl` kleurt die toestand:
- *   'goed' (geaccepteerd, zonnebloem) of 'af' (afgewezen, inkt).
+ *   'goed' (geaccepteerd, blauw) of 'af' (afgewezen, inkt).
  * - `actief`: nummers (vanaf 0) van overgangen die oplichten.
- * - `markeer`: namen van toestanden die oplichten (zonnebloem).
+ * - `markeer`: namen van toestanden die oplichten (blauw).
  * - `beginBoven`: de pijl naar de begintoestand komt van boven in plaats van van links.
  * Het beeld hangt alleen af van de props, dus het werkt bij vooruit, terug en springen.
  */
@@ -148,7 +148,7 @@ function klasse(t: Toestand) {
 <style>
 .at { display: block; max-width: 100%; height: auto; overflow: visible; }
 .at-pijl { fill: none; stroke: var(--c-moss); stroke-width: 3; }
-.at-gloed { fill: none; stroke: var(--c-sunflower); stroke-width: 11; stroke-linecap: round; opacity: 0.85; }
+.at-gloed { fill: none; stroke: var(--c-lijn); stroke-width: 11; stroke-linecap: round; opacity: 0.85; }
 .at g.is-actief > .at-pijl { stroke: var(--c-forest); stroke-width: 4; }
 .at-kop { fill: var(--c-moss); }
 .at-kop.is-actief { fill: var(--c-forest); }

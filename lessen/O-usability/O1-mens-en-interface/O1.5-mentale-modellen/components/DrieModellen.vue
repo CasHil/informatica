@@ -58,16 +58,16 @@ const mentaalTekst = computed(() => (stap.value >= 4 ? props.mentaal2 : props.me
 .dm { margin-top: 6px; }
 .dm-rij { display: grid; grid-template-columns: 1fr 34px 1fr 34px 1fr; gap: 6px; align-items: stretch; }
 .dm-doos {
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 14px 16px;
   min-height: 250px;
   transition: opacity 0.3s, box-shadow 0.3s;
 }
-.dm-doos.is-uit { background: transparent; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.dm-doos.is-uit { background: transparent; outline: 2px dashed var(--c-muted); outline-offset: -2px; }
 .dm-doos > * { transition: opacity 0.3s; }
 .dm-doos.is-uit > * { opacity: 0; }
-.dm-doos.is-fout { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.dm-doos.is-fout { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 .dm-doos.is-nieuw { box-shadow: inset 0 0 0 4px var(--c-moss); }
 .slidev-layout p.dm-kop { font-size: 26px; font-weight: 900; margin: 0; color: var(--c-forest); }
 .slidev-layout p.dm-sub { font-size: 17px; margin: 0 0 10px; color: var(--c-moss); }

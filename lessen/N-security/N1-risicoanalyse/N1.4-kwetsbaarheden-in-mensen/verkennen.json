@@ -52,7 +52,7 @@
     "intro": "Hoe snel groeit de kans met de groep? Elke rij is een groep, met 5% kans per persoon. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
-        "vraag": "Voorspel hoe vol de gele balk is bij 10 mensen, en klik dan tot 10 mensen.",
+        "vraag": "Voorspel hoe vol de blauwe balk is bij 10 mensen, en klik dan tot 10 mensen.",
         "antwoord": "Ongeveer 40,1%: veel meer dan je bij 5% per persoon zou denken."
       },
       {
@@ -60,7 +60,7 @@
         "antwoord": "99,4%. Bij 50 mensen is het al 92,3%."
       },
       {
-        "vraag": "Waarom is de gele balk bij 2 mensen niet precies 10%?",
+        "vraag": "Waarom is de blauwe balk bij 2 mensen niet precies 10%?",
         "antwoord": "Het is 9,8%. Als beiden een misser maken, tel je dat maar één keer, dus optellen geeft te veel."
       },
       {
@@ -76,7 +76,7 @@
       }
     ],
     "onderschriften": [
-      "Eén persoon: 5% kans op een misser. De gele balk is nog klein.",
+      "Eén persoon: 5% kans op een misser. De blauwe balk is nog klein.",
       "Twee mensen: 9,8%. Net iets minder dan 2 keer 5%, want als allebei een misser maken, telt dat maar één keer.",
       "Vijf mensen: 22,6%. De donkere balk (niemand) wordt korter.",
       "Tien mensen: 40,1%. Bij 10 mensen is de kans op een misser al bijna de helft.",

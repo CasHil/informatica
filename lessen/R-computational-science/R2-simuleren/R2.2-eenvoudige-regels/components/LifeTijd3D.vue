@@ -68,13 +68,13 @@ const L = 0.28 // layer height
 const tijdLabels = ref([{ x: 0, y: 0, t: 'generatie 0' }, { x: 0, y: 0, t: 'nu' }])
 
 function bouwVloer(scene: THREE.Scene) {
-  const vloer = new THREE.Mesh(new THREE.PlaneGeometry(N, N), new THREE.MeshStandardMaterial({ color: 0xebe3cf, roughness: 1 }))
+  const vloer = new THREE.Mesh(new THREE.PlaneGeometry(N, N), new THREE.MeshStandardMaterial({ color: 0xdbe6f1, roughness: 1 }))
   vloer.rotation.x = -Math.PI / 2
   vloer.position.y = -0.02
   scene.add(vloer)
-  const raster = new THREE.GridHelper(N, N, 0xb8ae94, 0xd3cab2)
+  const raster = new THREE.GridHelper(N, N, 0xa9abb0, 0xb4bfd3)
   scene.add(raster)
-  const tijdAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-N / 2, 0, -N / 2), G * L + 1, 0x1f1d52, 0.3, 0.18)
+  const tijdAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-N / 2, 0, -N / 2), G * L + 1, 0x0a1d47, 0.3, 0.18)
   scene.add(tijdAs)
   return tijdAs
 }
@@ -84,9 +84,9 @@ function bouwStapel(scene: THREE.Scene) {
   const blok = new THREE.InstancedMesh(new THREE.BoxGeometry(0.92, L * 0.86, 0.92), new THREE.MeshStandardMaterial({ roughness: 0.6 }), MAX)
   blok.instanceMatrix.setUsage(THREE.DynamicDrawUsage)
   scene.add(blok)
-  const oud = new THREE.Color(0xd9e4d3)
-  const jong = new THREE.Color(0x1f1d52)
-  const nu = new THREE.Color(0xf2b705)
+  const oud = new THREE.Color(0xdbe6f1)
+  const jong = new THREE.Color(0x0a1d47)
+  const nu = new THREE.Color(0xa9d8f5)
   const c = new THREE.Color()
   const m4 = new THREE.Matrix4()
   const stapel = (lagen: number) => {
@@ -124,7 +124,7 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
   controls.minDistance = 8
   controls.maxDistance = 45
   controls.update()
-  scene.add(new THREE.HemisphereLight(0xfffdf6, 0x8a7f66, 1.5))
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x55617c, 1.5))
   const zon = new THREE.DirectionalLight(0xffffff, 1.5)
   zon.position.set(6, 14, 9)
   scene.add(zon)
@@ -206,21 +206,21 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 
 <style>
 .lt { display: grid; grid-template-columns: 520px 1fr; gap: 22px; width: 882px; margin-top: 4px; align-items: start; }
-.lt-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #fffdf6 0%, var(--c-cream) 70%, #ebe3cf 100%); }
+.lt-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 70%, #dbe6f1 100%); }
 .lt-doek canvas { display: block; cursor: grab; touch-action: none; }
 .lt-doek canvas:active { cursor: grabbing; }
 .lt-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
 .lt-tijd { position: absolute; transform: translate(-100%, -50%); font-size: 13px; font-weight: 700; color: var(--c-moss); pointer-events: none; white-space: nowrap; padding-right: 4px; }
-.lt-tijd.is-nu { color: var(--c-ink); background: rgb(242 183 5 / 0.85); border-radius: 6px; padding: 0 6px; }
+.lt-tijd.is-nu { color: var(--c-ink); background: color-mix(in srgb, var(--c-sunflower) 85%, transparent); border-radius: 6px; padding: 0 6px; }
 .lt-hulp { position: absolute; left: 10px; bottom: 6px; margin: 0; font-size: 14px; color: var(--c-moss); pointer-events: none; }
 .lt-paneel { display: flex; flex-direction: column; gap: 8px; }
-.lt-rooster { display: grid; gap: 1px; width: 224px; background: #c9c0a8; border: 1px solid #c9c0a8; }
-.lt-cel { aspect-ratio: 1; border: 0; padding: 0; background: #fffdf6; cursor: pointer; }
-.lt-cel.is-nu { background: #f2b705; }
+.lt-rooster { display: grid; gap: 1px; width: 224px; background: #b4bfd3; border: 1px solid #b4bfd3; }
+.lt-cel { aspect-ratio: 1; border: 0; padding: 0; background: #ffffff; cursor: pointer; }
+.lt-cel.is-nu { background: var(--c-sunflower); }
 .lt-cel.is-start { box-shadow: inset 0 0 0 2px var(--c-ink); }
 .slidev-layout p.lt-legenda { margin: 0; font-size: 14px; display: flex; align-items: center; gap: 6px; }
-.lt-stip { display: inline-block; width: 14px; height: 14px; background: #fffdf6; border: 1px solid #c9c0a8; }
-.lt-stip.is-nu { background: #f2b705; }
+.lt-stip { display: inline-block; width: 14px; height: 14px; background: #ffffff; border: 1px solid #b4bfd3; }
+.lt-stip.is-nu { background: var(--c-sunflower); }
 .lt-stip.is-start { box-shadow: inset 0 0 0 2px var(--c-ink); margin-left: 8px; }
 .slidev-layout p.lt-meting { margin: 0; font-size: 17px; }
 .lt-meting b { font-family: var(--f-mono); }

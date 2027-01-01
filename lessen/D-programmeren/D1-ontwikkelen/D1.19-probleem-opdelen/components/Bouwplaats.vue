@@ -114,7 +114,7 @@ const scherm = computed<Scherm>(() => [
   border-radius: var(--r-sm);
   white-space: pre;
 }
-.bp-code { background: #F3EDDD; padding: 8px 0; font-size: 17px; }
+.bp-code { background: var(--c-track); padding: 8px 0; font-size: 17px; }
 .bp-regel { display: flex; border-left: 5px solid transparent; transition: background-color 0.3s ease; }
 .bp-regel.is-fout { background: var(--c-sunflower); border-left-color: var(--c-ink); font-weight: 700; }
 .bp-nr { width: 2em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
@@ -137,7 +137,7 @@ const scherm = computed<Scherm>(() => [
 .bp-functie.is-geen { border: 0; outline: 2px dashed var(--c-moss); outline-offset: -2px; box-shadow: none; }
 .bp-functie.is-voorlopig { background: var(--c-sage); color: var(--c-ink); }
 .bp-functie.is-af { background: var(--c-forest); color: var(--c-cream); }
-.bp-functie.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
+.bp-functie.is-nu { box-shadow: 0 0 0 5px var(--c-lijn); }
 .bp-kop { font-family: var(--f-mono); font-size: 17px; font-weight: 700; }
 .bp-lijf { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-top: 8px; }
 .bp-mono { font-family: var(--f-mono); font-size: 16px; }

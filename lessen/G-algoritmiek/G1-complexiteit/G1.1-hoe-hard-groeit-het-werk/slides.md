@@ -242,8 +242,8 @@ Haalbaar is: binnen een dag klaar, bij 10⁹ stappen per seconde.
 <Tijdmuur />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Ik zeg het woord haalbaar hardop bij de gele lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: even ver naar rechts betekent steeds evenveel keer zoveel tijd. De streepjes staan bij 1 s, 1 uur, 1 dag, 1 jaar en de leeftijd van het heelal. De gele lijn is één dag.
-Bij elke klik vraag ik: "Haalt een balk de gele lijn? Welke?" Ik wijs aan. Een leerling verklaart waarom de balk bij elke n erbij twee keer zo lang wordt. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 37 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
+UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Ik zeg het woord haalbaar hardop bij de blauwe lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: even ver naar rechts betekent steeds evenveel keer zoveel tijd. De streepjes staan bij 1 s, 1 uur, 1 dag, 1 jaar en de leeftijd van het heelal. De blauwe lijn is één dag.
+Bij elke klik vraag ik: "Haalt een balk de blauwe lijn? Welke?" Ik wijs aan. Een leerling verklaart waarom de balk bij elke n erbij twee keer zo lang wordt. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 37 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
 Terug naar slide 6: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 37 jaar duren.
 Ik zeg: n² en n³ blijven bij n = 100 hooguit een milliseconde. Een snellere computer verandert hier weinig aan: een computer die 1000 keer sneller is, haalt bij 2ⁿ maar 10 extra (vwo kent dit uit B1.10; havo: zie opdracht 3 van het werkblad).
 -->

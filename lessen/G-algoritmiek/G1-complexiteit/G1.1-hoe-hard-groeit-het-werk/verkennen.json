@@ -107,14 +107,14 @@
         "uitleg": "Een algoritme is haalbaar als het binnen een dag klaar is. Duurt het langer, dan is het in de praktijk onhaalbaar."
       }
     ],
-    "intro": "Tot welke n is de computer binnen een dag klaar? Elke balk is de tijd voor n², n³ of 2ⁿ stappen. De gele lijn is één dag; klik op **Start**.",
+    "intro": "Tot welke n is de computer binnen een dag klaar? Elke balk is de tijd voor n², n³ of 2ⁿ stappen. De blauwe lijn is één dag; klik op **Start**.",
     "stappen": 7,
     "onderschriften": [
       "n = 10. Alle drie de balken zijn heel kort: n² duurt 100 nanoseconden, n³ en 2ⁿ ongeveer 1 microseconde. De computer is bijna meteen klaar.",
       "n = 20. n² duurt 400 nanoseconden, n³ 8 microseconden en 2ⁿ 1 milliseconde. 2ⁿ is nu de langste.",
       "n = 30. n² en n³ blijven onder een milliseconde, maar 2ⁿ duurt al 1,1 seconden.",
       "n = 40. 2ⁿ duurt 18 minuten. n³ is nog steeds maar 64 microseconden.",
-      "n = 50. 2ⁿ duurt 13 dagen: voorbij de gele lijn, dus niet haalbaar. De balk wordt donker. n² en n³ zijn nog microseconden.",
+      "n = 50. 2ⁿ duurt 13 dagen: voorbij de blauwe lijn, dus niet haalbaar. De balk wordt donker. n² en n³ zijn nog microseconden.",
       "n = 60. 2ⁿ duurt 37 jaar. n³ duurt 220 microseconden.",
       "n = 80. 2ⁿ duurt 38 miljoen jaar. n³ is nog geen milliseconde.",
       "n = 100. 2ⁿ duurt 2900 keer de leeftijd van het heelal. n³ duurt 1 milliseconde en n² 10 microseconden."

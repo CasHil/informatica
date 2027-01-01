@@ -61,7 +61,7 @@ const midden = (a: number, b: number) => ({ x: (punten[a].x + punten[b].x) / 2, 
 .nk-svg { width: 360px; height: 340px; }
 .nk-los { stroke: var(--c-sage); stroke-width: 1.5; }
 .nk-kant { stroke: var(--c-moss); stroke-width: 5; stroke-linecap: round; }
-.nk-kant.is-nu { stroke: var(--c-sunflower); }
+.nk-kant.is-nu { stroke: var(--c-lijn); }
 .nk-stad { fill: var(--c-forest); }
 .nk-naam { fill: var(--c-cream); font-size: 20px; font-weight: 900; text-anchor: middle; }
 .nk-getal { font-size: 22px; font-weight: 900; fill: var(--c-ink); text-anchor: middle; paint-order: stroke; stroke: var(--c-cream); stroke-width: 5px; }

@@ -116,7 +116,7 @@ const zin = computed(() => {
 .sl-svg { width: 100%; height: auto; max-width: 700px; display: block; }
 .sl-titel { font-family: var(--f-mono, monospace); font-weight: 700; font-size: 17px; fill: var(--c-forest); }
 .sl-kader { fill: #fff; stroke: var(--c-sage); stroke-width: 1.5; }
-.sl-kop { font-weight: 700; font-size: 14px; fill: var(--c-moss); }
+.sl-kop { font-weight: 700; font-size: 14px; fill: var(--c-ink); }
 .sl-cel { font-size: 16px; fill: var(--c-ink); }
 .sl-licht { fill: var(--c-sunflower); opacity: 0.55; }
 .sl-rij { fill: var(--c-sunflower); opacity: 0.4; }

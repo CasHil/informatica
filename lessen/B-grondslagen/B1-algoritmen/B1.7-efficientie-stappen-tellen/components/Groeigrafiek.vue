@@ -75,7 +75,7 @@ const assen = [0, 250, 500, 750, 1000]
 .gg-lijn.is-aan { stroke-dashoffset: 0; }
 .gg-lijn.is-binair { stroke: var(--c-moss); }
 .gg-lijn.is-lineair { stroke: var(--c-forest); }
-.gg-lijn.is-kwadratisch { stroke: var(--c-sunflower); stroke-width: 5; }
+.gg-lijn.is-kwadratisch { stroke: var(--c-lijn); stroke-width: 5; }
 .gg-legenda p {
   font-size: 20px;
   line-height: 1.25;
@@ -87,7 +87,7 @@ const assen = [0, 250, 500, 750, 1000]
 .gg-streep { display: inline-block; width: 26px; height: 5px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
 .gg-streep.is-binair { background: var(--c-moss); }
 .gg-streep.is-lineair { background: var(--c-forest); }
-.gg-streep.is-kwadratisch { background: var(--c-sunflower); }
+.gg-streep.is-kwadratisch { background: var(--c-lijn); }
 .gg-klein { display: block; font-size: 18px; color: var(--c-moss); padding-left: 34px; }
 .gg-legenda p.gg-1000 { margin-top: 26px; }
 @container dia (max-width: 700px) {

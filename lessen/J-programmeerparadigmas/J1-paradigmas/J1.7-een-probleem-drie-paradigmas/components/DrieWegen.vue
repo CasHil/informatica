@@ -86,7 +86,7 @@ const som = [0, 3, 9, 10, 18]
 .dw-kol h3 { font-size: var(--t-heading); margin: 0 0 6px; color: var(--c-forest); }
 .dw-inhoud { opacity: 0; transition: opacity 0.35s ease; }
 .dw-kol.is-aan .dw-inhoud { opacity: 1; }
-.dw-kol.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.dw-kol.is-nu { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .slidev-layout p.dw-uitleg { font-size: 20px; line-height: 1.25; margin: 0 0 10px; }
 .dw-reeks { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .dw-som {

@@ -100,7 +100,7 @@ clicks: 9
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). Hetzelfde spel, nu in beeld voor hoogte 5. Eerst voorspellen: "Wat komt er rechts te staan als ik klik?"
-Klik 1 tot en met 4: steeds maak ik de hoogste kolom los. Geel is een vraag die wacht. De rest is weer een trap, één lager.
+Klik 1 tot en met 4: steeds maak ik de hoogste kolom los. Blauw is een vraag die wacht. De rest is weer een trap, één lager.
 Klik 5: de trap van hoogte 1. Dat weet je zo: 1.
 Klik 6 tot en met 9: de antwoorden komen terug, van onder naar boven: 3, 6, 10, 15. Voor elke klik zegt de klas het getal.
 Waar de klas op let: in welke volgorde komen de antwoorden terug? Na klik 9 verklaart een leerling waarom het antwoord van onderen komt.
@@ -183,7 +183,7 @@ Ik speel de computer, één klik per denkstap, en lees elke zin onder de code ha
 Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. De n van 3 is niet weg: hij ligt eronder.
 Na klik 6 zeg ik: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.
 Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is n daar?" De klas rekent mee. Na klik 11 zeg ik: "De vragen gingen omhoog op de stapel, de antwoorden kwamen van boven naar beneden terug."
-Het gele vakje naast de regel is wat het kader teruggeeft.
+Het blauwe vakje naast de regel is wat het kader teruggeeft.
 -->
 
 ---

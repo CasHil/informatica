@@ -77,7 +77,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 2. **Slide 5, 4 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
 3. Laat een leerling de regel zeggen: één bit naar links verdubbelt het aantal. Op slide 6 krijgt de streep de naam /22. Zeg dat de drie getallen uit E1.7 hetzelfde zijn als /24. Vraag op het wisbordje: "Is /22 het aantal adressen in het netwerk, ja of nee?" Goed: nee, 22 is het aantal bits (controle 1a).
 
-**Slide 8 en 10.** Bij slide 8 let de klas op 32 min n; laat iemand uitleggen hoe hij bij /20 aan 4 096 kwam. Bij slide 10 let de klas op de gele getallen, de verschillen. Zeg erbij dat de router een nieuwe kop verbinding zet (L1.2) als de bestemming geen buur is.
+**Slide 8 en 10.** Bij slide 8 let de klas op 32 min n; laat iemand uitleggen hoe hij bij /20 aan 4 096 kwam. Bij slide 10 let de klas op de blauwe getallen, de verschillen. Zeg erbij dat de router een nieuwe kop verbinding zet (L1.2) als de bestemming geen buur is.
 
 ## Voordoen (hardop denken)
 

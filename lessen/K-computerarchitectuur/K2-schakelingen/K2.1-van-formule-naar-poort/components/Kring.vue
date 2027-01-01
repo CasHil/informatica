@@ -96,7 +96,7 @@ const rijen = ['00', '01', '10', '11']
 <style>
 .kr { display: flex; align-items: center; gap: 30px; }
 .kr-d path { fill: none; stroke: var(--c-sage); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-.kr-d.is-aan path { stroke: var(--c-sunflower); stroke-width: 7; }
+.kr-d.is-aan path { stroke: var(--c-lijn); stroke-width: 7; }
 .kr-plaat { stroke: var(--c-forest); stroke-width: 4; }
 .kr-plaat.dik { stroke-width: 8; }
 .kr-arm { stroke: var(--c-forest); stroke-width: 6; fill: none; stroke-linecap: round; }

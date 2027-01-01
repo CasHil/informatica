@@ -115,18 +115,18 @@ const toestand = (k: Knoop) => (k.w === s.value.knoop ? 'is-nu' : s.value.bezoch
 <style scoped>
 .bl { width: 100%; max-width: 880px; }
 .bl-svg { width: 100%; height: auto; display: block; }
-.bl-kant { stroke: rgb(31 29 82 / 0.35); stroke-width: 2.5; }
-.bl-knoop circle { fill: #fbf7ec; stroke: #1f1d52; stroke-width: 2.5; transition: fill 300ms ease; }
-.bl-knoop text { font-size: var(--bl-fs, 19px); font-weight: 800; fill: #1f1d52; }
-.bl-knoop.is-wacht circle { fill: #d6d3e8; stroke-dasharray: 5 4; }
-.bl-knoop.is-klaar circle { fill: #4a4880; }
-.bl-knoop.is-klaar text { fill: #fbf7ec; }
-.bl-knoop.is-nu circle { fill: #f2b705; stroke: #d62828; stroke-width: 4; }
+.bl-kant { stroke: color-mix(in srgb, var(--c-ink) 35%, transparent); stroke-width: 2.5; }
+.bl-knoop circle { fill: var(--c-cream); stroke: var(--c-ink); stroke-width: 2.5; transition: fill 300ms ease; }
+.bl-knoop text { font-size: var(--bl-fs, 19px); font-weight: 800; fill: var(--c-ink); }
+.bl-knoop.is-wacht circle { fill: var(--c-sage); stroke-dasharray: 5 4; }
+.bl-knoop.is-klaar circle { fill: var(--c-moss); }
+.bl-knoop.is-klaar text { fill: var(--c-cream); }
+.bl-knoop.is-nu circle { fill: var(--c-sunflower); stroke: #d62828; stroke-width: 4; }
 .bl-wijzer { fill: #d62828; transition: transform 600ms cubic-bezier(0.32, 0.72, 0, 1); }
 .bl-lijst { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 44px; margin-top: 4px; }
 .bl-label { font-weight: 800; font-size: 18px; margin-right: 4px; }
-.bl-vak { min-width: 44px; height: 40px; padding: 0 6px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; background: #4a4880; color: #fbf7ec; font-weight: 800; font-size: 18px; }
-.bl-leeg { color: #5F5D84; font-style: italic; font-size: 16px; }
+.bl-vak { min-width: 44px; height: 40px; padding: 0 6px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; background: var(--c-moss); color: var(--c-cream); font-weight: 800; font-size: 18px; }
+.bl-leeg { color: var(--c-muted); font-style: italic; font-size: 16px; }
 .bl-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
 @media (prefers-reduced-motion: reduce) { .bl-wijzer, .bl-knoop circle { transition: none; } }
 @media (max-width: 640px) { .bl-tekst { font-size: 17px; } }

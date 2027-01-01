@@ -71,7 +71,7 @@ const meldRegels = computed(() => coderegels(props.melding))
   padding: 10px 0;
   white-space: pre;
 }
-.fl-code { background: #F3EDDD; }
+.fl-code { background: var(--c-track); }
 .fl-melding { background: var(--c-forest); color: var(--c-cream); }
 .fl-regel, .fl-meld {
   display: flex;

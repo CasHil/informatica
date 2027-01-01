@@ -100,7 +100,7 @@ function cel(i: number) {
 .sp-cel b { font-size: 18px; }
 .sp-cel small { font-size: 14px; min-height: 15px; }
 .sp-cel.is-opdracht { background: var(--c-forest); color: var(--c-cream); }
-.sp-cel.is-van { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.sp-cel.is-van { box-shadow: 0 0 0 3px var(--c-lijn); }
 .sp-cel.is-gevuld { background: var(--c-sunflower); color: var(--c-ink); }
 .sp-adres { font-size: 15px; font-weight: 700; color: var(--c-moss); margin: 1px 0 3px; }
 .slidev-layout p.sp-melding { font-size: 22px; min-height: 1.4em; margin-top: 2px; }

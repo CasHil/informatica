@@ -13,7 +13,7 @@
  * - entiteit: x en y zijn de linkerbovenhoek in px (het vlak is `breedte` x `hoogte`, standaard 840 x 330).
  *   `vanaf`: de klik waarop het kader verschijnt. `attrVanaf`: de klik waarop de attributen verschijnen
  *   (tot dan staat alleen de naam). `sleutel`: het attribuut dat onderstreept wordt, vanaf klik `sleutelVanaf`.
- *   `licht`: tot en met deze klik is het kader geel gemarkeerd.
+ *   `licht`: tot en met deze klik is het kader blauw gemarkeerd.
  * - verband: `van` en `naar` zijn entiteit-id's. `vanGraad` staat bij het kader `van`, `naarGraad` bij `naar`
  *   ('1' of 'N'). `naamVanaf`: klik waarop de naam op de lijn verschijnt. `graadVanaf`: klik waarop 1 en N verschijnen.
  *   `vanGraadVanaf` en `naarGraadVanaf`: klik waarop alleen de 1/N bij dat kader verschijnt (anders `graadVanaf`).

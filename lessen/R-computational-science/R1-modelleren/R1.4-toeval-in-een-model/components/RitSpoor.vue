@@ -96,7 +96,7 @@ const gedachte = computed(() => {
 
 <style>
 .rs { display: grid; grid-template-columns: 470px 1fr; column-gap: 24px; margin-top: 6px; align-items: start; }
-.rs-code { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 0; }
+.rs-code { background: var(--c-track); border-radius: var(--r-sm); padding: 12px 0; }
 .rs-regel { padding: 3px 18px; border-left: 6px solid transparent; transition: background-color 0.3s ease; }
 .rs-regel pre { margin: 0; font-family: var(--f-mono); font-size: 18px; line-height: 1.4; color: var(--c-ink); }
 .rs-regel.is-aan { background: var(--c-sunflower); border-left-color: var(--c-forest); }

@@ -48,7 +48,7 @@ const label = computed(() => {
   white-space: nowrap;
   line-height: 1.4;
   padding: 28px 24px;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   border: 4px solid transparent;
   transition: border-color 0.4s ease;

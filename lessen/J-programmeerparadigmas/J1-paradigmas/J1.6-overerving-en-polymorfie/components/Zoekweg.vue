@@ -81,8 +81,8 @@ const zin = computed(() => {
 .zw-aanroep { margin: 0 0 6px; font-family: var(--f-mono); font-size: 24px; font-weight: 700; color: var(--c-forest); min-height: 32px; }
 .zw-rij { display: flex; gap: 14px; align-items: flex-start; }
 .zw-klasse { flex: 1; min-width: 0; padding: 6px 12px; box-sizing: border-box; background: var(--c-sage); border-radius: var(--r-sm); border: 3px solid transparent; transition: background-color 0.3s ease, border-color 0.3s ease; }
-.zw-klasse.is-pad { border-color: var(--c-sunflower); }
-.zw-klasse.is-vondst { background: var(--c-forest); border-color: var(--c-sunflower); }
+.zw-klasse.is-pad { border-color: var(--c-lijn); }
+.zw-klasse.is-vondst { background: var(--c-forest); border-color: var(--c-lijn); }
 .zw-klasse.is-vondst .zw-naam, .zw-klasse.is-vondst .zw-methode, .zw-klasse.is-vondst .zw-van { color: var(--c-cream); }
 .zw-klasse.is-vondst .zw-methode.is-aan { color: var(--c-ink); }
 .zw-naam { margin: 0; font-size: 18px; font-weight: 700; color: var(--c-forest); display: flex; justify-content: space-between; gap: 8px; }

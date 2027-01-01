@@ -45,7 +45,7 @@ Brug: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat deze 
 clicks: 2
 ---
 
-# Welk model past beter: donker (A) of geel (B)?
+# Welk model past beter: donker (A) of blauw (B)?
 
 <Afkoeling :stappen="[
   { punten: 'alle' },
@@ -55,7 +55,7 @@ clicks: 2
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). De punten zijn metingen van een kop thee, elke vijf minuten.
-Bij klik 1: model A (donker). Bij klik 2: model B (geel). Voordat ik de tweede keer klik, vraag ik: "Wat verwacht je van een tweede model met een andere factor?"
+Bij klik 1: model A (donker). Bij klik 2: model B (blauw). Voordat ik de tweede keer klik, vraag ik: "Wat verwacht je van een tweede model met een andere factor?"
 Na klik 2 schrijft iedereen A of B op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Ik tel de bordjes hardop. Waarschijnlijk is de klas verdeeld.
 De klas let op of de lijn boven of onder de punten loopt en hoe dicht hij bij het begin zit. Een leerling per kamp verklaart zijn keuze.
 Ik zeg nog niet wat goed is. Ik vraag één leerling per kamp: "Waarom?" Verwachte argumenten: "A zit boven, B zit eronder", "B zit aan het begin dichterbij".

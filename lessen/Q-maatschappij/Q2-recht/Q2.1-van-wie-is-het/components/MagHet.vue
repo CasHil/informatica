@@ -53,7 +53,7 @@ const klik = computed(() => $clicks.value ?? 0)
 }
 .mh-kop .mh-cel { background: transparent; min-height: 0; padding: 0 2px; font-size: 16px; font-weight: 700; color: var(--c-moss); text-transform: uppercase; letter-spacing: 0.03em; }
 .mh-cel.is-zichtbaar { opacity: 1; }
-.mh-cel.is-nieuw:not(.mh-kop .mh-cel) { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.mh-cel.is-nieuw:not(.mh-kop .mh-cel) { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .mh-cel.is-uitkomst { font-weight: 800; }
 .mh-cel.is-goed { background: var(--c-forest); color: var(--c-cream); }
 .mh-cel.is-fout { background: var(--c-sunflower); color: var(--c-ink); }

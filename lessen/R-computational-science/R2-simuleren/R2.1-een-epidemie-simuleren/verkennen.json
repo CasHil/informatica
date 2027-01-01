@@ -55,10 +55,10 @@
     ],
     "onderschriften": [
       "Nog niets te zien. Voorspel: hoe ziet de lijn van het aantal besmette mensen eruit, van dag 0 tot dag 50?",
-      "Eén run. Geel zijn de besmette mensen, donker de herstelde, lichtpaars de mensen die nog gezond zijn. Het geel stijgt tot 33 mensen op dag 17 en daalt daarna weer.",
+      "Eén run. Blauw zijn de besmette mensen, donker de herstelde, lichtgrijs de mensen die nog gezond zijn. Het blauw stijgt tot 33 mensen op dag 17 en daalt daarna weer.",
       "Alleen het aantal besmette mensen, nu van drie runs met dezelfde regels. De lijnen lopen niet gelijk: de pieken komen op andere dagen en zijn verschillend hoog.",
       "Acht runs. De vijfde run blijft bijna vlak: de eerste besmette herstelde voordat hij iemand besmette. De andere runs hebben wel een top.",
-      "Twintig runs met dezelfde regels. De vier gele lijnen zijn runs waarin de epidemie niet op gang komt. De andere stijgen, bereiken een top en dalen weer."
+      "Twintig runs met dezelfde regels. De vier blauwe lijnen zijn runs waarin de epidemie niet op gang komt. De andere stijgen, bereiken een top en dalen weer."
     ],
     "opdrachten": [
       {
@@ -74,7 +74,7 @@
         "antwoord": "Nee. De pieken liggen op andere dagen en zijn verschillend hoog. Het toeval maakt elke run anders."
       },
       {
-        "vraag": "Ga naar de laatste stap, met alle 20 runs. Wat valt er op aan de gele lijnen?",
+        "vraag": "Ga naar de laatste stap, met alle 20 runs. Wat valt er op aan de blauwe lijnen?",
         "antwoord": "Bij vier van de twintig runs komt de epidemie niet op gang. Met dezelfde regels krijg je dus soms geen epidemie."
       }
     ],

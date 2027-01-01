@@ -3,7 +3,7 @@
  * Een woord door een eindige automaat laten lopen, één klik per symbool.
  * Boven de tekening staat de invoerband met de leeskop, in de tekening licht de
  * huidige toestand en de gebruikte pijl op, onder de band staat wat er gebeurde.
- * De laatste klik geeft het oordeel: geaccepteerd (zonnebloem) of afgewezen.
+ * De laatste klik geeft het oordeel: geaccepteerd (blauw) of afgewezen.
  * Zonder pijl voor het symbool is de automaat vast: dat is meteen het oordeel.
  * Het beeld hangt alleen af van het kliknummer, dus terug en springen werkt.
  *
@@ -127,7 +127,7 @@ const symbolen = computed(() => props.woord.split(''))
   border-radius: var(--r-sm);
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
-.as-vak.is-gelezen { background: transparent; color: #5F5D84; text-decoration: line-through; box-shadow: inset 0 0 0 2px #5F5D84; }
+.as-vak.is-gelezen { background: transparent; color: var(--c-muted); text-decoration: line-through; box-shadow: inset 0 0 0 2px var(--c-muted); }
 .as-vak.is-nu { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-forest); }
 .as-vak.is-vast { background: var(--c-ink); color: var(--c-cream); }
 .as-vak.is-nu::before {

@@ -93,14 +93,14 @@ const toest = computed(() => [
 .sm-vier .sm-kolom { width: 190px; margin-right: 22px; }
 .sm-naam { display: block; font-size: 18px; color: var(--c-forest); margin-bottom: 6px; }
 .sm-tel { height: 268px; border: 3px solid var(--c-forest); border-radius: 14px; overflow: hidden; background: var(--c-cream); display: flex; flex-direction: column; }
-.sm-kolom.is-mark .sm-tel { border-color: var(--c-sunflower); box-shadow: 0 0 0 4px var(--c-sunflower); }
+.sm-kolom.is-mark .sm-tel { border-color: var(--c-lijn); box-shadow: 0 0 0 4px var(--c-lijn); }
 .sm-kop { background: var(--c-forest); color: var(--c-cream); font-size: 17px; font-weight: 700; padding: 8px 10px; }
 .sm-item { margin: 8px 10px 0; font-size: 16px; line-height: 1.2; }
-.sm-item.k-rij { background: #F3EDDD; border-radius: 4px; padding: 6px 8px; display: flex; flex-direction: column; }
+.sm-item.k-rij { background: var(--c-track); border-radius: 4px; padding: 6px 8px; display: flex; flex-direction: column; }
 .sm-item.k-rij small { color: var(--c-moss); font-size: 14px; }
 .sm-item.k-knop { background: var(--c-forest); color: var(--c-cream); border-radius: 6px; padding: 7px 8px; text-align: center; font-weight: 700; }
 .sm-item.k-stil { border: 2px solid var(--c-forest); color: var(--c-forest); border-radius: 6px; padding: 5px 8px; text-align: center; font-weight: 700; }
-.sm-item.is-hot { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.sm-item.is-hot { box-shadow: 0 0 0 4px var(--c-lijn); }
 .sm-pijl { width: 74px; padding-top: 118px; text-align: center; opacity: 0; transition: opacity 0.4s; color: var(--c-forest); }
 .sm-pijl.is-aan { opacity: 1; }
 .sm-pijl span { display: block; font-size: 14px; font-weight: 700; line-height: 1.1; }

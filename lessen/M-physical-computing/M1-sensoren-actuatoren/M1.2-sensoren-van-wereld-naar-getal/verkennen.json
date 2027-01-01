@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-drempel-kiezen",
     "titel": "Een drempel kiezen",
-    "intro": "Wanneer moet de nachtlamp aan? Je ziet een dag lichtmetingen, van 0 tot 255. Schuif aan de grens: geel betekent lamp aan.",
+    "intro": "Wanneer moet de nachtlamp aan? Je ziet een dag lichtmetingen, van 0 tot 255. Schuif aan de grens: blauw betekent lamp aan.",
     "begrippen": [
       {
         "term": "Drempel",

@@ -67,7 +67,7 @@ Je bent een formulier aan het invullen. Dat is je taak.
 | Een knipperende rode stip bij een menu | | |
 | Een rustige grijze regel onderaan de pagina | | |
 | Een video die vanzelf begint | | |
-| Een grote gele knop "Verstuur" onderaan het formulier | | |
+| Een grote blauwe knop "Verstuur" onderaan het formulier | | |
 | Een kleine tekst "Stap 2 van 3" | | |
 | Een pop-up "Meld je aan voor de nieuwsbrief" midden over het formulier | | |
 | Het veld waarin je nu typt, krijgt een andere kleur | | |

@@ -60,7 +60,7 @@ Content-Length: 1256</span>
   font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.5;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 12px 16px;
   margin: 0;

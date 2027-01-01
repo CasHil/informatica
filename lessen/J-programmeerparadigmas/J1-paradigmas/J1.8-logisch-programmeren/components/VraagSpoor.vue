@@ -163,7 +163,7 @@ const klaar = computed(() => stap.value.r === rondes.value.length - 1
 .vq { margin-top: 12px; font-family: var(--f-mono); color: var(--c-ink); }
 .vq-vraag { font-size: 26px; font-weight: 700; display: flex; gap: 10px; flex-wrap: wrap; }
 .vq-doel { padding: 2px 10px; border-radius: var(--r-sm); color: var(--c-moss); }
-.vq-doel.is-nu { background: var(--c-sunflower); color: var(--c-ink); }
+.vq-doel.is-nu { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); color: var(--c-ink); }
 .vq-komma { color: var(--c-moss); margin-left: 2px; }
 .vq-nu { font-family: var(--f-sans); font-size: 22px; margin-top: 8px; min-height: 30px; }
 .vq-kolommen { display: flex; gap: 40px; margin-top: 12px; align-items: flex-start; }
@@ -171,13 +171,13 @@ const klaar = computed(() => stap.value.r === rondes.value.length - 1
 .vq-feit {
   display: flex; align-items: center; justify-content: space-between; gap: 18px;
   font-size: 20px; line-height: 1; padding: 5px 12px; border-radius: var(--r-sm);
-  border-left: 6px solid var(--c-sage); background: #F3EDDD;
+  border-left: 6px solid var(--c-sage); background: var(--c-track);
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 .vq-feit.is-past { background: var(--c-sage); border-left-color: var(--c-forest); font-weight: 700; }
-.vq-feit.is-niet { color: #5f5d84; border-left-style: dashed; border-left-color: #5f5d84; }
-.vq-feit.is-niet .vq-tekst { color: #5f5d84; }
-.vq-feit.is-nu { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.vq-feit.is-niet { color: var(--c-muted); border-left-style: dashed; border-left-color: var(--c-muted); }
+.vq-feit.is-niet .vq-tekst { color: var(--c-muted); }
+.vq-feit.is-nu { box-shadow: 0 0 0 3px var(--c-lijn); }
 .vq-uitslag { font-family: var(--f-sans); font-size: 18px; font-weight: 700; color: var(--c-forest); }
 .vq-feit.is-niet .vq-uitslag { color: var(--c-moss); font-weight: 400; }
 .vq-antwoorden { flex: 1; display: flex; flex-direction: column; gap: 6px; }

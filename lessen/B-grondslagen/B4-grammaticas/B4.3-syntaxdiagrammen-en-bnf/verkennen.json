@@ -19,14 +19,14 @@
       }
     ],
     "onderschriften": [
-      "Je komt links binnen. Er is één rechthoek, `cijfer`, met onder zich een lus langs het plusteken. Het woord is nog leeg. Het gele vakje is straks de plek waar je bent.",
+      "Je komt links binnen. Er is één rechthoek, `cijfer`, met onder zich een lus langs het plusteken. Het woord is nog leeg. Het blauwe vakje is straks de plek waar je bent.",
       "Eerst door de rechthoek `cijfer`: je kiest zelf een cijfer, hier `3`. Het woord is nu `3`. Je mag nu stoppen, of de lus nemen.",
       "Je neemt de lus: je gaat langs het plusteken. Het woord wordt `3+`. Nu is er maar één weg: terug naar `cijfer`.",
       "Weer door `cijfer`, nu met de `4`. Het woord is `3+4`. Je bent een keer rond gegaan.",
       "Nog een keer de lus langs het plusteken: `3+4+`. Weer moet er een cijfer volgen.",
       "Weer door `cijfer`, nu met de `5`. Het woord is `3+4+5`. Je hebt twee keer de lus genomen. Nu ga je naar rechts, de uitgang uit."
     ],
-    "intro": "Welk woord krijg je als je twee keer rondgaat? Dit syntaxdiagram beschrijft sommen. Klik op **Start** en daarna op **Volgende**: geel is waar je bent.",
+    "intro": "Welk woord krijg je als je twee keer rondgaat? Dit syntaxdiagram beschrijft sommen. Klik op **Start** en daarna op **Volgende**: blauw is waar je bent.",
     "opdrachten": [
       {
         "vraag": "Welk woord staat er na alle stappen? Hoe vaak liep je door de lus?",

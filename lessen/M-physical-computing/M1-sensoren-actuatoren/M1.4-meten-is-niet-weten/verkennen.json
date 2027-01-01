@@ -22,7 +22,7 @@
       "Nog twee: 203 en 206. De metingen blijven wisselen.",
       "Nog twee: 201 en 204. Er komt een nieuwe laagste meting, 201.",
       "Nog twee: 206 en 202. Alle tien metingen staan er nu: van 201 tot en met 207.",
-      "De gele streep staat op het gemiddelde van de tien metingen: 204. Dat ligt waarschijnlijk dicht bij de echte waarde."
+      "De blauwe streep staat op het gemiddelde van de tien metingen: 204. Dat ligt waarschijnlijk dicht bij de echte waarde."
     ],
     "opdrachten": [
       {
@@ -30,7 +30,7 @@
         "antwoord": "Nee. De metingen lopen van 201 tot en met 207, ook al verandert er niets aan wat gemeten wordt. Dat verschil heet ruis."
       },
       {
-        "vraag": "Waar staat de gele streep bij de laatste stap?",
+        "vraag": "Waar staat de blauwe streep bij de laatste stap?",
         "antwoord": "Bij 204: het gemiddelde van de tien metingen. De streep ligt in het midden van de stippen."
       },
       {
@@ -92,10 +92,10 @@
       }
     ],
     "onderschriften": [
-      "Onder de getallenlijn komen drie rijen met twaalf stippen. Elke stip is één uitkomst. De gele streep is de echte waarde, 204.",
+      "Onder de getallenlijn komen drie rijen met twaalf stippen. Elke stip is één uitkomst. De blauwe streep is de echte waarde, 204.",
       "Rij 1: twaalf keer één meting (10 ms per uitkomst). De stippen liggen van 200 tot 210 verspreid: spreiding 10.",
       "Rij 2: twaalf keer het gemiddelde van 4 metingen (40 ms per uitkomst). De stippen liggen dichter bij 204: spreiding 4,5.",
-      "Rij 3: twaalf keer het gemiddelde van 16 metingen (160 ms per uitkomst). De stippen liggen bijna op de gele streep: spreiding 2,4. Meer metingen geven minder ruis, maar kosten meer tijd."
+      "Rij 3: twaalf keer het gemiddelde van 16 metingen (160 ms per uitkomst). De stippen liggen bijna op de blauwe streep: spreiding 2,4. Meer metingen geven minder ruis, maar kosten meer tijd."
     ],
     "opdrachten": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "vraag": "Ga door naar de derde rij, het gemiddelde van 16. Hoe groot is de spreiding nu?",
-        "antwoord": "Ongeveer 2,4. Meer metingen middelen geeft minder ruis. De stippen liggen bijna allemaal bij de gele streep."
+        "antwoord": "Ongeveer 2,4. Meer metingen middelen geeft minder ruis. De stippen liggen bijna allemaal bij de blauwe streep."
       },
       {
         "vraag": "Kijk naar de tijd per rij. Wat kost het middelen?",

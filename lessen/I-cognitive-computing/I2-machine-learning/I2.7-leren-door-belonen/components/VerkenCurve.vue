@@ -11,7 +11,7 @@ import { useSlideContext } from '@slidev/client'
 /** Totaal aantal munten na 0, 10, 20, ... 100 trekkingen. */
 const REEKSEN = [
   { naam: 'nooit verkennen', kleur: 'var(--c-moss)', y: [0, 5, 8, 11, 13, 17, 17, 20, 25, 27, 30], gem: 30 },
-  { naam: 'soms verkennen', kleur: 'var(--c-sunflower)', y: [0, 2, 5, 10, 17, 23, 29, 37, 44, 50, 57], gem: 57 },
+  { naam: 'soms verkennen', kleur: 'var(--c-lijn)', y: [0, 2, 5, 10, 17, 23, 29, 37, 44, 50, 57], gem: 57 },
   { naam: 'alleen verkennen', kleur: 'var(--c-ink)', y: [0, 6, 10, 15, 20, 27, 34, 38, 44, 48, 52], gem: 50 },
 ]
 const { $clicks } = useSlideContext()

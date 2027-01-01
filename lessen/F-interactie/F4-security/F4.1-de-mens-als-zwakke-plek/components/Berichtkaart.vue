@@ -146,7 +146,7 @@ const soortNaam = { email: 'E-mail', chat: 'Chat', telefoon: 'Telefoongesprek' }
 .bk-label { color: var(--c-moss); font-weight: 700; }
 .is-chat .bk-regel,
 .is-telefoon .bk-regel {
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: 12px;
   padding: 8px 12px;
   margin: 8px 40px 8px 0;

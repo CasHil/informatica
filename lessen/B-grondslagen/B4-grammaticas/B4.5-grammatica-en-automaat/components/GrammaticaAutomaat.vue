@@ -61,7 +61,7 @@ const markeer = computed(() => (nu.value && nu.value.eind ? [nu.value.eind] : []
 
 <style>
 .ga { display: grid; grid-template-columns: 300px 1fr; column-gap: 36px; align-items: center; margin-top: 8px; }
-.ga-regels { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; }
+.ga-regels { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 20px; }
 .ga-regel {
   font-family: var(--f-mono);
   font-size: 28px;

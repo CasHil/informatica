@@ -77,7 +77,7 @@ const zinnen = [
   font-family: var(--f-mono);
   font-size: 19px;
   line-height: 1.55;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 12px 10px;
 }

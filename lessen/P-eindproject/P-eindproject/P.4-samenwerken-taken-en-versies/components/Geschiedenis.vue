@@ -102,18 +102,18 @@ function regels(code: string[]) {
 .gs-kop { font-size: 20px; font-weight: 900; color: var(--c-forest); margin-bottom: 6px; display: flex; gap: 12px; align-items: baseline; }
 .gs-vlag { font-size: 16px; font-weight: 700; color: var(--c-ink); background: var(--c-sunflower); border-radius: var(--r-sm); padding: 0 8px; }
 .gs-vlag.is-stil { background: var(--c-sage); }
-.gs-code { font-family: var(--f-mono); font-size: 16px; line-height: 1.35; background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 6px; }
+.gs-code { font-family: var(--f-mono); font-size: 16px; line-height: 1.35; background: var(--c-track); border-radius: var(--r-sm); padding: 8px 6px; }
 .gs-regel { display: flex; gap: 10px; padding: 0 6px; border-radius: 3px; min-height: 1.35em; white-space: pre; }
 .gs-nr { color: var(--c-moss); width: 1.6em; text-align: right; flex: none; }
-.gs-regel.is-nieuw { background: var(--c-sunflower); }
+.gs-regel.is-nieuw { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .gs-regel.is-plus { background: var(--c-sage); }
-.gs-regel.is-min { background: var(--c-sunflower); }
+.gs-regel.is-min { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .gs-uit { font-family: var(--f-mono); font-size: 16px; line-height: 1.3; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); padding: 5px 12px; margin-top: 6px; display: flex; flex-direction: column; }
 .gs-uit b { color: var(--c-sunflower); font-family: var(--f-sans); font-size: 18px; }
 .gs-leeg { font-size: 20px; color: var(--c-moss); }
 .gs-commit { display: flex; gap: 12px; align-items: baseline; padding: 7px 10px; margin-bottom: 6px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); font-size: 19px; line-height: 1.2; }
 .gs-commit.is-nu { box-shadow: inset 0 0 0 3px var(--c-forest); }
-.gs-commit.is-kijk { background: var(--c-sunflower); box-shadow: none; }
+.gs-commit.is-kijk { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); box-shadow: none; }
 .gs-id { font-family: var(--f-mono); font-size: 17px; font-weight: 700; color: var(--c-moss); flex: none; }
 .slidev-layout p.gs-zeg { grid-column: 1 / -1; font-size: 22px; line-height: 1.3; margin: 4px 0 0; max-width: none; min-height: 1.4em; }
 

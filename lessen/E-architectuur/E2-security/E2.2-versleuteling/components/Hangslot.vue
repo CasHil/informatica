@@ -69,7 +69,7 @@ const kopie = computed(() => stap.value === 1)
 .hs-kist { padding: 12px 8px; text-align: center; font-size: 20px; font-weight: 700; background: var(--c-sage); border-radius: var(--r-sm); }
 .hs-slot {
   padding: 4px 8px; text-align: center; font-size: 18px; font-weight: 700;
-  color: var(--c-ink); box-shadow: inset 0 0 0 2px var(--c-sunflower); border-radius: var(--r-sm);
+  color: var(--c-ink); box-shadow: inset 0 0 0 2px var(--c-lijn); border-radius: var(--r-sm);
 }
 .hs-slot.is-dicht { background: var(--c-sunflower); }
 .hs-ding.is-kopie { top: 150px; opacity: 0; transition: opacity 0.4s ease; }

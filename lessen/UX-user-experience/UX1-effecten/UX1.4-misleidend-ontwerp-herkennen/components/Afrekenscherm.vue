@@ -71,22 +71,22 @@ const tekst = computed(() => {
 </template>
 
 <style scoped>
-.as { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1f1d52); }
+.as { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink); }
 .as-trucs { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; font-size: 15px; font-weight: 700; }
 .as-trucs label { cursor: pointer; display: flex; align-items: center; gap: 6px; }
-.as-scherm { background: #fff; border: 1px solid rgb(31 29 82 / 0.25); border-radius: 12px; padding: 14px 18px; max-width: 460px; margin: 12px auto 0; }
+.as-scherm { background: #fff; border: 1px solid color-mix(in srgb, var(--c-ink) 25%, transparent); border-radius: 12px; padding: 14px 18px; max-width: 460px; margin: 12px auto 0; }
 .as-scherm h4 { margin: 0 0 8px; font-size: 18px; }
 .as-regel { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-bottom: 1px solid #eee; font-size: 16px; }
 .as-verz { cursor: pointer; }
 .as-verz input { margin-right: 6px; }
 .as-totaal { border-bottom: 0; font-size: 18px; }
-.as-aanbod { margin-top: 12px; background: #f6f1e2; border-radius: 8px; padding: 8px 12px; }
+.as-aanbod { margin-top: 12px; background: #eef3fa; border-radius: 8px; padding: 8px 12px; }
 .as-aanbod p { margin: 0 0 6px; font-size: 15px; }
 .as-keuze { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.as-ja { background: var(--c-forest, #1f1d52); color: #fff; font-weight: 800; padding: 6px 14px; border-radius: 8px; font-size: 15px; }
-.as-ja.is-nee { background: #fff; color: var(--c-forest, #1f1d52); border: 2px solid var(--c-forest, #1f1d52); padding: 4px 12px; }
+.as-ja { background: var(--c-forest); color: #fff; font-weight: 800; padding: 6px 14px; border-radius: 8px; font-size: 15px; }
+.as-ja.is-nee { background: #fff; color: var(--c-forest); border: 2px solid var(--c-forest); padding: 4px 12px; }
 .as-nee-klein { font-size: 11px; color: #aaa; text-decoration: underline; }
-.as-betaal { margin-top: 12px; text-align: center; background: var(--c-sunflower, #f2b705); color: #1f1d52; font-weight: 800; padding: 10px; border-radius: 8px; font-size: 17px; }
+.as-betaal { margin-top: 12px; text-align: center; background: var(--c-sunflower); color: var(--c-ink); font-weight: 800; padding: 10px; border-radius: 8px; font-size: 17px; }
 .as-klein { margin: 6px 0 0; font-size: 11px; color: #aaa; }
 .as-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 6em; }
 @container dia (max-width: 700px) {

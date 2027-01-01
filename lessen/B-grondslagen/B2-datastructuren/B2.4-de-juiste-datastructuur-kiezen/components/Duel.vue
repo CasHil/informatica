@@ -73,7 +73,7 @@ function term(i: number, j: number): string {
 }
 .dl-kolommen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .dl-kolom {
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 14px 16px 18px;
   min-height: 190px;

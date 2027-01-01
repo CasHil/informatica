@@ -262,7 +262,7 @@ Casper (12 december 2026): leerlingen en docenten mogen op geen enkel moment twi
 - **Werkblad.** Eén handeling per vraag, met het werkwoord vooraan. De kop zegt wat je doet; `(vwo)`, `(havo)` of `(extra)` staat in de kop als een opdracht niet voor iedereen is. Geen labels voor de docent (traceren, vastzetting, RTTI, huiswerk). Een regel, formule of voorbeeld die de leerling nodig heeft, staat als kader bij de opdracht. Alles om in te vullen staat op het blad. Hoogstens zeven opdrachten.
 - **Lesplan.** De elf koppen blijven. Spreek de docent aan met "je". Elk deel bij een slide begint met `**Slide 8, 6 minuten.**`. Hoogstens drie zinnen per alinea; stappen als genummerde lijst. Niets dubbel, geen verantwoording die de docent niet nodig heeft. Wat vervalt bij tijdgebrek staat als kader `> **Loopt de les uit?** …` onder het lesverloop.
 - **Geen "verzonnen".** Een app, persoon of dataset in een voorbeeld hoeft dat label niet.
-- **Kleuren.** Decks en visualisaties gebruiken het merk van de site (indigo, crème, zonnebloem; `addon/styles/merk.css`). Noem in tekst geen kleur die op het scherm anders is.
+- **Kleuren.** Decks en visualisaties gebruiken het merk van de site (wit, donkerblauw en lichtblauw; `addon/styles/merk.css`). Noem in tekst geen kleur die op het scherm anders is.
 
 De brief voor een ronde over bestaande lessen is [`briefs/helderheid.md`](briefs/helderheid.md); het voorbeeld is B1.3.
 

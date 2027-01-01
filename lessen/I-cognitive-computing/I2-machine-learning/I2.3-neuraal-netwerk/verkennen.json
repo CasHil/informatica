@@ -44,8 +44,8 @@
         "antwoord": "Hoogstens 3 van de 4. Van alle 343 standen met knoppen van −3 tot en met 3 werken er 10 voor EN, 14 voor OF en 0 voor XOR."
       },
       {
-        "vraag": "Waarom lukt XOR nooit? Kijk naar de gele hoeken in het vierkant.",
-        "antwoord": "De gele hoeken, (0, 1) en (1, 0), liggen schuin tegenover elkaar. Een neuron trekt één rechte lijn, en geen rechte lijn scheidt die twee van de andere twee."
+        "vraag": "Waarom lukt XOR nooit? Kijk naar de blauwe hoeken in het vierkant.",
+        "antwoord": "De blauwe hoeken, (0, 1) en (1, 0), liggen schuin tegenover elkaar. Een neuron trekt één rechte lijn, en geen rechte lijn scheidt die twee van de andere twee."
       }
     ],
     "kern": "Eén neuron trekt één rechte lijn door het vierkant van de invoeren. Wat je met één lijn kunt scheiden (EN, OF) lukt, wat dat niet kan (XOR) lukt niet."
@@ -130,7 +130,7 @@
     "component": "Xor3D",
     "slug": "een-verborgen-neuron",
     "titel": "Een verborgen neuron",
-    "intro": "Kan XOR met één plat vlak? Op de grond liggen de invoeren: geel moet 1 geven. Klik op **Start** en sleep om te draaien.",
+    "intro": "Kan XOR met één plat vlak? Op de grond liggen de invoeren: blauw moet 1 geven. Klik op **Start** en sleep om te draaien.",
     "begrippen": [
       {
         "term": "Neuron",

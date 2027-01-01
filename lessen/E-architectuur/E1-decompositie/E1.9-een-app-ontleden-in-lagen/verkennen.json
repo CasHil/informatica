@@ -3,7 +3,7 @@
     "component": "AppReis",
     "slug": "van-tik-naar-server-en-terug",
     "titel": "Van tik naar server en terug",
-    "intro": "Wat gebeurt er allemaal na één tik op je rooster? Je ziet een telefoon, het netwerk en een server. Klik op **Start**, dan op **Volgende**, en kijk wat geel wordt.",
+    "intro": "Wat gebeurt er allemaal na één tik op je rooster? Je ziet een telefoon, het netwerk en een server. Klik op **Start**, dan op **Volgende**, en kijk wat blauw wordt.",
     "opdrachten": [
       {
         "vraag": "Welk onderdeel merkt je tik als eerste? Voorspel het, klik daarna op **Start** en dan op **Volgende**.",

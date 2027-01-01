@@ -104,7 +104,7 @@ function opnieuw() {
   padding: 6px 12px;
   border: 0;
   border-radius: var(--r-sm);
-  background: #F3EDDD;
+  background: var(--c-track);
   color: var(--c-ink);
   box-shadow: inset 0 0 0 2px var(--c-sage);
 }
@@ -114,7 +114,7 @@ function opnieuw() {
 .zd-tabel td, .zd-tabel th { font-family: var(--f-mono); padding: 6px 16px 6px 8px; }
 .zd-tabel th { font-family: var(--f-sans); }
 .zd-tabel tr.is-goed td { background: transparent; }
-.zd-tabel tr.is-fout td { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
+.zd-tabel tr.is-fout td { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); color: var(--c-ink); font-weight: 700; }
 .zd-tabel tr.is-fout td:first-child { border-radius: var(--r-sm) 0 0 var(--r-sm); }
 .zd-tabel tr.is-fout td:last-child { border-radius: 0 var(--r-sm) var(--r-sm) 0; }
 .zd-uitslag { font-family: var(--f-sans) !important; }

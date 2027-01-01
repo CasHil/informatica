@@ -118,7 +118,7 @@ const compleet = computed(() => beeld.value.binnen.length === woorden.length)
           <span class="rd-label">terug</span>
           <span v-for="s in beeld.terug" :key="'t' + s.nr" class="rd-chip is-ok" :class="{ 'is-kwijt': s.kwijt }">ok {{ s.nr }}</span>
         </div>
-        <p class="rd-kwijt-uitleg">Geel en doorgestreept: kwijt</p>
+        <p class="rd-kwijt-uitleg">Blauw en doorgestreept: kwijt</p>
       </div>
       <div class="rd-kolom">
         <div v-for="(w, i) in woorden" :key="i" class="rd-vak" :class="{ 'is-binnen': beeld.binnen.includes(i), 'is-leeg': !beeld.binnen.includes(i) }">

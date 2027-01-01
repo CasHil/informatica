@@ -75,7 +75,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 1. Slide 3: vier onvoldoendes, alleen met nummers. Welke leerling, welk vak? Tweetallen zoeken het op in de tabellen op het werkblad (opdracht 1), 5 minuten.
 2. Loop rond en kijk hoe ze zoeken. Bijna iedereen zet een vinger op het nummer en zoekt dat in de andere tabel.
-3. Slide 4, 3 minuten: laat een leerling vertellen hoe hij zocht. Laat per klik eerst voorspellen welke rij de partner is, en klik dan: de partners worden geel en de gecombineerde rij komt in het resultaat.
+3. Slide 4, 3 minuten: laat een leerling vertellen hoe hij zocht. Laat per klik eerst voorspellen welke rij de partner is, en klik dan: de partners worden blauw en de gecombineerde rij komt in het resultaat.
 4. Slide 5: een leerling zegt de zin "rijen met dezelfde sleutel horen bij elkaar" in eigen woorden.
 
 Verwacht bij opdracht 1: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica. Vragen die helpen: "Hoe weet je dat het Daan is?" "Waarom staat Ravi twee keer?"
@@ -90,7 +90,7 @@ De zinnen per klik staan in de notities. Bij klik 2 zeg je ook dat de volgorde r
 
 **Slide 9, 3 minuten.** Een tweede JOIN. Klik 1: "Ik wil ook de naam van het vak. Zelfde patroon: JOIN, dan ON, nu met vak_id." Klik 2 en 3: de starttabel (cijfers, met beide nummers) en pas dan SELECT.
 
-Noem bij elke regel de waarden hardop, bijvoorbeeld "leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan". Kan een leerling de ON-regel niet aanwijzen, ga dan terug naar de gele rijen van slide 4.
+Noem bij elke regel de waarden hardop, bijvoorbeeld "leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan". Kan een leerling de ON-regel niet aanwijzen, ga dan terug naar de blauwe rijen van slide 4.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Wat komt er na ON om cijfers en leerlingen te koppelen? | B (`cijfers.leerling_id = leerlingen.leerling_id`) | 2 | Slide 4 opnieuw: "Welke twee kolommen hebben dezelfde waarde in de gele rijen?" |
+| 1 | 8 | Wat komt er na ON om cijfers en leerlingen te koppelen? | B (`cijfers.leerling_id = leerlingen.leerling_id`) | 2 | Slide 4 opnieuw: "Welke twee kolommen hebben dezelfde waarde in de blauwe rijen?" |
 | 1b | 8 | Is `WHERE cijfers.cijfer < 5.5` de regel die zegt welke rijen bij elkaar horen? (ja of nee) | Nee | 2 | Zeg: dat is `WHERE`, en dat kiest rijen; de koppelregel staat na `ON` |
 | 1c | 8 | Verandert een `JOIN` de tabel `cijfers`? (ja of nee) | Nee | 1 | Zeg: het resultaat is een antwoord, geen nieuwe tabel |
 | 2 | 10 | Wat is de ON-regel om de vaknaam bij elk cijfer te krijgen? | C (`cijfers.vak_id = vakken.vak_id`) | 1 en 2 | Slide 4, klik 3 (Ravi, Engels): "Welk getal in cijfers verwijst naar vakken?" |
@@ -164,7 +164,7 @@ Na de les: vraag 1 goed … %. Vraag 2: goed … %, "het koppelt de tabellen" �
 - **Havo:** `JOIN` met twee en drie tabellen, met `WHERE`, `ORDER BY` en `GROUP BY`, en begrijpen dat rijen zonder partner wegvallen. Slide 13 is kijken, niet leren.
 - **Vwo:** daarnaast `LEFT JOIN`, `COUNT(*)` tegenover `COUNT(kolom)`, en in 5d een voorwaarde in `ON` tegenover `WHERE`. Het woord `NULL` mag vallen: een lege waarde.
 - **Sneller klaar:** 4d (havo) of 5d (vwo), of thuis opdracht 6 op de computer.
-- **Meer steun nodig:** opdracht 1 en 2 nog een keer, met de gele rijen van slide 4 erbij.
+- **Meer steun nodig:** opdracht 1 en 2 nog een keer, met de blauwe rijen van slide 4 erbij.
 
 ## Misconcepties
 

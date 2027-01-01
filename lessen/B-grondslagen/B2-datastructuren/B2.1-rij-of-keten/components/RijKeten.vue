@@ -376,7 +376,7 @@ const pijlen = computed(() => {
 .rk-is-nieuw { background: var(--c-forest) !important; color: var(--c-cream) !important; }
 .rk-is-nieuw .rk-wijzer { background: var(--c-sage); color: var(--c-forest); }
 .rk-is-kijk { background: var(--c-sunflower) !important; color: var(--c-ink) !important; }
-.rk-is-bezocht { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.rk-is-bezocht { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .rk-etiket {
   position: absolute;
   font-size: 18px;

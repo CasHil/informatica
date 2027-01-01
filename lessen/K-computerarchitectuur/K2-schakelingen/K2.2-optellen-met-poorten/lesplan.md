@@ -169,4 +169,4 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13, niet eerder: het kader verklapt XOR.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4b (mag thuis).
-- Slide 8 en 11 tekenen de poorten in dezelfde vorm als K2.1, met de naam erin. Een draad met een 1 is dik en donker, een draad met een 0 dun en lichtpaars.
+- Slide 8 en 11 tekenen de poorten in dezelfde vorm als K2.1, met de naam erin. Een draad met een 1 is dik en donker, een draad met een 0 dun en lichtgrijs.

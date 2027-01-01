@@ -336,7 +336,7 @@ def inloggen(naam, pin):
 <Vangnet :standen="standenC" :maat="16" :nummers="false" kolommen="minmax(0, 2.2fr) minmax(0, 1fr)" />
 
 <!--
-DICHTEN (0:30 tot 0:37). Eén klik per stand; de gele stukken zijn nieuw. Daarna werken de leerlingen in hun eigen kluis. Eerst twee minuten uitleg, dan vijf minuten zelf aan het werk, met deze slide aan.
+DICHTEN (0:30 tot 0:37). Eén klik per stand; de blauwe stukken zijn nieuw. Daarna werken de leerlingen in hun eigen kluis. Eerst twee minuten uitleg, dan vijf minuten zelf aan het werk, met deze slide aan.
 Klik 0: "Dit is mijn kluis. Alle tests groen." Klik 1: "Gat 1: allebei dezelfde melding. Kijk: twee tests worden rood. Is de code fout? Nee: de eis is veranderd. De oude tests beschreven het gat." Klik 2: "Ik pas de tests aan de nieuwe eis aan. Nu weer groen." Klik 3: "Gat 2: een teller per naam. Drie fouten, dan blokkeert hij. Ook een nieuwe test erbij, want die eis ontbrak."
 Ik let op bij klik 3: de teller wordt ook voor namen die niet bestaan bijgehouden. Anders zou "Geblokkeerd" verraden wie een account heeft. Ik vraag: "Waarom telt hij ook namen die niet bestaan?" Dat is het eerste gat dat terugkomt.
 Een dictionary kun je op zijn plaats veranderen, dus je hoeft er geen `global` voor te schrijven. Vraagt een leerling waarom, dan zeg ik dat je hem niet opnieuw maakt (D1.12).

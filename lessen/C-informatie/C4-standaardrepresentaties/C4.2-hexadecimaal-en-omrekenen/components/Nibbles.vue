@@ -47,7 +47,7 @@ const zeg = computed(() => {
       `${props.bits.length} bits achter elkaar. Veel te lang om foutloos over te schrijven.`,
       'Verdeel de bits in groepjes van vier.',
       'Elk groepje is een getal van 0 tot en met 15.',
-      'Een groepje van 10 tot en met 15 is een getal van twee cijfers, in geel. Dan weet je niet meer waar het ene groepje ophoudt en het volgende begint.',
+      'Een groepje van 10 tot en met 15 is een getal van twee cijfers, in het blauw. Dan weet je niet meer waar het ene groepje ophoudt en het volgende begint.',
       'Geef elk getal van 0 tot en met 15 één eigen teken. Na de 9 komen de letters A tot en met F.',
     ][s]
   }
@@ -97,7 +97,7 @@ const zeg = computed(() => {
 .nb-rij:not(.is-verdeeld) .nb-regel,
 .nb-rij:not(.is-verdeeld) .nb-teken { min-width: 0; padding: 0; }
 .nb-groep.is-verdeeld.is-even { background: var(--c-sage); }
-.nb-groep.is-nu { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.nb-groep.is-nu { box-shadow: 0 0 0 4px var(--c-lijn); }
 .slidev-layout .nb-bits {
   font-family: var(--f-mono);
   font-size: 38px;

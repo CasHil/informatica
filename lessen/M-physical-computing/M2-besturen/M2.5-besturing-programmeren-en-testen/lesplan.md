@@ -77,7 +77,7 @@ Vraag daarna: "Drie losse `if`'s onder elkaar, en meer dan één voorwaarde is w
 
 1. Vraag vóór klik 3: "Meting 3 is 20,2. Aan of uit?" Links uit, rechts nog aan.
 2. Vraag vóór klik 6: "19,8. Aan of uit?" Bij meting 2 was dat aan, nu rechts uit.
-3. Klik 8: de gele rijen. "Dezelfde meting, twee antwoorden. Wat weet de besturing rechts wat links niet weet?"
+3. Klik 8: de blauwe rijen. "Dezelfde meting, twee antwoorden. Wat weet de besturing rechts wat links niet weet?"
 4. Slide 4: een toestand is het geheugen van de besturing.
 
 Helpende vraag: "Wat gebeurt er als je het geheugen weghaalt?" De verwarming schakelt dan 115 keer in plaats van 21 keer.

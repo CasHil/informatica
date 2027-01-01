@@ -68,7 +68,7 @@
     "dia": 10,
     "slug": "schakeling-doorrekenen",
     "titel": "Een schakeling doorrekenen",
-    "intro": "Welke draden worden geel, en brandt de lamp? Je ziet drie schakelaars en drie poorten. Klik op **Start** en daarna op **Volgende**.",
+    "intro": "Welke draden worden blauw, en brandt de lamp? Je ziet drie schakelaars en drie poorten. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -84,7 +84,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een dikke gele draad voert een 1, een dunne blauwe draad een 0. Een lichtpaarse draad is nog niet uitgerekend."
+        "uitleg": "Een dikke blauwe draad voert een 1, een dunne grijze draad een 0. Een lichtgrijze draad is nog niet uitgerekend."
       }
     ],
     "opdrachten": [
@@ -156,7 +156,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een dikke gele draad voert een 1, een dunne blauwe draad een 0. Een lichtpaarse draad is nog niet uitgerekend."
+        "uitleg": "Een dikke blauwe draad voert een 1, een dunne grijze draad een 0. Een lichtgrijze draad is nog niet uitgerekend."
       }
     ],
     "opdrachten": [

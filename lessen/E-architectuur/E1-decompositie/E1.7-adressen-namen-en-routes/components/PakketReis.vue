@@ -149,7 +149,7 @@ function uit(k: Knoop) { return b.value.kruis && k === 'r2' }
 .pr-svg { display: block; }
 .pr-lijn { stroke: var(--c-sage); stroke-width: 4; transition: stroke 0.4s ease; }
 .pr-lijn.is-pad { stroke: var(--c-forest); stroke-width: 6; }
-.pr-lijn.is-dns { stroke: var(--c-sunflower); stroke-width: 6; }
+.pr-lijn.is-dns { stroke: var(--c-lijn); stroke-width: 6; }
 .pr-knoop { fill: var(--c-sage); transition: fill 0.4s ease; }
 .pr-knoop.is-hier { fill: var(--c-forest); }
 .pr-knoop.is-dns { fill: var(--c-sunflower); }

@@ -56,7 +56,7 @@ const kleur = (regel: string) => kleurPython(regel, 'st')
 
 <template>
   <div class="st">
-    <div class="st-code">
+    <div class="les-spoorcode st-code">
       <div
         v-for="(r, i) in regels"
         :key="i"
@@ -108,14 +108,6 @@ const kleur = (regel: string) => kleurPython(regel, 'st')
   margin-top: 2px;
   align-items: start;
 }
-.st-code {
-  font-family: var(--f-mono);
-  font-size: 18px;
-  line-height: 1.5;
-  background: #F3EDDD;
-  border-radius: var(--r-sm);
-  padding: 10px 0;
-}
 .st-regel {
   display: flex;
   padding: 0 14px 0 0;
@@ -154,7 +146,7 @@ const kleur = (regel: string) => kleurPython(regel, 'st')
 }
 .slidev-layout .st-tabel th:first-child { font-family: var(--f-sans); }
 .slidev-layout .st-tabel td.st-ronde { color: var(--c-moss); font-weight: 700; }
-.slidev-layout .st-tabel tr.is-leeg td.st-ronde { color: #5f5d84; font-weight: 400; }
+.slidev-layout .st-tabel tr.is-leeg td.st-ronde { color: var(--c-muted); font-weight: 400; }
 .st-cel {
   display: inline-block;
   min-width: 2.4em;

@@ -106,7 +106,7 @@ const streep = ['none', 'none', 'none', '8 6']
 .rs-rij.is-zicht { opacity: 1; }
 .rs-rij span { padding: 6px; min-height: 52px; }
 .rs-rij .rs-etiket { font-weight: 700; color: var(--c-moss); }
-.rs-rij .is-oorzaak { box-shadow: inset 0 0 0 3px var(--c-sunflower); border-radius: 4px; }
+.rs-rij .is-oorzaak { box-shadow: inset 0 0 0 3px var(--c-lijn); border-radius: 4px; }
 .rs-grafiek { display: block; width: 880px; height: 150px; margin-top: 0; }
 .rs-raster { stroke: var(--c-sage); stroke-width: 1; }
 .rs-band { fill: var(--c-sunflower); opacity: 0; transition: opacity 0.4s; }
@@ -122,7 +122,7 @@ const streep = ['none', 'none', 'none', '8 6']
 .slidev-layout p.rs-zin { font-size: 22px; margin: 6px 0 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.rs-zin.is-zicht { opacity: 1; }
 .rs-idee { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px; }
-.rs-kaart { font-size: 19px; line-height: 1.25; padding: 10px 14px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.rs-kaart { font-size: 19px; line-height: 1.25; padding: 10px 14px; background: var(--c-track); border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .rs-kaart b { display: block; color: var(--c-forest); font-size: 17px; margin-bottom: 2px; }
 .rs-kaart.is-zicht { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .rs-rij, .rs-lijn, .rs-punt, .rs-band, .rs-kaart, .rs-kop b, .slidev-layout p.rs-zin { transition: none; } }

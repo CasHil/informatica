@@ -77,7 +77,7 @@ Vraag daarna mondeling: "In welk van de vier processen, waarnemen, leren, redene
 
 Helpende vragen: "Kan iemand de regel opschrijven?", "Hoe erg is één fout?" en "Wie wordt er geraakt?"
 
-**Slide 9, 5 minuten.** 24 besluiten van vroeger over een talentprogramma. Elk blokje is een leerling; geel is toegelaten.
+**Slide 9, 5 minuten.** 24 besluiten van vroeger over een talentprogramma. Elk blokje is een leerling; blauw is toegelaten.
 
 1. Vraag vóór klik 1: "Als een model hiervan leert, waar kijkt het dan naar?"
 2. Klik 1, per wijk: A 9 van 12, B 3 van 12.

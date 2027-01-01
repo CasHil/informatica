@@ -3,7 +3,7 @@
  * Een programma met klassen stap voor stap uitvoeren. Links de code met de regel die nu draait,
  * rechts elk object als een kaart met zijn attributen. Aan een kaart hangen naamkaartjes:
  * de namen waarmee het programma bij dat object kan (het naamkaartje uit D1.13). Tijdens een
- * methode hangt er een geel kaartje `self` aan het object waar de methode voor werkt.
+ * methode hangt er een blauw kaartje `self` aan het object waar de methode voor werkt.
  * Eén klik per stap. Het beeld hangt alleen af van het kliknummer.
  * Dit onderdeel staat in D1.26 en D1.27 (zelfde bestand).
  *
@@ -23,7 +23,7 @@
  *   erin. Een attribuut dat een ander object vasthoudt: { naar: 'b' }. Een lijst objecten:
  *   [{ naar: 'b' }, { naar: 'c' }]. Een lege lijst: [].
  * - `hang`: naamkaartjes die aan een object komen te hangen (naam: object-id) of verdwijnen (naam: null).
- *   Een naam die met `self` begint, is het gele kaartje van een methode (`self2` toont ook "self").
+ *   Een naam die met `self` begint, is het blauwe kaartje van een methode (`self2` toont ook "self").
  * - `vars`: losse vakjes (parameters, gewone variabelen). Waarde null haalt het vakje weg.
  * - `wacht`: regels met een bladwijzer in deze stap (de aanroep die op een methode wacht).
  * - `geeft`: de waarde die met return teruggaat. `uit`: tekst op het scherm. `zeg`: de hardop-denkzin.
@@ -109,7 +109,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
 
 <template>
   <div class="os" :class="{ 'is-klein': klein }">
-    <div class="os-code">
+    <div class="les-spoorcode os-code">
       <div
         v-for="(r, i) in regels"
         :key="i"
@@ -203,14 +203,6 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   gap: 10px 26px;
   align-items: start;
 }
-.os-code {
-  font-family: var(--f-mono);
-  font-size: 18px;
-  line-height: 1.5;
-  background: #F3EDDD;
-  border-radius: var(--r-sm);
-  padding: 10px 0;
-}
 .os.is-klein .os-code { font-size: 16px; line-height: 1.4; padding: 8px 0; }
 .os-regel {
   display: flex;
@@ -220,7 +212,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   border-left: 5px solid transparent;
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
-.os-regel.is-bladwijzer { border-left-color: var(--c-sunflower); }
+.os-regel.is-bladwijzer { border-left-color: var(--c-lijn); }
 .os-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
 .os-nr {
   width: 2em;
@@ -231,7 +223,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   user-select: none;
 }
 .os-regel.is-bladwijzer .os-nr { color: var(--c-ink); opacity: 1; font-weight: 700; }
-.os-regel.is-bladwijzer .os-bron { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
+.os-regel.is-bladwijzer .os-bron { box-shadow: inset 0 -3px 0 var(--c-lijn); }
 .os-bron b { font-weight: 700; color: var(--c-forest); }
 .os-tekst { color: var(--c-moss); }
 .os-commentaar { color: var(--c-moss); }
@@ -259,7 +251,7 @@ const kleur = (regel: string) => kleurPython(regel, 'os')
   overflow: hidden;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
-.os-kaart.is-bezig { border-color: var(--c-sunflower); box-shadow: 0 0 0 2px var(--c-sunflower); }
+.os-kaart.is-bezig { border-color: var(--c-lijn); box-shadow: 0 0 0 2px var(--c-lijn); }
 .os-klasse {
   display: flex;
   justify-content: space-between;

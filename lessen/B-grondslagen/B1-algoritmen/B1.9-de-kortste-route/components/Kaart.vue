@@ -253,17 +253,17 @@ const breedte = computed(() => props.breed ?? (props.tabel ? 500 : 640))
 .kk-kant.is-actief { stroke: var(--c-moss); stroke-width: 6; }
 .kk-kant.is-pad { stroke: var(--c-forest); stroke-width: 7; }
 .kk-kant.is-oud { stroke: var(--c-moss); stroke-width: 5; stroke-dasharray: 3 9; }
-.kk-kant.is-route { stroke: var(--c-sunflower); stroke-width: 8; }
+.kk-kant.is-route { stroke: var(--c-lijn); stroke-width: 8; }
 .kk-gewichtvak { fill: var(--c-cream); }
 .kk-gewicht { font-family: var(--f-sans); font-size: 20px; font-weight: 700; fill: var(--c-ink); }
 .kk-knoop { fill: var(--c-sage); stroke: var(--c-forest); stroke-width: 3; transition: fill 0.35s ease; }
 .kk-knoop.is-vast { fill: var(--c-forest); }
 .kk-knoop.is-pad { fill: var(--c-moss); }
-.kk-knoop.is-huidig { stroke: var(--c-sunflower); stroke-width: 6; }
+.kk-knoop.is-huidig { stroke: var(--c-lijn); stroke-width: 6; }
 .kk-naam { font-family: var(--f-sans); font-size: 22px; font-weight: 900; fill: var(--c-ink); }
 .kk-naam.is-vast, .kk-naam.is-pad { fill: var(--c-cream); }
 .kk-badge { fill: var(--c-cream); stroke: var(--c-moss); stroke-width: 2.5; }
-.kk-badge.is-vast { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
+.kk-badge.is-vast { fill: var(--c-sunflower); stroke: var(--c-lijn); }
 .kk-badgetekst { font-family: var(--f-sans); font-size: 20px; font-weight: 700; fill: var(--c-ink); }
 .slidev-layout p.kk-zeg { font-size: 22px; line-height: 1.3; min-height: 2.7em; margin: 6px 0 0; max-width: 820px; }
 .slidev-layout table.kk-tabel { font-size: 22px; margin-top: 6px; }

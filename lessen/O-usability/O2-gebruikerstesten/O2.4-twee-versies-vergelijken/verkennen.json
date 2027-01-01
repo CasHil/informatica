@@ -3,7 +3,7 @@
     "component": "Identiek",
     "slug": "toeval-in-testresultaten",
     "titel": "Toeval in testresultaten",
-    "intro": "Hoe vaak lijkt een knop beter dan precies dezelfde knop? Elke stip is een gebruiker, gevuld is gelukt; geel is B minstens 2 hoger, donker A. Klik op **Start** en daarna op **Volgende**.",
+    "intro": "Hoe vaak lijkt een knop beter dan precies dezelfde knop? Elke stip is een gebruiker, gevuld is gelukt; blauw is B minstens 2 hoger, donker A. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -105,7 +105,7 @@
     "component": "Groepsgrootte",
     "slug": "hoeveel-gebruikers-heb-je-nodig",
     "titel": "Hoeveel gebruikers heb je nodig",
-    "intro": "Hoeveel testers heb je nodig om toeval uit te sluiten? A haalt steeds 60% en B 80%, en de gele lijn is 5%. Klik op **Start**, voorspel de volgende rij en klik op **Volgende**.",
+    "intro": "Hoeveel testers heb je nodig om toeval uit te sluiten? A haalt steeds 60% en B 80%, en de blauwe lijn is 5%. Klik op **Start**, voorspel de volgende rij en klik op **Volgende**.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -117,9 +117,9 @@
       }
     ],
     "onderschriften": [
-      "10 gebruikers per versie: A haalt 6 en B haalt 8. De kans dat toeval alleen dit verschil geeft is 31,4%, bijna één op de drie. Dat is ver boven de gele lijn van 5%.",
+      "10 gebruikers per versie: A haalt 6 en B haalt 8. De kans dat toeval alleen dit verschil geeft is 31,4%, bijna één op de drie. Dat is ver boven de blauwe lijn van 5%.",
       "20 gebruikers per versie: A haalt 12 en B haalt 16. Dat is nog steeds 60% tegen 80%, maar de kans door toeval is nu 15,0%.",
-      "50 gebruikers per versie: A haalt 30 en B haalt 40. De kans door toeval is 2,4% en komt onder de gele lijn van 5%. Het verschil is aangetoond.",
+      "50 gebruikers per versie: A haalt 30 en B haalt 40. De kans door toeval is 2,4% en komt onder de blauwe lijn van 5%. Het verschil is aangetoond.",
       "100 gebruikers per versie: A haalt 60 en B haalt 80. De kans door toeval is nog maar 0,16%. Het verschil is gelijk gebleven, we zijn alleen zekerder."
     ],
     "opdrachten": [
@@ -132,7 +132,7 @@
         "antwoord": "Bij 20 per versie 15,0%, bij 50 per versie 2,4% en bij 100 per versie 0,16%. De kans zakt steeds verder, terwijl het verschil (20 procentpunt) hetzelfde blijft."
       },
       {
-        "vraag": "Bij welke aantallen valt de kans onder de gele lijn van 5%?",
+        "vraag": "Bij welke aantallen valt de kans onder de blauwe lijn van 5%?",
         "antwoord": "Bij 50 en bij 100 per versie. Pas dan is het verschil aangetoond."
       }
     ],

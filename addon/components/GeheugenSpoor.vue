@@ -100,7 +100,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 
 <template>
   <div class="gs" :class="{ 'is-smal': zonderGeheugen }">
-    <div class="gs-code">
+    <div class="les-spoorcode gs-code">
       <div
         v-for="(r, i) in regels"
         :key="i"
@@ -173,14 +173,6 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   margin-top: 0;
   align-items: start;
 }
-.gs-code {
-  font-family: var(--f-mono);
-  font-size: 18px;
-  line-height: 1.5;
-  background: #F3EDDD;
-  border-radius: var(--r-sm);
-  padding: 10px 0;
-}
 .gs-regel {
   display: flex;
   align-items: center;
@@ -189,7 +181,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   border-left: 5px solid transparent;
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
-.gs-regel.is-bladwijzer { border-left-color: var(--c-sunflower); }
+.gs-regel.is-bladwijzer { border-left-color: var(--c-lijn); }
 .gs-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
 .gs-nr {
   width: 2.1em;
@@ -200,7 +192,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   user-select: none;
 }
 .gs-regel.is-bladwijzer .gs-nr { color: var(--c-ink); opacity: 1; font-weight: 700; }
-.gs-regel.is-bladwijzer .gs-bron { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
+.gs-regel.is-bladwijzer .gs-bron { box-shadow: inset 0 -3px 0 var(--c-lijn); }
 .gs-bron b { font-weight: 700; color: var(--c-forest); }
 .gs-tekst { color: var(--c-moss); }
 .gs-commentaar { color: var(--c-moss); }

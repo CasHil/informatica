@@ -116,21 +116,21 @@ const bandGegAan = computed(() => stap.value >= 4)
 <style scoped>
 .hd { width: 100%; max-width: 880px; }
 .hd-svg { width: 100%; height: auto; display: block; }
-.hd-band { fill: rgb(31 29 82 / 0.05); }
-.hd-band.is-hand { fill: rgb(242 183 5 / 0.18); }
-.hd-fase { font-size: 14px; font-weight: 800; fill: #5F5D84; }
-.hd-naam { font-size: 19px; font-weight: 800; fill: var(--c-ink, #1f1d52); }
-.hd-lijn { stroke: rgb(31 29 82 / 0.3); stroke-width: 3; stroke-dasharray: 3 6; }
-.hd-pijl { stroke: #1f1d52; stroke-width: 3; }
-.hd-pijl.is-terug { stroke: #4a4880; }
+.hd-band { fill: color-mix(in srgb, var(--c-ink) 5%, transparent); }
+.hd-band.is-hand { fill: color-mix(in srgb, var(--c-sunflower) 18%, transparent); }
+.hd-fase { font-size: 14px; font-weight: 800; fill: var(--c-muted); }
+.hd-naam { font-size: 19px; font-weight: 800; fill: var(--c-ink); }
+.hd-lijn { stroke: color-mix(in srgb, var(--c-ink) 30%, transparent); stroke-width: 3; stroke-dasharray: 3 6; }
+.hd-pijl { stroke: var(--c-ink); stroke-width: 3; }
+.hd-pijl.is-terug { stroke: var(--c-moss); }
 .hd-pijl.is-weg { stroke: #d62828; stroke-dasharray: 6 5; }
-.hd-punt { fill: #1f1d52; }
-.hd-punt.is-terug { fill: #4a4880; }
+.hd-punt { fill: var(--c-ink); }
+.hd-punt.is-terug { fill: var(--c-moss); }
 .hd-kruis { stroke: #d62828; stroke-width: 4; stroke-linecap: round; }
-.hd-label { font-size: 14.5px; font-weight: 700; fill: var(--c-ink, #1f1d52); }
+.hd-label { font-size: 14.5px; font-weight: 700; fill: var(--c-ink); }
 .hd-label.is-weg { fill: #A4262C; }
-.hd-label.is-wacht { fill: #7a4e00; }
-.hd-wacht { fill: #f2b705; }
+.hd-label.is-wacht { fill: #1a4a7d; }
+.hd-wacht { fill: var(--c-sunflower); }
 .is-nu .hd-pijl, .is-nu .hd-label { stroke-width: 4.5; }
 .is-nu .hd-label { font-size: 16px; }
 .hd-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }

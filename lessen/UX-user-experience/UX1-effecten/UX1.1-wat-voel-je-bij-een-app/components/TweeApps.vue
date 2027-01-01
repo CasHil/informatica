@@ -101,7 +101,7 @@ const apps = [
 .tw-tel.is-b .tw-knop { background: var(--c-ink); border-radius: 0; font-weight: 300; }
 .tw-knop.is-klein { align-self: flex-start; padding: 6px 22px; }
 .tw-vink { font-size: 56px !important; line-height: 1 !important; color: var(--c-forest); text-align: center; font-weight: 900; }
-.tw .is-lamp { outline: 4px solid var(--c-sunflower); outline-offset: 4px; background-color: rgba(242, 183, 5, 0.25); border-radius: 6px; }
+.tw .is-lamp { outline: 4px solid var(--c-lijn); outline-offset: 4px; background-color: color-mix(in srgb, var(--c-sunflower) 25%, transparent); border-radius: 6px; }
 .tw-tel.is-a .tw-knop.is-lamp { background-color: var(--c-moss); }
 .tw-tel.is-b .tw-knop.is-lamp { background-color: var(--c-ink); }
 .slidev-layout p.tw-bijschrift { text-align: center; font-size: 24px; min-height: 1.4em; margin-top: 18px; color: var(--c-forest); font-weight: 700; }

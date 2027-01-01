@@ -58,7 +58,7 @@ const tekst = computed(() => [
 .gv-vak.is-b .gv-naam { background: var(--c-moss); color: var(--c-cream); opacity: 1; }
 .gv-vak.is-c .gv-naam { background: var(--c-sunflower); color: var(--c-ink); opacity: 1; }
 .gv-vak.is-d .gv-naam { background: var(--c-ink); color: var(--c-cream); opacity: 1; }
-.gv-vak.is-geweigerd .gv-naam { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.gv-vak.is-geweigerd .gv-naam { box-shadow: 0 0 0 4px var(--c-lijn); }
 .gv-pijl { height: 38px; margin-top: 8px; opacity: 0; transition: opacity 0.3s ease; }
 .gv-pijl.is-aan { opacity: 1; }
 .gv-pijl-tekst { font-size: 20px; font-weight: 700; color: var(--c-forest); }

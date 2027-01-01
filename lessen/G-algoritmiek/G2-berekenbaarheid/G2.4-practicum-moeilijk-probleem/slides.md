@@ -130,7 +130,7 @@ clicks: 0
 
 <!--
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: de grens. "Haalbaar" is geen gevoel, het is een getal: de grootste n waarvoor alles proberen binnen de tijd klaar is die je kunt wachten. Vandaag nemen we een minuut.
-Ik wijs de gele lijn aan: 24 voorwerpen, 52 seconden. Eén voorwerp erbij is twee keer zoveel: 104 seconden, dus 25 is te veel.
+Ik wijs de blauwe lijn aan: 24 voorwerpen, 52 seconden. Eén voorwerp erbij is twee keer zoveel: 104 seconden, dus 25 is te veel.
 Controle van de voorspelling: 20 voorwerpen duurde echt 2,9 seconden (2,7 voorspeld). Dichtbij genoeg om de grens te bepalen. Op jullie computer is de grens misschien 23 of 25: dat is goed, de computer is anders.
 Wat hier niet bij komt: de grens van een dag (dat is de vwo-uitbreiding op het werkblad), en slimmere methoden dan alles proberen.
 -->

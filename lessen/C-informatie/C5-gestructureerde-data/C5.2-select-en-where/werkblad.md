@@ -261,7 +261,7 @@ Bij Query by Example vraag je iets door een formulier in te vullen. Elke kolom v
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Kijk naar de gele rijen. Wat hebben die leerlingen hetzelfde?
+- **Opdracht 1, hint 1.** Kijk naar de blauwe rijen. Wat hebben die leerlingen hetzelfde?
 - **Opdracht 1, hint 2.** Begin je vraag met "Geef de ... van de leerlingen die ...".
 - **Opdracht 2, hint 1.** Stel drie vragen: welke tabel, welke rijen, welke kolommen?
 - **Opdracht 2, hint 2.** Begin bij a met `FROM cijfers`. Moet 5.5 zelf meetellen?

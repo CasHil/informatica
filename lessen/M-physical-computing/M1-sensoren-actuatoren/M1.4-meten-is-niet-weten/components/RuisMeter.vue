@@ -129,8 +129,8 @@ const D = 34
 .rm-tik { font-size: 18px; text-anchor: middle; fill: var(--c-ink); font-variant-numeric: tabular-nums; }
 .rm-stip { fill: var(--c-sage); stroke: var(--c-forest); stroke-width: 2; }
 .rm-stip.is-nieuw { fill: var(--c-forest); }
-.rm-streep line { stroke: var(--c-sunflower); stroke-width: 5; stroke-dasharray: 10 6; }
-.rm-haak line { stroke: var(--c-sunflower); stroke-width: 5; }
+.rm-streep line { stroke: var(--c-lijn); stroke-width: 5; stroke-dasharray: 10 6; }
+.rm-haak line { stroke: var(--c-lijn); stroke-width: 5; }
 .rm-tekst { font-size: 22px; font-weight: 700; fill: var(--c-ink); }
 @container dia (max-width: 700px) {
   .rm-tekst { font-size: 20px; }

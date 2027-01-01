@@ -146,7 +146,7 @@ const wijzerPlek = computed(() => {
   font-family: var(--f-mono);
   font-size: 18px;
   line-height: 29px;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 10px 0;
 }

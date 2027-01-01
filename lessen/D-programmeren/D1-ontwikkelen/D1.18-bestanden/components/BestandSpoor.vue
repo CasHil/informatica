@@ -184,7 +184,7 @@ const uitvoer = computed(() => {
   font-family: var(--f-mono);
   font-size: 20px;
   line-height: 30px;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 10px 0;
 }

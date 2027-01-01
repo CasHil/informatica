@@ -118,7 +118,7 @@ function eenheid(m: number) {
   list-style: decimal;
   margin: 0;
   padding: 10px 12px 10px 2.2em;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   font-size: 20px;
   line-height: 1.35;
@@ -167,7 +167,7 @@ function eenheid(m: number) {
   color: var(--c-cream);
   transform: translateY(-5px);
 }
-.wg-munt.is-voorbij { background: transparent; color: #5F5D84; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.wg-munt.is-voorbij { background: transparent; color: var(--c-muted); outline: 2px dashed var(--c-muted); outline-offset: -2px; }
 .wg-munt.is-gegeven { background: var(--c-sunflower); }
 .wg-leeg { font-size: 18px; color: var(--c-moss); }
 .slidev-layout p.wg-gedachte {

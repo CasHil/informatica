@@ -89,8 +89,8 @@ function delen(i: number): { groot: string; klein: string } {
 .km-cel b { font-size: 19px; }
 .km-cel small { font-size: 13px; min-height: 17px; }
 .km-cel.is-opdracht { background: var(--c-forest); color: var(--c-cream); }
-.km-cel.is-van { box-shadow: 0 0 0 4px var(--c-sunflower); }
-.km-cel.is-cel { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.km-cel.is-van { box-shadow: 0 0 0 4px var(--c-lijn); }
+.km-cel.is-cel { box-shadow: 0 0 0 4px var(--c-lijn); }
 .km-cel.is-gevuld { background: var(--c-sunflower); color: var(--c-ink); }
 .km-cel.is-teller:not(.is-van) { box-shadow: 0 0 0 3px var(--c-moss); }
 .km-adres { font-size: 16px; font-weight: 700; color: var(--c-moss); margin-top: 2px; margin-bottom: 6px; }

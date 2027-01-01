@@ -81,7 +81,7 @@
     "dia": 9,
     "slug": "sprong-in-de-pijplijn",
     "titel": "Een sprong in de pijplijn",
-    "intro": "Wat doet een sprong met de pijplijn? Cel 1 bevat `SPRING 4`. Klik op **Start**; een gele rand betekent: weg ermee.",
+    "intro": "Wat doet een sprong met de pijplijn? Cel 1 bevat `SPRING 4`. Klik op **Start**; een blauwe rand betekent: weg ermee.",
     "opdrachten": [
       {
         "vraag": "Voorspel: welke cellen worden door de sprong overgeslagen? Klik tot klokslag 4.",

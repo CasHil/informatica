@@ -57,8 +57,8 @@ Volgorde in elke stap: eerst de afstand, met de snelheid van het begin van de st
 
 <!--
 ONTDEKKEN (0:07 tot 0:12). Ik bedien deze slide in het venster dat de klas ziet. Eerst voorspelt de klas, dan klik ik.
-De klas let hierop: hoe dicht het antwoord bij de gele lijn komt. Een leerling verklaart waarom 1 stap 0 meter geeft.
-Ik zeg: "In het echt valt de bal 4,9 meter in 1 seconde. Dat is de gele lijn." Ik klik op 1 stap: 0 meter. Dan klik ik op 2 stappen: 2,45 meter. Dat hebben de leerlingen net zelf uitgerekend, dus ik laat ze het zeggen.
+De klas let hierop: hoe dicht het antwoord bij de blauwe lijn komt. Een leerling verklaart waarom 1 stap 0 meter geeft.
+Ik zeg: "In het echt valt de bal 4,9 meter in 1 seconde. Dat is de blauwe lijn." Ik klik op 1 stap: 0 meter. Dan klik ik op 2 stappen: 2,45 meter. Dat hebben de leerlingen net zelf uitgerekend, dus ik laat ze het zeggen.
 Ik vraag: "Wat gebeurt er met 10 stappen?" Iedereen schrijft een getal op het wisbordje en houdt het tegelijk omhoog. Dan klik ik: 4,41. Ik vraag: "En met 100?" Ik klik: 4,85.
 Ik vraag door: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij 4,9. Maar de antwoorden komen nooit helemaal op 4,9.
 Ik vraag: "Is er een stap waarbij het precies klopt?" Nee, bij deze regel niet. Dat is niet erg: je kiest een stap die goed genoeg is. De volgende slides gaan over wat een kleinere stap kost.

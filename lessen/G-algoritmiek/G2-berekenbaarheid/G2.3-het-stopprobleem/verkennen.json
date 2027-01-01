@@ -3,7 +3,7 @@
     "component": "Hagelsteen",
     "slug": "het-3n-plus-1-programma",
     "titel": "Het 3n+1-programma",
-    "intro": "Hoeveel stappen kost het voordat een getal 1 is? Even getallen deelt het programma door 2, oneven doet het keer 3 plus 1. Klik op **Start** en daarna op **Volgende**; de gele stip is het hoogste getal.",
+    "intro": "Hoeveel stappen kost het voordat een getal 1 is? Even getallen deelt het programma door 2, oneven doet het keer 3 plus 1. Klik op **Start** en daarna op **Volgende**; de blauwe stip is het hoogste getal.",
     "props": {
       "starts": [
         6,

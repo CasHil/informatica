@@ -75,9 +75,9 @@ Had een deel van de klas op het exit-ticket van L1.1 alleen "een afspraak" gesch
 3. Slide 5, 3 minuten: drie rijen, één per klik. Vraag: "Waarom is regel 1 telkens anders en regel 2 niet?" (Een router kent alleen zijn buren.)
 4. Slide 6, 1 minuut: "Regel 1, 2 en 3 zijn de koppen van verbinding, internet en transport. Regel 4 hoort bij toepassing: dat is het bericht zelf." Zet op het bord: verbinding, internet, transport, toepassing. Vraag op het wisbordje: "Leest router-thuis regel 4, `GET /over.html`, ja of nee?" Goed: nee, een router leest alleen regel 1 en 2 (controle 1a).
 
-**Slides 12 en 14.** Laat de klas eerst voorspellen. Wijs aan waar ze op moeten letten: welk programma oplicht (slide 12) en welke rij geel wordt (slide 14). Laat daarna een leerling uitleggen waarom de browser ook een poort heeft, of waarom de browser niets merkt van een kabel.
+**Slides 12 en 14.** Laat de klas eerst voorspellen. Wijs aan waar ze op moeten letten: welk programma oplicht (slide 12) en welke rij blauw wordt (slide 14). Laat daarna een leerling uitleggen waarom de browser ook een poort heeft, of waarom de browser niets merkt van een kabel.
 
-**Verbinding:** koppel op slide 10 elke sprong aan het ontdekken: de gele rijen zijn de regels die een router leest, en de kop verbinding is regel 1, die steeds anders is.
+**Verbinding:** koppel op slide 10 elke sprong aan het ontdekken: de blauwe rijen zijn de regels die een router leest, en de kop verbinding is regel 1, die steeds anders is.
 
 ## Voordoen (hardop denken)
 
@@ -99,7 +99,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 11 | Wat is bij de server nog hetzelfde als bij Sam? | B (internet, transport en het bericht) | 2 | Slide 10, klik 1 en 2, met de vinger op de rij verbinding |
 | 3 | 13 | Welke kop kiest het programma? | D (transport) | 1 | Slide 12, klik 1 en 2: één adres, twee poorten |
 | 3b | 13 | Een stuk komt aan met poort 25. Krijgt het webprogramma het? (ja of nee) | Nee | 1 | Slide 12, klik 2: poort 25 is het mailprogramma |
-| 4 | 15 | Wat past een app aan voor een kabel? | A (niets, de lagen eronder regelen het) | 3 | Slide 14: welke rij is geel? |
+| 4 | 15 | Wat past een app aan voor een kabel? | A (niets, de lagen eronder regelen het) | 3 | Slide 14: welke rij is blauw? |
 
 Wat een fout antwoord betekent:
 

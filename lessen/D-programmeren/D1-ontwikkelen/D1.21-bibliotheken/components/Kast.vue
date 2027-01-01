@@ -113,7 +113,7 @@ const zeg = computed(() => [
   font-family: var(--f-mono);
   font-size: 20px;
   line-height: 1.5;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 10px 0;
   white-space: pre;
@@ -199,9 +199,9 @@ const zeg = computed(() => [
 .ka-doos.is-open .ka-chip { font-weight: 400; }
 .ka-doos.is-open .ka-chip.is-nu { font-weight: 700; }
 .ka-doos.is-weg { visibility: hidden; }
-.ka-doos.is-nu, .ka-doos.is-nieuw { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.ka-doos.is-nu, .ka-doos.is-nieuw { box-shadow: 0 0 0 4px var(--c-lijn); }
 .ka-doos.is-uit { background: transparent; color: var(--c-moss); outline: 2px dashed var(--c-moss); outline-offset: -2px; }
-.ka-doos.is-fout { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.ka-doos.is-fout { box-shadow: 0 0 0 4px var(--c-lijn); }
 .ka-plank {
   display: flex;
   align-items: center;

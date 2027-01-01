@@ -281,7 +281,7 @@ function opnieuw() { eigen.value = [] }
 .aut-label { font-size: var(--aut-label, 22px); font-weight: 700; fill: var(--c-moss); font-family: var(--f-sans); }
 .aut-pijl { fill: none; stroke: var(--c-forest); stroke-width: 3; transition: opacity 0.35s ease; }
 .aut-pijl.is-aan { stroke-width: 4.5; }
-.aut-gloed { fill: none; stroke: var(--c-sunflower); stroke-width: 12; stroke-linecap: round; opacity: 0.85; }
+.aut-gloed { fill: none; stroke: var(--c-lijn); stroke-width: 12; stroke-linecap: round; opacity: 0.85; }
 .aut-kop { fill: var(--c-forest); }
 
 .aut-band { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
@@ -298,8 +298,8 @@ function opnieuw() { eigen.value = [] }
   border-radius: var(--r-sm);
   transition: background 0.3s ease, opacity 0.3s ease;
 }
-.aut-cel.is-gelezen { background: transparent; color: #5F5D84; text-decoration: line-through; box-shadow: inset 0 0 0 2px #5F5D84; }
-.aut-cel.is-volgende, .aut-cel.is-laatste { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.aut-cel.is-gelezen { background: transparent; color: var(--c-muted); text-decoration: line-through; box-shadow: inset 0 0 0 2px var(--c-muted); }
+.aut-cel.is-volgende, .aut-cel.is-laatste { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 .aut-leeg { font-size: var(--t-caption); color: var(--c-moss); }
 .aut-melding { margin-left: 14px; font-size: 22px; font-weight: 800; color: var(--c-forest); }
 .aut-melding.is-ja { background: var(--c-sunflower); padding: 4px 14px; border-radius: var(--r-sm); }

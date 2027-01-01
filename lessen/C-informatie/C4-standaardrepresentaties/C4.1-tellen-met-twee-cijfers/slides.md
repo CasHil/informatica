@@ -202,7 +202,7 @@ clicks: 7
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: het aantal getallen bij n bits is 2 tot de macht n (2 ** n, uit D1.4). Eerst voorspellen: "Met 4 bits zijn het er 16. Hoeveel met 8?" Dan klikken.
-Klik per klik wijs ik op de gele rij: 2, 4, 8, 16 ... De klas let op die rij en een leerling verklaart waarom elke extra bit het aantal verdubbelt. Het grootste getal is steeds één minder dan het aantal, want 0 telt mee.
+Klik per klik wijs ik op de blauwe rij: 2, 4, 8, 16 ... De klas let op die rij en een leerling verklaart waarom elke extra bit het aantal verdubbelt. Het grootste getal is steeds één minder dan het aantal, want 0 telt mee.
 Bij 8 bits: 256 getallen, van 0 tot en met 255. Acht bits samen heten een byte. Dit is de eenheid waarin computers geheugen tellen.
 CONTROLE 3 op het wisbordje: "Is 1011 een byte, ja of nee?" (Nee: dat zijn vier bits; een byte heeft acht bits.) Wie ja schrijft, vraag ik: "Hoeveel bits telt een byte?"
 Niet in deze les: kilobyte, megabyte en gigabyte, en niet waarom het er acht zijn.
@@ -221,7 +221,7 @@ CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken:
 Weet je het meteen? "Schrijf erbij hoeveel bits je nodig hebt voor 1000 levels." (10)
 Wie 36 kiest, rekent 6 keer 6 (6 ** 2): de macht omgedraaid. Wie 12 kiest, rekent 6 keer 2. Wie 128 kiest, rekent 2 tot de macht 7: één bit te veel.
 Vervolgvraag: "En het grootste getal?" 63, niet 64. Dat komt terug in het exit-ticket (255 in plaats van 256).
-Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt van 2 tot 128.
+Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de blauwe rij loopt van 2 tot 128.
 -->
 
 ---

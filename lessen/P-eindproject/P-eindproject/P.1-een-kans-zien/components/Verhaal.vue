@@ -86,7 +86,7 @@ const stap = useStap(props)
   font-size: 28px;
   font-weight: 900;
   color: var(--c-forest);
-  border-left: 8px solid var(--c-sunflower);
+  border-left: 8px solid var(--c-lijn);
   padding-left: 16px;
   opacity: 0;
   transition: opacity 0.4s ease;

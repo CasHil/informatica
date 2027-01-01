@@ -69,8 +69,8 @@ clicks: 4
 ONTDEKKEN (0:04 tot 0:11). De acht rijen staan ook op het werkblad, opdracht 1.
 Eerst laat ik de klas lezen. Elk tweetal schrijft bij elke persoon één werkwoord: wat doet die persoon met de rijen? Drie minuten.
 Dit is de voorspelling: de klas schrijft eerst, ik laat daarna pas zien.
-Daarna klik ik per persoon: eerst vraag ik wat ze opschreven, dan onthul ik het antwoord. De gele rijen zijn de rijen die iemand nodig heeft.
-De klas let op: welke gele rijen heeft elke persoon nodig, en wat doet die persoon ermee? Een leerling verklaart: de rijen blijven gelijk, maar wat de persoon wil is anders.
+Daarna klik ik per persoon: eerst vraag ik wat ze opschreven, dan onthul ik het antwoord. De blauwe rijen zijn de rijen die iemand nodig heeft.
+De klas let op: welke blauwe rijen heeft elke persoon nodig, en wat doet die persoon ermee? Een leerling verklaart: de rijen blijven gelijk, maar wat de persoon wil is anders.
 Ik zeg nog niets over "doelen". Vragen die helpen: "Heeft de beheerder alle rijen nodig? En Noor?" "Wat is anders aan de kassa?"
 Let op de kassa: die doet iets zonder dat een mens kijkt.
 -->

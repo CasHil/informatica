@@ -239,7 +239,7 @@ Alle lijnen komen uit hetzelfde Python-programma met random.seed(212): 100 trekk
 Klik 1: nooit verkennen. Alle schattingen zijn 0, dus het systeem begint met A. Elke munt maakt A positief; zonder munt blijft A op 0 en gelijk aan B en C. In dit spel trekt het alle 100 keer A: 30 munten. In 1000 keer spelen gebeurt dat altijd: de gemiddelde opbrengst is 30. C probeert het systeem nooit.
 Klik 2: soms verkennen. Bij elke trekking 20 procent kans op een willekeurige automaat. 57 munten in dit spel, gemiddeld 57 over 1000 keer spelen. Het systeem vindt C.
 Klik 3: alleen verkennen (elke keer willekeurig). 52 in dit spel, gemiddeld 50. Het systeem leert wel, maar gebruikt niets van wat het leert.
-Ik vraag: "Waarom is de gele lijn beter dan beide andere?" Verkennen kost trekkingen, benutten levert munten op, je hebt beide nodig. Nu pas noem ik de woorden: verkennen en benutten.
+Ik vraag: "Waarom is de blauwe lijn beter dan beide andere?" Verkennen kost trekkingen, benutten levert munten op, je hebt beide nodig. Nu pas noem ik de woorden: verkennen en benutten.
 Ik ben eerlijk: dit is één begin (schattingen op 0). Met schattingen vanaf 0,5 probeert het systeem vanzelf alles één keer; het principe blijft: zonder verkennen zit je vast aan wat je eerst vond.
 -->
 

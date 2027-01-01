@@ -85,20 +85,20 @@ const RIJ = computed(() => (smal.value ? 86 : 46)) // narrow: every row is a car
 <style>
 .pr { margin-top: 6px; }
 .pr-notities { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 14px; }
-.pr-notitie { display: flex; gap: 10px; align-items: baseline; padding: 5px 10px; border-radius: var(--r-sm); background: #F3EDDD; font-size: 18px; line-height: 1.2; min-height: 40px; }
+.pr-notitie { display: flex; gap: 10px; align-items: baseline; padding: 5px 10px; border-radius: var(--r-sm); background: var(--c-track); font-size: 18px; line-height: 1.2; min-height: 40px; }
 .pr-notitie b { color: var(--c-forest); min-width: 1.4em; }
 .pr-matrix { position: relative; width: 846px; }
 .pr-kop, .pr-rij { position: absolute; left: 0; right: 0; display: grid; grid-template-columns: 34px 296px repeat(5, 54px) 84px 62px 62px; align-items: center; }
 .pr-kop { top: 0; height: 30px; font-size: 16px; font-weight: 700; color: var(--c-forest); border-bottom: 2px solid var(--c-forest); }
 .pr-kop .pr-tester:first-child { grid-column: 3; }
 .pr-tester { text-align: center; }
-.pr-rij { border-radius: var(--r-sm); background: #F3EDDD; transition: top 0.7s ease, opacity 0.4s, box-shadow 0.4s; }
-.pr-rij.is-grijs { color: #5F5D84; background: transparent; box-shadow: inset 0 0 0 2px #5F5D84; border-style: dashed; }
-.pr-rij.is-grijs .pr-letter, .pr-rij.is-grijs .pr-ernst, .pr-rij.is-grijs .pr-score { color: #5F5D84; }
+.pr-rij { border-radius: var(--r-sm); background: var(--c-track); transition: top 0.7s ease, opacity 0.4s, box-shadow 0.4s; }
+.pr-rij.is-grijs { color: var(--c-muted); background: transparent; box-shadow: inset 0 0 0 2px var(--c-muted); border-style: dashed; }
+.pr-rij.is-grijs .pr-letter, .pr-rij.is-grijs .pr-ernst, .pr-rij.is-grijs .pr-score { color: var(--c-muted); }
 .pr-rij.is-grijs .pr-naam { text-decoration: line-through; }
-.pr-rij.is-grijs .pr-cel i { border-color: #5F5D84; }
-.pr-rij.is-grijs .pr-cel i.is-aan { background: #5F5D84; }
-.pr-rij.is-ramp { box-shadow: 0 0 0 3px var(--c-sunflower); }
+.pr-rij.is-grijs .pr-cel i { border-color: var(--c-muted); }
+.pr-rij.is-grijs .pr-cel i.is-aan { background: var(--c-muted); }
+.pr-rij.is-ramp { box-shadow: 0 0 0 3px var(--c-lijn); }
 .pr-letter { font-weight: 900; color: var(--c-forest); text-align: center; font-size: 22px; }
 .pr-naam { font-size: 18.5px; line-height: 1.15; padding-right: 6px; }
 .pr-cel { display: flex; justify-content: center; }

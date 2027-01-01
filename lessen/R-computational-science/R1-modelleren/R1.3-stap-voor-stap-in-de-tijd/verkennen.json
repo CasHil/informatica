@@ -3,7 +3,7 @@
     "component": "StapGrootte",
     "slug": "de-tijdstap",
     "titel": "De tijdstap",
-    "intro": "Hoeveel stappen heeft de computer nodig? De gele lijn is de echte val van 1 seconde. Kies het aantal **tijdstappen**.",
+    "intro": "Hoeveel stappen heeft de computer nodig? De blauwe lijn is de echte val van 1 seconde. Kies het aantal **tijdstappen**.",
     "begrippen": [
       {
         "term": "Tijdstap",
@@ -92,7 +92,7 @@
       },
       {
         "vraag": "Is het antwoord van de computer te hoog of te laag?",
-        "antwoord": "Te laag: de lijn blijft onder de gele. De computer rekent elke stap met de snelheid van het begin, en die is te klein omdat de bal steeds sneller gaat."
+        "antwoord": "Te laag: de lijn blijft onder de blauwe. De computer rekent elke stap met de snelheid van het begin, en die is te klein omdat de bal steeds sneller gaat."
       },
       {
         "vraag": "Bij welke tijdstap zit de computer minder dan 10 centimeter naast het echte antwoord?",

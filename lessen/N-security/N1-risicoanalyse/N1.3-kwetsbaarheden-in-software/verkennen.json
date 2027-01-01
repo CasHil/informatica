@@ -76,7 +76,7 @@
     "opdrachten": [
       {
         "vraag": "Welke invoer geeft zonder controle een uitkomst zonder schade?",
-        "antwoord": "Alleen 2 (5.0). De andere vier zijn geel: 0 geeft 0.0 (gratis), -3 geeft -7.5 (het saldo gaat omhoog), 1000 geeft 2500.0 en 2.5 geeft 6.25."
+        "antwoord": "Alleen 2 (5.0). De andere vier zijn blauw: 0 geeft 0.0 (gratis), -3 geeft -7.5 (het saldo gaat omhoog), 1000 geeft 2500.0 en 2.5 geeft 6.25."
       },
       {
         "vraag": "Voorspel wat de versie met controle doet met -3, en ga dan naar stap 2.",
@@ -104,8 +104,8 @@
     ],
     "onderschriften": [
       "De invoer die door beide versies gaat: een gewone bestelling van 2 broodjes en vier vreemde.",
-      "Zonder controle rekent het programma alles gewoon uit. Alleen 2 geeft een bruikbare 5.0. Gratis (0.0), een negatief bedrag (-7.5), 2500.0 voor 1000 broodjes en 6.25 voor 2,5 broodje zijn geel: dit kan schade doen.",
-      "Met controle blijft 2 gewoon 5.0. Alles wat geen heel getal van 1 tot en met 10 is, geeft `ongeldig`. De gele uitkomsten zijn weg."
+      "Zonder controle rekent het programma alles gewoon uit. Alleen 2 geeft een bruikbare 5.0. Gratis (0.0), een negatief bedrag (-7.5), 2500.0 voor 1000 broodjes en 6.25 voor 2,5 broodje zijn blauw: dit kan schade doen.",
+      "Met controle blijft 2 gewoon 5.0. Alles wat geen heel getal van 1 tot en met 10 is, geeft `ongeldig`. De blauwe uitkomsten zijn weg."
     ]
   },
   {

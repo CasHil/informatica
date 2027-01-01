@@ -21,7 +21,7 @@
     ],
     "intro": "Wat moet een draaihek onthouden? Je ziet de twee **toestanden** en een rij **invoer**. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
-      "Het hek is dicht: de gele cirkel staat bij dicht. Onderaan staat de invoer, twaalf keer munt of duw. Bij elke stap wordt één symbool gelezen.",
+      "Het hek is dicht: de blauwe cirkel staat bij dicht. Onderaan staat de invoer, twaalf keer munt of duw. Bij elke stap wordt één symbool gelezen.",
       "Munt: het hek is dicht en een munt opent het. Nu is het hek open.",
       "Munt: het hek is al open, dus er verandert niets. De pijl loopt terug naar open.",
       "Duw: het hek is open en gaat dicht.",
@@ -93,7 +93,7 @@
     ],
     "intro": "Kan dezelfde druk steeds iets anders doen? Een lamp kan **uit**, **zacht** of **fel** zijn. Voorspel elke toestand en klik op **Start** en **Volgende**.",
     "onderschriften": [
-      "De lamp is uit: de gele cirkel staat bij uit. Onderaan staat de invoer: kort, kort, lang, kort, kort.",
+      "De lamp is uit: de blauwe cirkel staat bij uit. Onderaan staat de invoer: kort, kort, lang, kort, kort.",
       "Kort: de lamp is uit en gaat zacht branden.",
       "Kort: nu is de lamp zacht en dezelfde invoer brengt hem naar fel. Hetzelfde symbool, een andere uitkomst, want de toestand was anders.",
       "Lang: de lamp brandt fel en gaat uit.",

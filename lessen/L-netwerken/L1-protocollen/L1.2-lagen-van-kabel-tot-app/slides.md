@@ -172,8 +172,8 @@ clicks: 7
 <Reis />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:24). Bij elke klik hoort één denkstap. Vóór elke klik vraag ik: "Wat gaat er nu veranderen?" De klas voorspelt, ik klik. De klas let op de gele rijen (wat de router leest) en op welke kop nieuw is. Na klik 2 verklaart een leerling waarom het adres niet verandert. De reis loopt langs laptop van Sam, router thuis, router van de aanbieder, server.
-Klik 1: "Het pakketje is bij router-thuis. De router leest alleen verbinding en internet, de gele rijen. Hij ziet Aan 198.51.100.7 en kiest een buur. Hij zet er een nieuwe kop verbinding op: van router-thuis naar router-aanbieder. De rest blijft zoals Sam het maakte."
+VOORDOEN, hardop denken (0:18 tot 0:24). Bij elke klik hoort één denkstap. Vóór elke klik vraag ik: "Wat gaat er nu veranderen?" De klas voorspelt, ik klik. De klas let op de blauwe rijen (wat de router leest) en op welke kop nieuw is. Na klik 2 verklaart een leerling waarom het adres niet verandert. De reis loopt langs laptop van Sam, router thuis, router van de aanbieder, server.
+Klik 1: "Het pakketje is bij router-thuis. De router leest alleen verbinding en internet, de blauwe rijen. Hij ziet Aan 198.51.100.7 en kiest een buur. Hij zet er een nieuwe kop verbinding op: van router-thuis naar router-aanbieder. De rest blijft zoals Sam het maakte."
 Klik 2: "Weer een router, weer een nieuwe kop verbinding. Het adres is niet veranderd. Router-aanbieder weet nog steeds niet wat er in het bericht staat."
 Klik 3: "Aan de overkant is het pakketje nog heel. Nu pakt de server uit, van buiten naar binnen."
 Klik 4: "Verbinding leest zijn kop. Die zegt: dit komt van router-aanbieder, voor mij."
@@ -244,7 +244,7 @@ clicks: 2
 
 <!--
 UITLEG stap 4 (0:31 tot 0:33). Eén nieuw idee: de lagen zijn los van elkaar te vervangen, omdat elke laag alleen zijn eigen kop gebruikt.
-Vóór klik 1 vraag ik: "Sam pakt een kabel in plaats van wifi. Wat moet er in de andere lagen veranderen?" De klas zegt het, dan klik ik. De klas let op welke rij geel wordt. Een leerling verklaart waarom de browser niets merkt.
+Vóór klik 1 vraag ik: "Sam pakt een kabel in plaats van wifi. Wat moet er in de andere lagen veranderen?" De klas zegt het, dan klik ik. De klas let op welke rij blauw wordt. Een leerling verklaart waarom de browser niets merkt.
 Klik 1: alleen de laag verbinding. De browser merkt niets. Nuance voor wie het weet: je telefoon of laptop krijgt via de nieuwe verbinding soms een ander adres van de router; dat regelt de laag internet zelf, de app merkt het niet.
 Klik 2: ook een andere browser: alleen toepassing verandert. De lagen onder de browser merken er niets van.
 Daarom kon internet groeien: er kwamen nieuwe soorten verbinding bij (kabel, glas, mobiel) zonder dat apps moesten veranderen.
@@ -261,7 +261,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:33 tot 0:34). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is A. Wie B kiest, denkt dat de app de verbinding kent. Wie C kiest, haalt poort en verbinding door elkaar. Wie D kiest, ziet de lagen niet als losse delen.
-Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en laat ik zien welke rij geel is.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en laat ik zien welke rij blauw is.
 -->
 
 ---

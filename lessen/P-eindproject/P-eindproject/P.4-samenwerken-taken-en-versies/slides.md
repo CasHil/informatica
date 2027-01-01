@@ -134,7 +134,7 @@ clicks: 3
 UITLEG stap 1 en VOORDOEN (0:07 tot 0:09, twee minuten). Eén nieuw idee: een commit. Een versie vastleggen heet een commit, het bijschrift de boodschap, de lijst rechts de geschiedenis.
 Stand 0: "Mijn programma werkt: het totaal van drie punten is 10. Dit wil ik bewaren. Ik denk eerst: wat werkt er nu? Dat wordt mijn boodschap."
 Klik 1: "Ik leg het vast. Boodschap: Totaal van een lijst punten werkt. Niet 'update', want over een week weet ik dan niets meer."
-Klik 2: "Nu bouw ik gemiddelde erbij. De gele regels zijn nieuw. Het werkt, maar het staat alleen op mijn computer, nog niet in de geschiedenis."
+Klik 2: "Nu bouw ik gemiddelde erbij. De blauwe regels zijn nieuw. Het werkt, maar het staat alleen op mijn computer, nog niet in de geschiedenis."
 Klik 3: "Weer vastleggen: Gemiddelde toegevoegd. Nu kan ik altijd terug naar een van beide. Mijn regel: leg vast als iets werkt, niet als iets half af is."
 Ik laat het echte gereedschap op slide 10 zien, terwijl de klas begint.
 -->

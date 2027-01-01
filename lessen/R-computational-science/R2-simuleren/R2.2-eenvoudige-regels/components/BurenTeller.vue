@@ -106,7 +106,7 @@ const tekst = computed(() => {
 .bt-vak { transition: fill 0.3s ease; }
 .bt-vak.is-dood { fill: var(--c-sage); opacity: 0.45; }
 .bt-vak.is-leeft { fill: var(--c-forest); opacity: 1; }
-.bt-vak.is-buur { stroke: var(--c-sunflower); stroke-width: 6; opacity: 1; }
+.bt-vak.is-buur { stroke: var(--c-lijn); stroke-width: 6; opacity: 1; }
 .bt-vak.is-focus { stroke: var(--c-ink); stroke-width: 6; opacity: 1; }
 @container dia (max-width: 700px) {
 .bt { grid-template-columns: 1fr; row-gap: 8px; }

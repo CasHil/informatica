@@ -73,7 +73,7 @@ Ging vraag 3 van het exit-ticket van M1.1 slecht? Zet dan eerst `if button_a.is_
 **Slides 3 tot 5, 8 minuten.** Gebruik het woord drempel pas op slide 5.
 
 1. Slide 3: een lichtsensor geeft elk uur een getal, 0 is donker en 255 is fel. Iedereen schrijft op het wisbordje onder welk getal de nachtlamp aan moet. Schrijf de getallen op het bord, zonder te zeggen wie gelijk heeft.
-2. Slide 4: de schuif is de grens, de gele staafjes zijn de uren dat de lamp brandt. Zet de schuif op de getallen van de klas en vraag steeds: "Is dit wat jullie wilden?"
+2. Slide 4: de schuif is de grens, de blauwe staafjes zijn de uren dat de lamp brandt. Zet de schuif op de getallen van de klas en vraag steeds: "Is dit wat jullie wilden?"
 3. Bij 20 gaat de lamp laat aan. Bij 100 brandt hij ook om 13 uur, want toen trok er een wolk voorbij (95). Bij 150 brandt hij al om 8 uur.
 4. Laat de klas zeggen dat er niet één goed getal is. Pas dan slide 5: "Een getal beslist niets. Jij kiest de drempel."
 

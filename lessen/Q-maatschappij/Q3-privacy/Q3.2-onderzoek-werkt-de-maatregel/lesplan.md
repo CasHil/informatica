@@ -34,7 +34,7 @@ De doelen komen op slide 5, nadat de klas met de kaartjes heeft ervaren dat een 
 | 0:03 | Ontdekken | 3 en 4 | Deelt kaartjes uit, telt, typt de getallen in | Trekt een kaartje, voorspelt, opdracht 1a en 1b |
 | 0:12 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg, voordoen, controle 1 | 6 en 7 | Doel, meting, vergelijking | Kiest de meting |
-| 0:18 | Uitleg, voordoen, controle 2 en 3 | 8 tot en met 10 | Schudt de kaartjes opnieuw | Telt de gele balken, opdracht 1c |
+| 0:18 | Uitleg, voordoen, controle 2 en 3 | 8 tot en met 10 | Schudt de kaartjes opnieuw | Telt de blauwe balken, opdracht 1c |
 | 0:26 | Uitleg en controle 4 | 11 tot en met 14 | Het programma dat k meet, de conclusie in drie delen | Voorspelt, kiest de te sterke conclusie |
 | 0:34 | Begeleide inoefening, controle 5 | 15 | De tweede stap | Opdracht 2 |
 | 0:39 | Zelfstandig werken | 16 | Loopt rond | Havo 3 en 4, vwo 4 en 5a |
@@ -90,7 +90,7 @@ De zinnen per klik staan in de notities.
 **Slide 8, 5 minuten.** De schudtest.
 
 1. Zeg: "Stel dat de letter op het kaartje niets uitmaakt. Dan schud ik alle kaartjes opnieuw en verdeel ik ze willekeurig over A en B. Hoe groot is het verschil dan?"
-2. Klik op **Schud 1 keer**, dan **10 keer**, dan **100 keer**. De gele balken zijn de keren met een verschil dat even groot is als dat van de klas, of groter.
+2. Klik op **Schud 1 keer**, dan **10 keer**, dan **100 keer**. De blauwe balken zijn de keren met een verschil dat even groot is als dat van de klas, of groter.
 3. Vraag: "In hoeveel van de keren was het verschil even groot? Is dat vaak of zelden?" De klas zegt de conclusie: alleen bij zelden is het waarschijnlijk geen toeval.
 4. Iedereen vult werkblad opdracht 1c in.
 
@@ -162,12 +162,12 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "kan toeval zi
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Onderzoek naar een maatregel | onderzoek | Doel, meting en vergelijking | Gehackte accounts per 100 leerlingen, voor en na de tweede stap | "Kijken of het lukt" |
-| Toeval testen | schudtest | Opnieuw verdelen en tellen hoe vaak het verschil even groot of groter is | 100 keer schudden en de gele balken tellen | Een formule voor kansen |
+| Toeval testen | schudtest | Opnieuw verdelen en tellen hoe vaak het verschil even groot of groter is | 100 keer schudden en de blauwe balken tellen | Een formule voor kansen |
 | Wat een uitkomst niet laat zien | bewijst niet | De grens van de conclusie | "Dat de lijst veilig is" | Een tweede uitkomst |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een verschil tussen de groepen in de steekproef is een echt verschil | "A deelt meer, dus het werkt" | Laat eerst voorspellen, vraag dan "kan dit toeval zijn?" | Slide 8: schud en tel de gele balken | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
+| Een verschil tussen de groepen in de steekproef is een echt verschil | "A deelt meer, dus het werkt" | Laat eerst voorspellen, vraag dan "kan dit toeval zijn?" | Slide 8: schud en tel de blauwe balken | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 | Zelfde percentages, zelfde bewijs | Opdracht 5a: "gelijk" | Noem bij controle 2 de groepsgrootte | Laat de tabel van werkblad opdracht 5 zien: bij 120 per groep was een even groot verschil er 0 of 1 keer van de 5000, bij 12 per groep ongeveer 2000 keer | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 | Zelf of systematisch indelen is eerlijker dan loten | Moment 3 | Laat de kaartjes zelf trekken | Wie zelf kiest, bepaalt de groep al | [Fry (2017)](https://fpce.uc.pt/iase-web/documents/dissertations/17.ElizabethBrondosFry.Dissertation.pdf), pp. 25–26, over Garfield, delMas en Chance (2002) |
 

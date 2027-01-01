@@ -80,7 +80,7 @@ Bespreek 1b bij klik 1 en 1c bij klik 2. Schrijven hoeft niet.
 Ik zeg waarop de klas let: de lengte van het resultaat en of je het kunt terugzetten. Een leerling verklaart waarom vier bits.
 Klik 1: groepjes van vier. Waarom vier? Omdat er maar 16 verschillende groepjes bestaan, en dat zijn precies 16 tekens die je nodig hebt. Bij groepjes van twee heb je nog lange rijen, bij groepjes van acht zijn het er 256 tekens.
 Klik 2: elk groepje als gewoon getal: 1, 15, 1, 13, 5, 2. Vraag: "Wat gaat er mis als ik ze achter elkaar schrijf: 11511352?" Je kunt niet meer zien waar een groepje ophoudt.
-Klik 3: de getallen van 10 en meer zijn geel: twee cijfers voor één groepje.
+Klik 3: de getallen van 10 en meer zijn blauw: twee cijfers voor één groepje.
 Klik 4: we hebben één teken per groepje nodig, zestien verschillende. We hebben maar tien cijfers, dus na de 9 nemen we letters: A is 10, B is 11, tot F is 15. Het resultaat: 1F1D52, zes tekens in plaats van 24 bits.
 -->
 
@@ -232,7 +232,7 @@ Minder dan 80% goed: terug naar slide 12, klik 1 tot en met 4 met A5.
 
 <!--
 UITLEG stap 4 (0:29 tot 0:33). Eén nieuw idee: een kleurcode is #RRGGBB: drie bytes, elk als twee hextekens. De bytes zeggen hoeveel rood, groen en blauw er in de kleur zit, van 0 tot en met 255. Hoe kleuren in beeld mengen is stof voor een latere les over beeld.
-De 24 bits van het begin van de les waren deze code: 1F1D52. Laat de klas zien dat de kleur op het scherm de donkerblauwe kleur van de slides is.
+De 24 bits van het begin van de les waren deze code: 1F1D52. Laat de klas zien welke kleur dat is: donkerblauw.
 Voorspel eerst: "Wat is #FFFFFF?" Ik zeg waarop de klas let: de drie waarden naast de kleur. Typ het of klik op wit: alles op 255. "En #000000?" Zwart. Daarna typ ik #F2B705 (zonnebloem): F2 is 242 rood, B7 is 183 groen, 05 is 5 blauw.
 Vraag: "Waarom is hex hier handig?" Een byte is altijd precies twee tekens, dus een kleurcode is altijd zes tekens lang. In decimaal wisselt de lengte (0 tot 255). Een leerling verklaart dit in eigen woorden.
 CONTROLE 5 op het wisbordje: "Is #3C7A0 een geldige kleurcode, ja of nee?" (Nee: een kleurcode heeft altijd zes tekens, twee per byte.) Wie ja schrijft, vraag ik: "Hoeveel hextekens heeft één byte?"

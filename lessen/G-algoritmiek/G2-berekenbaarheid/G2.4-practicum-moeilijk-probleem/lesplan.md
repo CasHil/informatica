@@ -88,7 +88,7 @@ Vraag daarna mondeling: "Welke getallen krijgt i in `for i in range(5, 9)`?" (5,
 
 **Slide 4, 1 minuut.** "Meet klein. Reken door naar groot." Een leerling zegt de regel in eigen woorden.
 
-**Slide 8, 2 minuten.** Haalbaar is geen gevoel maar een getal. Wijs de gele lijn aan: 24 voorwerpen, 52 seconden; 25 voorwerpen is 104 seconden, te veel. Laat ook de controle zien: 20 voorwerpen duurde echt 2,9 seconden, voorspeld was 2,7.
+**Slide 8, 2 minuten.** Haalbaar is geen gevoel maar een getal. Wijs de blauwe lijn aan: 24 voorwerpen, 52 seconden; 25 voorwerpen is 104 seconden, te veel. Laat ook de controle zien: 20 voorwerpen duurde echt 2,9 seconden, voorspeld was 2,7.
 
 **Slide 10, 2 minuten.** Doe kaart B samen op het wisbordje, met hulp als vraag ("Wat is het verschil, en waardoor deel je?"): 10 meer dan de beste, 10 : 50 = 20%. Bij de rondreis wil je een laag percentage (procent langer), bij de rugzak een hoog (procent van het beste). Dit zijn voorbeeldgetallen, niet die van de bestanden.
 

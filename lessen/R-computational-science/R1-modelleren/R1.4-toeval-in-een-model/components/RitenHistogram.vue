@@ -47,7 +47,7 @@ const fmt = (x: number) => x.toFixed(2).replace('.', ',')
       <div v-if="n > 0" class="rh-wijzer" :style="{ left: `${((gemiddelde + 0.5) / 6) * 100}%` }" />
     </div>
     <div class="rh-x"><span v-for="k in 6" :key="k">{{ k - 1 }}</span></div>
-    <p class="rh-onder">minuten wachten (gele driehoek: gemiddelde)</p>
+    <p class="rh-onder">minuten wachten (blauwe driehoek: gemiddelde)</p>
     <p class="rh-cijfers">
       <template v-if="n === 0">Nog geen ritten gereden.</template>
       <template v-else>
@@ -65,7 +65,7 @@ const fmt = (x: number) => x.toFixed(2).replace('.', ',')
 .rh-kolom { position: relative; display: flex; align-items: flex-end; }
 .rh-staaf { width: 100%; background: var(--c-forest); border-radius: 4px 4px 0 0; transition: height 0.6s cubic-bezier(0.65, 0, 0.35, 1); }
 .rh-label { position: absolute; left: 0; right: 0; text-align: center; font-weight: 700; font-size: 18px; transition: bottom 0.6s cubic-bezier(0.65, 0, 0.35, 1); }
-.rh-wijzer { position: absolute; bottom: -18px; width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-bottom: 14px solid var(--c-sunflower); transform: translateX(-50%); transition: left 0.6s cubic-bezier(0.65, 0, 0.35, 1); }
+.rh-wijzer { position: absolute; bottom: -18px; width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-bottom: 14px solid var(--c-lijn); transform: translateX(-50%); transition: left 0.6s cubic-bezier(0.65, 0, 0.35, 1); }
 .rh-x { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; text-align: center; font-size: 22px; font-weight: 700; margin-top: 22px; }
 .slidev-layout p.rh-onder { font-size: 18px; color: var(--c-moss); text-align: center; margin: 0; }
 .slidev-layout p.rh-cijfers { font-size: 26px; margin: 10px 0 0; }

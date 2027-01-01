@@ -54,7 +54,7 @@ const zinnen = [
 .kt-doos.is-uit, .kt-pijl.is-uit { opacity: 0; }
 .kt-doos.is-root { background: var(--c-forest); color: var(--c-cream); box-shadow: none; }
 .kt-doos.is-root .kt-soort { color: var(--c-sage); }
-.kt-doos.is-fout { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.kt-doos.is-fout { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .kt-doos b { font-size: 22px; }
 .kt-soort { font-size: 16px; color: var(--c-moss); }
 .kt-handtekening { font-size: 18px; color: var(--c-moss); }

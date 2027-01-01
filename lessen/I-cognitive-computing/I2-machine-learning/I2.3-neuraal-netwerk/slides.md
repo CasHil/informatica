@@ -142,9 +142,9 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: w1 = 
 
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: waarom lukt XOR niet. Bedien in het venster dat de klas ziet.
-De vier invoeren zijn de hoeken van een vierkant (x1 horizontaal, x2 verticaal). Geel is "moet 1 zijn", licht is "moet 0 zijn". De lijn is de plek waar de som precies 0 is: aan de ene kant 1, aan de andere kant 0.
-Eerst doel EN: "Eén gele hoek. Kan één lijn die afknippen?" Ja, zet w1 = 1, w2 = 1, b = −1: de lijn gaat schuin door het vierkant en het gekleurde gebied bevat alleen (1, 1). Dan OF: één lichte hoek afknippen.
-Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de lichte?" Ik probeer het: nee. De klas let erop dat er altijd minstens één hoek aan de verkeerde kant ligt. Een leerling legt uit waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
+De vier invoeren zijn de hoeken van een vierkant (x1 horizontaal, x2 verticaal). Blauw is "moet 1 zijn", licht is "moet 0 zijn". De lijn is de plek waar de som precies 0 is: aan de ene kant 1, aan de andere kant 0.
+Eerst doel EN: "Eén blauwe hoek. Kan één lijn die afknippen?" Ja, zet w1 = 1, w2 = 1, b = −1: de lijn gaat schuin door het vierkant en het gekleurde gebied bevat alleen (1, 1). Dan OF: één lichte hoek afknippen.
+Dan XOR: "De blauwe hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de lichte?" Ik probeer het: nee. De klas let erop dat er altijd minstens één hoek aan de verkeerde kant ligt. Een leerling legt uit waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
 Verwijzing naar I2.2: dit is dezelfde lijn y = ax + b, nu als scheidslijn.
 -->
 

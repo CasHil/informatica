@@ -35,7 +35,7 @@ const runs = computed(() => props.stappen.map((dt) => {
 const B = 520, H = 300, L = 56, T = 14, R = 14
 const X = (t: number) => L + (t / props.duur) * (B - L - R)
 const Y = (y: number) => T + (1 - y / (exact.value * 1.05)) * (H - T - 36)
-const KLEUREN = ['#d62828', '#4a4880', '#1f1d52']
+const KLEUREN = ['#d62828', '#42506f', '#0a1d47']
 const echteLijn = computed(() => Array.from({ length: 61 }, (_, i) => {
   const t = (i / 60) * props.duur
   return `${i ? 'L' : 'M'}${X(t).toFixed(1)},${Y(0.5 * props.g * t * t).toFixed(1)}`
@@ -52,10 +52,10 @@ const maxFout = computed(() => Math.max(...runs.value.map((r) => r.fout)))
 const tekst = computed(() => {
   const s = stap.value
   const r = runs.value
-  if (s === 0) return `Een bal valt ${props.duur} seconden. De gele lijn is het exacte antwoord: ${fmt(exact.value, 1)} meter. De computer kan de lijn niet in één keer uitrekenen. Hij rekent in tijdstappen: kleine stukjes tijd waarin hij de snelheid als constant ziet.`
+  if (s === 0) return `Een bal valt ${props.duur} seconden. De blauwe lijn is het exacte antwoord: ${fmt(exact.value, 1)} meter. De computer kan de lijn niet in één keer uitrekenen. Hij rekent in tijdstappen: kleine stukjes tijd waarin hij de snelheid als constant ziet.`
   if (s <= 3) {
     const k = r[s - 1]
-    const extra = s === 1 ? ' De computer rekent er maar een paar keer, dus de lijn is een grove trap.' : s === 2 ? ' Elke stap is tien keer zo klein, dus de lijn volgt de gele veel beter.' : ' Nog tien keer kleiner, en de lijn ligt bijna op de gele.'
+    const extra = s === 1 ? ' De computer rekent er maar een paar keer, dus de lijn is een grove trap.' : s === 2 ? ' Elke stap is tien keer zo klein, dus de lijn volgt de blauwe veel beter.' : ' Nog tien keer kleiner, en de lijn ligt bijna op de blauwe.'
     return `Tijdstap ${fmtDt(k.dt)} s: ${k.n} berekeningen. De bal is volgens de computer ${fmt(k.eind, 2)} m gevallen, ${fmt(k.fout, 2)} m te weinig.${extra}`
   }
   return `Elke keer een tijdstap die tien keer zo klein is: de fout wordt ongeveer tien keer zo klein (${fmt(r[0].fout, 2)} m, ${fmt(r[1].fout, 2)} m, ${fmt(r[2].fout, 3)} m), maar de computer moet tien keer zoveel rekenen (${r[0].n}, ${r[1].n}, ${r[2].n} berekeningen). Nauwkeuriger kost dus tijd.`
@@ -96,9 +96,9 @@ const tekst = computed(() => {
 .tf { width: 860px; max-width: 100%; margin-top: 4px; }
 .tf-rij { display: flex; gap: 14px; align-items: flex-start; }
 .tf-svg { width: 520px; flex: none; max-width: 100%; }
-.tf-as text { font-size: 15px; fill: rgb(31 29 82 / 0.65); }
-.tf-raster { stroke: rgb(31 29 82 / 0.1); stroke-width: 1; }
-.tf-echt { fill: none; stroke: var(--c-sunflower); stroke-width: 6; opacity: 0.9; }
+.tf-as text { font-size: 15px; fill: color-mix(in srgb, var(--c-ink) 65%, transparent); }
+.tf-raster { stroke: color-mix(in srgb, var(--c-ink) 10%, transparent); stroke-width: 1; }
+.tf-echt { fill: none; stroke: var(--c-lijn); stroke-width: 6; opacity: 0.9; }
 .tf-lijn { fill: none; stroke-width: 3; transition: opacity 0.3s ease; }
 .tf-label { font-size: 16px; font-weight: 700; fill: var(--c-ink); }
 .tf-tabel { flex: 1; min-width: 0; font-size: 17px; margin-top: 14px; }

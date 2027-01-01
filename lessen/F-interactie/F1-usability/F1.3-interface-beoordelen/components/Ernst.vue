@@ -57,7 +57,7 @@ const rij = (i: number) => (props.modus === 'voordoen' ? stap.value >= i : stap.
 .er-schaal { display: flex; gap: 12px; }
 .er-vak { width: 190px; padding: 10px 14px; border: 3px solid var(--c-sage); border-radius: var(--r-sm); display: flex; gap: 12px; align-items: baseline; font-size: 22px; color: var(--c-moss); transition: background 0.3s; }
 .er-vak b { font-size: 34px; font-weight: 900; }
-.er-vak.is-kies { background: var(--c-sunflower); border-color: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
+.er-vak.is-kies { background: var(--c-sunflower); border-color: var(--c-lijn); color: var(--c-ink); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .er-rij, .er-vak { transition: none; } }
 @container dia (max-width: 700px) {
   .slidev-layout p.er-tekst { font-size: 24px; min-height: 120px; }

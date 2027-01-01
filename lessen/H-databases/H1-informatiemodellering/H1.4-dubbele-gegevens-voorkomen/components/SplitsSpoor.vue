@@ -169,8 +169,8 @@ const stapels = computed(() => {
 .slidev-layout table.sp-tabel td.is-getal { text-align: right; }
 .slidev-layout table.sp-tabel td.is-aan { background: var(--c-sunflower) !important; color: var(--c-ink) !important; font-weight: 700; }
 .slidev-layout table.sp-tabel tr.is-extra td { background: var(--c-sunflower); font-weight: 700; }
-.slidev-layout table.sp-tabel .is-dim { color: #5f5d84; font-weight: 400; background: var(--c-cream); }
-.slidev-layout table.sp-tabel tr.is-weg td { text-decoration: line-through; color: #5f5d84; }
+.slidev-layout table.sp-tabel .is-dim { color: var(--c-muted); font-weight: 400; background: var(--c-cream); }
+.slidev-layout table.sp-tabel tr.is-weg td { text-decoration: line-through; color: var(--c-muted); }
 
 .slidev-layout table.sp-tabel .sp-k0 { background: var(--c-sage); }
 .slidev-layout table.sp-tabel .sp-k1 { background: var(--c-sunflower); }
@@ -182,7 +182,7 @@ const stapels = computed(() => {
 .slidev-layout table.sp-t2 th { background: var(--c-moss); color: var(--c-cream); }
 .slidev-layout table.sp-t3 th { background: var(--c-forest); color: var(--c-cream); }
 .slidev-layout table.sp-tabel th.sp-v0 { box-shadow: inset 0 -4px 0 var(--c-sage); }
-.slidev-layout table.sp-tabel th.sp-v1 { box-shadow: inset 0 -4px 0 var(--c-sunflower); }
+.slidev-layout table.sp-tabel th.sp-v1 { box-shadow: inset 0 -4px 0 var(--c-lijn); }
 .slidev-layout table.sp-tabel th.sp-v2 { box-shadow: inset 0 -4px 0 var(--c-moss); }
 .slidev-layout table.sp-tabel th.sp-v3 { box-shadow: inset 0 -4px 0 var(--c-forest); }
 .slidev-layout table.sp-tabel th.is-sleutel { text-decoration: underline; text-underline-offset: 3px; }

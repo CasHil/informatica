@@ -107,13 +107,13 @@ const rechts = computed(() => (wijzig.value ? '2 plekken' : '1 document'))
 .af-tabel { font-size: 15px; border-collapse: collapse; width: 100%; }
 .af-tabel caption { text-align: left; font-family: var(--f-mono); font-size: 14px; font-weight: 700; color: var(--c-forest); padding-bottom: 2px; }
 .af-tabel th { text-align: left; font-weight: 700; font-size: 14px; line-height: 1.25; padding: 0 8px 0 4px; border-bottom: 2px solid var(--c-forest); }
-.af-tabel td { font-size: 14px; line-height: 1.25; padding: 0 8px 0 4px; border-bottom: 1px solid #D8D0BC; }
+.af-tabel td { font-size: 14px; line-height: 1.25; padding: 0 8px 0 4px; border-bottom: 1px solid #b4bfd3; }
 .af-tabellen.is-een .af-tabel th, .af-tabellen.is-een .af-tabel td { font-size: 18px; padding-top: 2px; padding-bottom: 2px; }
 .af-tabel tr.is-aan td { background: var(--c-sunflower); }
 .af-docs { display: grid; gap: 8px; }
 .af-doc {
   font-family: var(--f-mono); font-size: 15px; line-height: 1.5;
-  background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 12px;
+  background: var(--c-track); border-radius: var(--r-sm); padding: 6px 12px;
   border-left: 6px solid var(--c-forest);
 }
 .af-doc-titel { font-weight: 700; }

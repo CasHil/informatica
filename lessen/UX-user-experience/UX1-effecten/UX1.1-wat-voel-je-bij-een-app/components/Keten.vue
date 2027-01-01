@@ -48,7 +48,7 @@ const zichtbaar = computed(() => props.vooraf + stap.value)
   transition: opacity 0.35s ease, transform 0.35s ease;
 }
 .kt-rij.is-open { opacity: 1; transform: none; }
-.kt-rij.is-nu { border-left-color: var(--c-sunflower); background: rgba(242, 183, 5, 0.18); }
+.kt-rij.is-nu { border-left-color: var(--c-lijn); background: color-mix(in srgb, var(--c-sunflower) 18%, transparent); }
 .kt-kop { font-weight: 900; font-size: 22px; color: var(--c-forest); }
 .kt-tekst { font-size: 22px; line-height: 1.3; color: var(--c-ink); }
 </style>

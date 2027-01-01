@@ -1,6 +1,6 @@
 # Lesplan O1.1: Hoe je ogen een scherm lezen
 
-Steek je hand op als je hem ziet. Een geel rondje tussen blauwe vind je meteen, ook als het er honderd zijn. Maar zoek je op kleur én vorm tegelijk, dan blijven de handen veel langer beneden. De klas ontdekt zo hoe haar eigen ogen werken. De leerlingen voorspellen daarna wat er op een scherm opvalt en verbeteren een ontwerp met alleen afstand en kleur.
+Steek je hand op als je hem ziet. Een blauw rondje tussen zwarte vind je meteen, ook als het er honderd zijn. Maar zoek je op kleur én vorm tegelijk, dan blijven de handen veel langer beneden. De klas ontdekt zo hoe haar eigen ogen werken. De leerlingen voorspellen daarna wat er op een scherm opvalt en verbeteren een ontwerp met alleen afstand en kleur.
 
 | | |
 | --- | --- |
@@ -105,7 +105,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een knop lijkt niet op een knop: welke vraag? | A | voorkennis | Bespreek een voorbeeld uit F1.1 |
-| 2 | 7 | Welke zoektaak blijft snel met honderd elementen? | C (geel rondje tussen donkerblauwe) | 2 | Terug naar ronde 5 van het spel |
+| 2 | 7 | Welke zoektaak blijft snel met honderd elementen? | C (blauw rondje tussen zwarte) | 2 | Terug naar ronde 5 van het spel |
 | 3 | 10 | Wat doet je oog bij een regel tekst? | B (springt, staat stil) | 1 | Herhaal **Speel blik af** en de duimtest |
 | 4 | 13 | Een prijs staat tussen twee producten. Wat doe je? | D (dichter bij eigen product) | 3 | Terug naar de stippen, klik 1 en 2 |
 | 5 | 14 | Iemand meet waar één leerling op een webshop keek. Is die meting een model? | Nee (één meting, geen vereenvoudigd plaatje) | 1 en 2 | Herhaal de definitie op slide 14 en vergelijk met het oogmodel |
@@ -165,7 +165,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Opvallen | opvallen | Je ziet iets zonder te zoeken, omdat het als enige in één kenmerk anders is | Eén geel rondje tussen donkerblauwe rondjes | Een geel rondje tussen gele vierkanten en donkerblauwe rondjes |
+| Opvallen | opvallen | Je ziet iets zonder te zoeken, omdat het als enige in één kenmerk anders is | Eén blauw rondje tussen zwarte rondjes | Een blauw rondje tussen blauwe vierkanten en zwarte rondjes |
 | Groeperen | groeperen | Je brein ziet wat dichtbij of gelijk is als één groep | Een label dicht bij zijn eigen veld | Een label even ver van twee velden |
 | Model | model | Een vereenvoudigd plaatje van hoe iets werkt, waarmee je voorspelt | Het oog als biologisch model | De werkelijkheid zelf |
 

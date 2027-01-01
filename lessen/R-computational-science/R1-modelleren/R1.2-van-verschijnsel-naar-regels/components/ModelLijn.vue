@@ -69,7 +69,7 @@ const fmt = (x: number) => x.toString().replace('.', ',')
 .ml-raster { stroke: var(--c-sage); stroke-width: 1; }
 .ml-raster.is-kamer { stroke: var(--c-moss); stroke-width: 2; stroke-dasharray: 6 5; }
 .ml-as { font-size: 15px; fill: var(--c-moss); font-family: var(--f-sans); }
-.ml-lijn { fill: none; stroke: var(--c-sunflower); stroke-width: 5; stroke-linejoin: round; }
+.ml-lijn { fill: none; stroke: var(--c-lijn); stroke-width: 5; stroke-linejoin: round; }
 .ml-punt { fill: var(--c-forest); }
 @container dia (max-width: 700px) {
 .ml { grid-template-columns: 1fr; }

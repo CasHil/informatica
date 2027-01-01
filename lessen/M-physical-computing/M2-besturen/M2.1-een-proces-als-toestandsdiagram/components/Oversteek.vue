@@ -79,7 +79,7 @@ function aan(kleur: string, stand: string) { return kleur === stand }
 }
 .ov-naam { color: var(--c-cream); font-size: 16px; font-weight: 700; }
 .ov-lamp { width: 30px; height: 30px; flex: none; border-radius: 50%; border: 3px solid var(--c-moss); background: transparent; transition: background-color 0.3s ease; }
-.ov-lamp.is-aan { background: var(--c-sunflower); border-color: var(--c-sunflower); }
+.ov-lamp.is-aan { background: var(--c-sunflower); border-color: var(--c-lijn); }
 .ov-regel { display: flex; align-items: center; gap: 10px; color: var(--c-cream); font-size: 18px; width: 130px; }
 .ov-toestand { width: 100%; font-size: 22px; }
 .ov-kop, .ov-rij { display: grid; grid-template-columns: 70px 190px 1fr; gap: 10px; font-size: 20px; padding: 5px 8px; }

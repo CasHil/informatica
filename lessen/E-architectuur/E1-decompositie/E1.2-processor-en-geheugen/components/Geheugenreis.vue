@@ -105,7 +105,7 @@ const midden = (i: number) => `${i * 104 + 48}px`
   background: var(--c-sage); border-radius: var(--r-sm); font-size: 28px; font-weight: 700; color: var(--c-ink);
   transition: background-color 0.3s ease;
 }
-.gr-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
+.gr-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-lijn); }
 .gr-vak.is-nieuw { background: var(--c-sunflower); }
 .gr-adres { font-size: 20px; color: var(--c-moss); margin-top: 4px; font-weight: 700; }
 @container dia (max-width: 700px) {

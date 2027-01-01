@@ -91,7 +91,7 @@ const stoelKlaar = computed(() => k.value >= n.value + 1)
 .rs-kaart.is-wacht { background: var(--c-sunflower); }
 .rs-kaart.is-klaar { background: var(--c-forest); }
 .rs-kaart.is-klaar .rs-getal { color: var(--c-cream); }
-.rs-kaart.is-nieuw { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.rs-kaart.is-nieuw { box-shadow: 0 0 0 4px var(--c-lijn); }
 .rs-stoel { background: transparent; box-shadow: inset 0 0 0 3px var(--c-sage); }
 .rs-stoel.is-klaar { box-shadow: none; }
 .rs-getal { font-family: var(--f-mono); font-size: 64px; font-weight: 700; color: var(--c-ink); line-height: 1; }

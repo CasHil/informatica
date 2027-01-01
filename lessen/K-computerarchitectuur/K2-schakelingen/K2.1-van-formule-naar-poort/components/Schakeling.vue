@@ -161,7 +161,7 @@ const grootte = computed(() => ({ w: W.value, h: H.value }))
 <style>
 .sk svg { display: block; max-width: 100%; }
 .sk-draad { fill: none; stroke: var(--c-sage); stroke-width: 4; stroke-linecap: round; }
-.sk-draad.is-1 { stroke: var(--c-sunflower); stroke-width: 6; }
+.sk-draad.is-1 { stroke: var(--c-lijn); stroke-width: 6; }
 .sk-draad.is-0 { stroke: var(--c-moss); stroke-width: 3; }
 .sk-vorm { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; }
 .sk-naam { font-size: 15px; font-weight: 700; fill: var(--c-forest); font-family: var(--f-sans); }

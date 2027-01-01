@@ -1,4 +1,4 @@
-.toets { --r: #b9b4dc; --t1: #6f67ab; --t2: #4b458c; --i: #1f1d52; }
+.toets { --r: #cfe9fa; --t1: #2f72a8; --t2: #1a4a7d; --i: #0a1d47; }
 .s-R { background: var(--r); }
 .s-T1 { background: var(--t1); }
 .s-T2 { background: var(--t2); }
@@ -8,8 +8,8 @@
 .rtti-uitleg { list-style: none; margin: 0; padding: 0; }
 .rtti-uitleg li { display: flex; align-items: center; gap: 10px; min-height: 56px; border-bottom: 1px solid var(--rule); }
 .stip { flex: none; width: 14px; height: 14px; border-radius: 4px; }
-.rtti-deel { margin-left: auto; color: var(--indigo); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.toets :is(button, select, summary, input):focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; }
+.rtti-deel { margin-left: auto; color: var(--ink); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.toets :is(button, select, summary, input):focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .toetsvragen { list-style: none; margin: 0; padding: 0; }
 .toetsvraag { padding: 24px 0; border-bottom: 1px solid var(--rule); }
 .vraag-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
@@ -21,9 +21,9 @@
 .toetsvraag table { border-collapse: collapse; margin: 12px 0; }
 .toetsvraag :is(th, td) { padding: 4px 12px; border: 1px solid var(--rule); text-align: left; }
 .soort { display: inline-block; min-width: 38px; padding: 3px 8px; border-radius: 6px; color: var(--wit); text-align: center; font-size: 16px; line-height: 1.3; }
-.soort.s-R { color: var(--indigo); }
+.soort.s-R { color: var(--ink); }
 .figuur { display: block; max-width: 100%; height: auto; }
-.model summary { width: fit-content; padding: 8px 0; color: var(--indigo); font-weight: 700; cursor: pointer; }
+.model summary { width: fit-content; padding: 8px 0; color: var(--ink); font-weight: 700; cursor: pointer; }
 @media print {
   .toets :is(.kop, .menu-knop, .voet, .pad, .acties, .herhaal) { display: none; }
   .toets main { max-width: none; padding: 0; }

@@ -121,7 +121,7 @@ ONTDEKKEN (0:08 tot 0:11). Bedien deze slide in het venster dat de klas ziet.
 "Wat jullie net deden met woorden, doet deze machine met regels." De klas zegt welke knop. Eerst 3+4. Dan 1+2+3.
 Vraag: "Kan de machine 34 maken? Probeer maar." Nee: na een cijfer kan alleen een plus volgen. De machine kan dus geen enkel woord van de rechterkolom maken. Dat is wat een regelboek doet.
 Stop als er een woord staat: de machine meldt het zelf. Wie weet waarom hij eerder niet klaar was? Er stond nog een hoofdletterwoord.
-De klas zegt eerst welke knop en welk woord eruit komt. Ze letten op wat er met het gele hoofdletterwoord gebeurt. Een leerling verklaart waarom de machine 34 niet kan maken.
+De klas zegt eerst welke knop en welk woord eruit komt. Ze letten op wat er met het blauwe hoofdletterwoord gebeurt. Een leerling verklaart waarom de machine 34 niet kan maken.
 -->
 
 ---
@@ -246,7 +246,7 @@ clicks: 4
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:21). Eén klik per regel. Nieuw idee: het startsymbool en het stoppen. Ik zeg per klik:
 Klik 0: "Ik wil het woord 3+4 maken. Ik begin bij SOM. Dat heet het startsymbool: daar begint elk woord. Is dit al een woord? Nee, er staat een nonterminal."
-Klik 1: "Ik wil een plus, dus ik kies SOM → CIJFER + SOM. Ik haal SOM weg en zet de rechterkant erin." Ik wijs het gele SOM aan.
+Klik 1: "Ik wil een plus, dus ik kies SOM → CIJFER + SOM. Ik haal SOM weg en zet de rechterkant erin." Ik wijs het blauwe SOM aan.
 Klik 2: "Het meest linkse hoofdletterwoord is CIJFER. Ik wil 3. Ik kies CIJFER → 3."
 Klik 3: "Nu SOM. Ik wil geen plus meer, dus SOM → CIJFER."
 Klik 4: "Nog één CIJFER: ik kies 4. Kijk: alleen terminals. Ik ben klaar, 3+4 is een woord."

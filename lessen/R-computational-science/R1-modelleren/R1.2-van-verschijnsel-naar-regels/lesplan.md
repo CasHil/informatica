@@ -72,7 +72,7 @@ Heeft minder dan 80% het goed, laat dan eerst de vijverlus van R1.1 (slide 10) n
 **Slides 3 tot 5, 9 minuten.**
 
 1. Slide 3: thee van 80 graden in een kamer van 20 graden, elke 5 minuten gemeten. Iedereen schrijft een voorspelling voor 30 minuten op. Tweetallen vertellen elkaar hoe ze eraan komen.
-2. Slide 4: vraag vóór elke klik "Wat verwacht je?". Klik 1: de daling (6, 5, 5, 5, 4). Klik 2: het verschil met de kamer aan het begin van de stap (60, 54, 49, 44, 39). Klik 3: daling gedeeld door verschil, steeds ongeveer 0,10. Klik 4: de gele cirkels, wat de regel voorspelt.
+2. Slide 4: vraag vóór elke klik "Wat verwacht je?". Klik 1: de daling (6, 5, 5, 5, 4). Klik 2: het verschil met de kamer aan het begin van de stap (60, 54, 49, 44, 39). Klik 3: daling gedeeld door verschil, steeds ongeveer 0,10. Klik 4: de blauwe cirkels, wat de regel voorspelt.
 3. Een leerling legt uit waarom het steeds ongeveer 0,1 is. Zeg erbij dat de metingen afgerond zijn, dus 0,09 en 0,11 horen erbij.
 4. Slide 5: "Per stap daalt de thee 10% van het verschil met de kamer."
 

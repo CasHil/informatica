@@ -54,7 +54,7 @@ const wandLinks = computed(() => doelLinks.value + doelBreedte.value)
 
 <style>
 .fit { display: flex; flex-direction: column; gap: 14px; width: 800px; }
-.fit-baan { position: relative; width: 800px; height: 64px; background: #F3EDDD; border-radius: var(--r-sm); overflow: hidden; }
+.fit-baan { position: relative; width: 800px; height: 64px; background: var(--c-track); border-radius: var(--r-sm); overflow: hidden; }
 .fit-start { position: absolute; left: 28px; top: 20px; width: 24px; height: 24px; border-radius: 50%; background: var(--c-moss); }
 .fit-doel { position: absolute; top: 0; height: 64px; background: var(--c-sunflower); transition: all 0.25s ease; }
 .fit-wand { position: absolute; top: 0; right: 0; height: 64px; box-sizing: border-box; padding: 6px 8px; overflow: hidden; background: var(--c-ink); color: var(--c-cream); font-size: 16px; line-height: 1.2; transition: left 0.25s ease; }

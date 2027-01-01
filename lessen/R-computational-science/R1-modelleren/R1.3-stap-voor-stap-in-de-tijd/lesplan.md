@@ -71,7 +71,7 @@ Heeft minder dan 80% het goed, reken de som dan eerst in drie stappen voor op he
 
 1. Slide 3: lees de regels voor. Tweetallen rekenen hoe ver de bal in 1 seconde valt, met stappen van 1 seconde en van 0,5 seconde (werkblad opdracht 1a). Verwacht: 0 meter en 2,45 meter. "0 meter? Dat kan niet!"
 2. Slide 4: klik 1 en 2 stappen; de klas zegt wat ze zelf hadden. Laat 10 stappen voorspellen op het wisbordje (4,41), dan 100 stappen (4,85).
-3. Vraag: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij de gele lijn van 4,9. "Komen we er ooit precies op?" Nee; je kiest een stap die goed genoeg is.
+3. Vraag: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij de blauwe lijn van 4,9. "Komen we er ooit precies op?" Nee; je kiest een stap die goed genoeg is.
 4. Slide 5 geeft het woord tijdstap. Vraag op het wisbordje: "Een simulatie van 1 minuut draait in 60 rondes. Is 60 de tijdstap, ja of nee?" (controle 1).
 
 Helpende vragen: "Waarom valt de bal in de eerste stap niets?" (de snelheid is nog 0) en "Wat verandert er als je de stap halveert?"

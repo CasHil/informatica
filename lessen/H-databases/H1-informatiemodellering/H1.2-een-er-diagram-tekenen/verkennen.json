@@ -13,10 +13,10 @@
         "uitleg": "Er is er maar één van. Een kolom is uniek als er in die kolom geen twee dezelfde waarden staan."
       }
     ],
-    "intro": "Hoe vind je elk lid precies één keer terug? Je ziet zes leden, met meerdere keren Sam. Klik op **Start** en kijk welke rijen geel worden.",
+    "intro": "Hoe vind je elk lid precies één keer terug? Je ziet zes leden, met meerdere keren Sam. Klik op **Start** en kijk welke rijen blauw worden.",
     "onderschriften": [
       "Een tabel met zes leden. Je wilt elk lid altijd terugvinden. Er staan meerdere leden Sam in. Is er een gegeven dat voor elk lid anders is?",
-      "Je test alleen de naam. Drie leden heten Sam, dus die 3 rijen zijn niet uit elkaar te houden (geel).",
+      "Je test alleen de naam. Drie leden heten Sam, dus die 3 rijen zijn niet uit elkaar te houden (blauw).",
       "Je test naam en geboortejaar samen. Eén Sam is van 2010, die is nu uniek. Twee Sams zijn allebei van 2009, dus die 2 rijen zijn nog steeds gelijk.",
       "Je test naam, geboortejaar en woonplaats samen. De twee Sams van 2009 wonen allebei in Zeist, dus ze blijven gelijk. Hoeveel gegevens je ook toevoegt, twee mensen kunnen alles delen.",
       "Nu verschijnt een zelfbedacht nummer, lid_id. Elk lid heeft een ander nummer, dus elke rij is uniek. Zo'n nummer is een goede sleutel."

@@ -84,10 +84,10 @@ const mislukt = computed(() => (klik.value === 4 ? D.mislukt : []))
 .ec-h { fill: var(--c-moss); }
 .ec-v { fill: var(--c-sage); }
 .ec-lijn { fill: none; stroke: var(--c-forest); stroke-width: 2.5; opacity: 0.55; }
-.ec-lijn.is-mislukt { stroke: var(--c-sunflower); stroke-width: 5; opacity: 1; }
+.ec-lijn.is-mislukt { stroke: var(--c-lijn); stroke-width: 5; opacity: 1; }
 .slidev-layout p.ec-tekst { font-size: 22px; margin: 8px 0 0; }
 .ec-sleutel { display: inline-block; width: 18px; height: 18px; border-radius: 3px; vertical-align: -2px; margin: 0 4px 0 14px; }
-.ec-sb { background: var(--c-sunflower); }
+.ec-sb { background: var(--c-lijn); }
 .ec-sh { background: var(--c-moss); }
 .ec-sv { background: var(--c-sage); }
 @container dia (max-width: 700px) {

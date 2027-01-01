@@ -190,7 +190,7 @@ const markerId = `sd-pijl-${Math.floor(Math.random() * 1e6)}`
 .sd-el.is-t text { font-family: var(--f-mono); font-size: 24px; }
 .sd-el.is-bezocht rect { fill: var(--c-moss); stroke: var(--c-moss); }
 .sd-el.is-bezocht text { fill: var(--c-cream); }
-.sd-el.is-nu rect { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
+.sd-el.is-nu rect { fill: var(--c-sunflower); stroke: var(--c-lijn); }
 .slidev-layout p.sd-woord { margin: 6px 0 0; display: flex; gap: 14px; align-items: baseline; }
 .sd-etiket { font-size: 24px; color: var(--c-moss); }
 .sd-tekst { font-family: var(--f-mono); font-size: 48px; font-weight: 700; min-width: 40px; min-height: 58px; }

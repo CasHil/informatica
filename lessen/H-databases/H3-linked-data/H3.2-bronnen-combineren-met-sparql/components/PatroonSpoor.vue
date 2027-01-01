@@ -72,7 +72,7 @@ const soort = (x: string) => (x.startsWith('?') ? 'v' : x.startsWith('"') || /^\
 .ps-kop2 { margin-top: 8px; }
 .ps-patroon { display: flex; gap: 6px; margin-bottom: 3px; padding: 2px 4px; border-left: 5px solid transparent; transition: opacity .2s; }
 .ps-patroon.is-nu { border-left-color: var(--c-forest); }
-.ps-patroon.is-later { color: #5f5d84; border-left-style: dashed; border-left-color: #5f5d84; }
+.ps-patroon.is-later { color: var(--c-muted); border-left-style: dashed; border-left-color: var(--c-muted); }
 .ps-chip { font-family: var(--f-mono); font-size: 18px; padding: 1px 9px; border-radius: 6px; white-space: nowrap; }
 .ps-v { background: var(--c-sunflower); color: var(--c-ink); }
 .ps-a { background: var(--c-sage); color: var(--c-ink); }
@@ -81,7 +81,7 @@ const soort = (x: string) => (x.startsWith('?') ? 'v' : x.startsWith('"') || /^\
 .ps-tabel { border-collapse: collapse; font-family: var(--f-mono); font-size: 18px; }
 .ps-tabel th { text-align: left; padding: 0 14px 0 6px; background: var(--c-forest); color: var(--c-cream); font-weight: 400; }
 .ps-tabel td { padding: 0 14px 0 6px; border-bottom: 1px solid var(--c-sage); }
-.ps-tabel th.is-mark { outline: 3px solid var(--c-sunflower); outline-offset: -3px; }
+.ps-tabel th.is-mark { outline: 3px solid var(--c-lijn); outline-offset: -3px; }
 .ps-tabel td.is-mark { background: var(--c-sunflower); }
 .ps-leeg { font-size: 18px; color: var(--c-moss); margin: 4px 0; }
 .ps-feit { font-family: var(--f-mono); font-size: 18px; padding: 1px 6px; margin-bottom: 3px; background: var(--c-sage); border-radius: 6px; display: flex; gap: 10px; animation: ps-in .3s ease both; }

@@ -67,14 +67,14 @@ const eindT = START + TEMPO * 4.5
 .th-doel { stroke: var(--c-sage); stroke-width: 2; stroke-dasharray: 6 6; }
 .th-tekst { font-size: 17px; fill: var(--c-moss); font-family: var(--f-sans); }
 .th-tekst-s { font-size: 16px; fill: var(--c-ink); font-family: var(--f-sans); }
-.th-verwacht { fill: none; stroke: var(--c-sunflower); stroke-width: 4; stroke-dasharray: 8 7; }
+.th-verwacht { fill: none; stroke: var(--c-lijn); stroke-width: 4; stroke-dasharray: 8 7; }
 .th-lijn20 { fill: none; stroke: var(--c-forest); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
-.th-lijn30 { fill: none; stroke: var(--c-sunflower); stroke-width: 4; stroke-linecap: round; }
+.th-lijn30 { fill: none; stroke: var(--c-lijn); stroke-width: 4; stroke-linecap: round; }
 .th-punt { fill: none; stroke: var(--c-ink); stroke-width: 3; }
 .th-rij { display: flex; align-items: center; gap: 10px; font-size: 22px; margin: 0 0 8px; }
 .th-sw { display: inline-block; width: 28px; height: 8px; border-radius: 4px; }
 .th-sw20 { background: var(--c-forest); }
-.th-sw30 { background: var(--c-sunflower); }
+.th-sw30 { background: var(--c-lijn); }
 .slidev-layout p.th-uit { font-size: 24px; margin: 14px 0 0; }
 @container dia (max-width: 700px) {
   .th { grid-template-columns: minmax(0, 1fr); gap: 12px; }

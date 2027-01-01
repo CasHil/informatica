@@ -112,7 +112,7 @@ Bij klik 1: één run, drie toestanden. Het aantal besmette mensen stijgt, piekt
 Ik vraag: "Waarom daalt het weer?" Er zijn steeds minder gezonde mensen om te besmetten, en mensen herstellen.
 Bij klik 2: het aantal besmette mensen per dag in drie runs. Ik vraag: "Dezelfde regels: zijn de lijnen gelijk?" Bijna, maar niet precies.
 Bij klik 3: acht runs. Bij de vijfde is bijna geen lijn te zien. Ik zwijg even en vraag dan: "Wat is daar gebeurd?"
-Bij klik 4: twintig runs. Vier lopen niet op gang (geel). De eerste besmette herstelde voordat hij iemand besmette. Dat staat nergens in de regels: het is toeval.
+Bij klik 4: twintig runs. Vier lopen niet op gang (blauw). De eerste besmette herstelde voordat hij iemand besmette. Dat staat nergens in de regels: het is toeval.
 De klas let bij klik 1 op de vorm van de lijn (stijgen, pieken, dalen) en bij klik 3 en 4 op de lijnen die bijna vlak blijven. Een leerling verklaart waarom de lijn bij de vijfde run vlak blijft, in eigen woorden.
 -->
 
@@ -273,7 +273,7 @@ besmet: 1, 2, 2, 2, 3, 5, 6, 7, 6, 7, 10, 11, 17, 22, 31, 26, ...
 <!--
 UITLEG stap 3 en CONTROLE 4 (0:30 tot 0:33). Eén nieuw idee: de dag herhalen en per dag opschrijven hoeveel er besmet zijn. Dat is de lus uit R1.3: de toestand is de lijst, de modelregel is dag(), de tijdstap is één dag en staat vast.
 ["V"] * AANTAL maakt een lijst met honderd keer "V". Dan wordt mens 0 besmet. count telt hoe vaak "B" voorkomt.
-Ik klik: de eerste zestien waarden van run 1 uit de grafiek (seed 5). Dat is het gele vlak van de eerste run die ze net zagen.
+Ik klik: de eerste zestien waarden van run 1 uit de grafiek (seed 5). Dat is het blauwe vlak van de eerste run die ze net zagen.
 Wisbordvraag (controle 4, doel 3): "De computer rekent dag 14 van de epidemie door. Is dat een run, ja of nee?" Goed is nee: dat is één dag, een run is het hele model van dag 0 tot dag 50.
 Dat doe ik nog niet: het gemiddelde of een grafiek tekenen (dat komt in R2.3 en R2.4).
 -->

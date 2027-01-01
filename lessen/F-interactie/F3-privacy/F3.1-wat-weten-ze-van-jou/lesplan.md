@@ -74,7 +74,7 @@ Vraag daarna: "Wat gebeurt er vandaag al met jouw gegevens zonder dat je iets ty
 1. Slide 4: "Wie ziet jouw rooster?" Twee antwoorden, dan verder.
 2. Slide 5, klik 0: alleen het rooster van Daan. Iedereen schrijft bij opdracht 1 een zin en een cijfer, en houdt het cijfer omhoog. Turf de cijfers op het bord.
 3. Klik 1: de plekken erbij. Klik 2: de aankopen erbij. Telkens dezelfde vraag.
-4. Klik 3: de drie gele regels. "Wie had dit opgeschreven? Staat het ergens in de gegevens?"
+4. Klik 3: de drie blauwe regels. "Wie had dit opgeschreven? Staat het ergens in de gegevens?"
 5. Slide 6: "Samen zeggen ze meer dan apart", liefst gezegd door een leerling.
 
 Zeg tot slide 6 niets over profielen. Helpende vragen: "Welke gegevens samen vertellen dit?" en "Wat zou je zonder de nachtkolom niet weten?"
@@ -164,7 +164,7 @@ Doel 4 toets je bij moment 5 en in opdracht 6. Na de les: per vraag goed … %. 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| "Het is maar een rooster, niet gevoelig" (metagegevens zijn onschuldig) | Cijfer 1 bij elke laag | Zet de cijfers per laag naast elkaar (slide 5) | Slide 5, klik 3: de gele regels staan in geen enkele laag | [Mayer, Mutchler en Mitchell (2016)](https://doi.org/10.1073/pnas.1508081113), samenvatting (metagegevens van telefoons zijn herleidbaar en laten gevoelige conclusies toe) |
+| "Het is maar een rooster, niet gevoelig" (metagegevens zijn onschuldig) | Cijfer 1 bij elke laag | Zet de cijfers per laag naast elkaar (slide 5) | Slide 5, klik 3: de blauwe regels staan in geen enkele laag | [Mayer, Mutchler en Mitchell (2016)](https://doi.org/10.1073/pnas.1508081113), samenvatting (metagegevens van telefoons zijn herleidbaar en laten gevoelige conclusies toe) |
 | "Geen naam, dus anoniem" | Moment 3, B | "Waar is Daan elke nacht?" (slide 13) | Opdracht 4: een paar plekken wijzen één nummer aan | [De Montjoye e.a. (2013)](https://doi.org/10.1038/srep01376), samenvatting (vier plaats-tijdpunten identificeren 95% van de mensen) |
 | "Ik heb niets te verbergen" | Zegt dit bij de afsluiting | Vraag bij elke ontvanger wat die ermee kan (slide 11) | "Wie mag weten wanneer jouw huis leeg is?" | [Adorjan en Ricciardelli (2019)](https://doi.org/10.1111/cars.12227), samenvatting (oudere tieners in focusgroepen zeggen online "nothing to hide" te hebben en vinden privacy daarom niet relevant voor zichzelf) |
 | Alleen wat je typt is een gegeven | Noemt alleen formulieren | De vraag naar gegevens zonder typen (slide 2) | Opdracht 5 | [Stoilova, Livingstone en Nandagiri (2020)](https://doi.org/10.17645/mac.v8i4.3407), samenvatting (kinderen van 11–16 zien persoonlijke informatie vooral als iets wat zij zelf delen en beheersen, en begrijpen daardoor niet goed hoe organisaties gegevens verzamelen en afleiden); [Autoriteit Persoonsgegevens, Wat zijn persoonsgegevens?](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/privacy-en-persoonsgegevens/wat-zijn-persoonsgegevens): ook wat iemand op internet doet of koopt en camerabeelden zijn persoonsgegevens |

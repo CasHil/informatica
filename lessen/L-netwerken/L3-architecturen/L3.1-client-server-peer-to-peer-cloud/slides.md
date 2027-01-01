@@ -246,8 +246,8 @@ clicks: 3
 <CloudSchaal />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: servers huren in plaats van kopen. Ik klik pas na een voorspelling. Ik zeg waarop de klas let: de gele balk (te druk) en het aantal servers. Een leerling verklaart wat de huurder kan wat de koper niet kan.
-Klik 1: "De kaartverkoop opent: 2400 bezoekers. Wat gebeurt er met beide?" Allebei te druk, zie de gele balk.
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: servers huren in plaats van kopen. Ik klik pas na een voorspelling. Ik zeg waarop de klas let: de blauwe balk (te druk) en het aantal servers. Een leerling verklaart wat de huurder kan wat de koper niet kan.
+Klik 1: "De kaartverkoop opent: 2400 bezoekers. Wat gebeurt er met beide?" Allebei te druk, zie de blauwe balk.
 Vóór klik 2 vraag ik: "Wat kan de huurder wat de koper niet kan?" Twee leerlingen antwoorden. Klik 2: de cloud zet er vier servers bij, de eigen server blijft er één: kopen en neerzetten duurt weken. Ik vraag: "Zou opnieuw sturen helpen?" Nee: dat is L1.4, een volle rij los je niet op met meer verzoeken. Extra servers zijn extra capaciteit.
 Klik 3: de drukte is voorbij; de cloud geeft de servers terug en je betaalt alleen voor de uren dat ze draaiden. De eigen servers had je gekocht en staan er nog.
 Onderaan staat wat je betaalt: het getal.

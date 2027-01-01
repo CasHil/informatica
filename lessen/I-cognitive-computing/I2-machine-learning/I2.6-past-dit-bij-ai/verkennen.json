@@ -3,7 +3,7 @@
     "component": "Besluiten",
     "slug": "vooroordeel-in-gegevens",
     "titel": "Vooroordeel in gegevens",
-    "intro": "Wie mocht vroeger meedoen aan het talentprogramma? Elk blokje is een leerling met wijk en cijfer; geel mocht meedoen. Klik op **Start** en kijk waar de gele blokjes zitten.",
+    "intro": "Wie mocht vroeger meedoen aan het talentprogramma? Elk blokje is een leerling met wijk en cijfer; blauw mocht meedoen. Klik op **Start** en kijk waar de blauwe blokjes zitten.",
     "begrippen": [
       {
         "term": "Vooroordeel",
@@ -15,7 +15,7 @@
       }
     ],
     "onderschriften": [
-      "24 blokjes door elkaar. Elk blokje is een leerling: de letter is de wijk, het getal het gemiddelde cijfer. Geel is toegelaten.",
+      "24 blokjes door elkaar. Elk blokje is een leerling: de letter is de wijk, het getal het gemiddelde cijfer. Blauw is toegelaten.",
       "Per wijk gegroepeerd. In wijk A werden 9 van de 12 leerlingen toegelaten, in wijk B maar 3 van de 12.",
       "Per cijfer gegroepeerd. Met een 7 of hoger werden 7 van de 12 toegelaten, met minder dan een 7 waren dat er 5 van de 12. Het cijfer maakt maar een klein verschil.",
       "Wijk en cijfer samen. Wijk A met 7 of hoger: 5 van 6. Wijk A lager: 4 van 6. Wijk B met 7 of hoger: 2 van 6. Wijk B lager: 1 van 6. Met een hoog cijfer in wijk B kwam je minder vaak binnen dan met een laag cijfer in wijk A."

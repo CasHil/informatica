@@ -67,7 +67,7 @@ Vraag daarna mondeling:
 1. Eerst aan wie bij het exit-ticket van D1.26 op vraag 2 vastliep: "Wat is self op het moment dat Python in raak is?" Het object van `noor`, het object voor de punt.
 2. Uit B1.2 (lineair zoeken): "Een lijst heeft 500 namen. Hoeveel vergelijkingen kost lineair zoeken hoogstens?" 500. Het team loopt straks zijn spelers op dezelfde manier langs.
 
-Deze les bouwt op D1.26 (`Speler`, "Wie staat er voor de punt?", het gele kaartje `self`), op het huiswerk van D1.26 (de klasse `Nummer`, opdracht 5 daar), op het naamkaartje uit D1.13 en D1.17, en op `leerlingen[1]["cijfer"]` uit D1.17.
+Deze les bouwt op D1.26 (`Speler`, "Wie staat er voor de punt?", het blauwe kaartje `self`), op het huiswerk van D1.26 (de klasse `Nummer`, opdracht 5 daar), op het naamkaartje uit D1.13 en D1.17, en op `leerlingen[1]["cijfer"]` uit D1.17.
 
 ## Uitleg in kleine stappen
 

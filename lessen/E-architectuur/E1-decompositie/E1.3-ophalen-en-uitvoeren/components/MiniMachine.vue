@@ -155,13 +155,13 @@ const kaart = [
 .mm-breed { flex: 1; }
 .mm-breed span.mm-ir { min-width: 190px; font-family: var(--f-mono); justify-content: flex-start; }
 .mm-fases { position: absolute; right: 14px; bottom: -34px; display: flex; gap: 8px; }
-.mm-fases b { font-size: 20px; padding: 2px 12px; border-radius: var(--r-sm); background: transparent; color: #5F5D84; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.mm-fases b { font-size: 20px; padding: 2px 12px; border-radius: var(--r-sm); background: transparent; color: var(--c-muted); outline: 2px dashed var(--c-muted); outline-offset: -2px; }
 .mm-fases b.is-nu { background: var(--c-sunflower); color: var(--c-ink); outline: none; }
 .mm-rij { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 44px; }
 .mm-kolom { display: flex; flex-direction: column; align-items: center; }
 .mm-cel { box-sizing: border-box; width: 100%; height: 50px; font-size: 22px; font-weight: 700; font-family: var(--f-mono); transition: background-color 0.3s ease; }
 .mm-cel.is-opdracht { background: var(--c-forest); color: var(--c-cream); }
-.mm-cel.is-cel { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.mm-cel.is-cel { box-shadow: 0 0 0 4px var(--c-lijn); }
 .mm-cel.is-gevuld { background: var(--c-sunflower); color: var(--c-ink); }
 .mm-adres { font-size: 18px; font-weight: 700; color: var(--c-moss); margin-top: 2px; margin-bottom: 8px; }
 .slidev-layout p.mm-tekst { font-size: var(--t-body); margin-top: 4px; min-height: 1.6em; }

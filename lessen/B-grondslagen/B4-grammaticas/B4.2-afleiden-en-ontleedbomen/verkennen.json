@@ -23,7 +23,7 @@
       }
     ],
     "onderschriften": [
-      "We leiden het woord `2 + 3 * 4` af. Je begint met alleen het startsymbool **SOM**: links één rij, rechts één knoop. Bij elke klik wordt er één regel toegepast op het meest linkse hoofdletterwoord. De gele knoop is de plek die net is vervangen.",
+      "We leiden het woord `2 + 3 * 4` af. Je begint met alleen het startsymbool **SOM**: links één rij, rechts één knoop. Bij elke klik wordt er één regel toegepast op het meest linkse hoofdletterwoord. De blauwe knoop is de plek die net is vervangen.",
       "De regel `SOM → TERM + SOM`: SOM krijgt drie kinderen, TERM, `+` en SOM. In de rij staat nu `TERM + SOM`. Het woord zal dus een term zijn, een plus, en nog een som.",
       "De regel `TERM → CIJFER`: de eerste TERM krijgt één kind, CIJFER. Voor de 2 is geen sterretje nodig.",
       "De regel `CIJFER → 2`: dit CIJFER wordt het blad `2`. Een terminal heeft geen kinderen, dus hier valt niets meer te vervangen.",

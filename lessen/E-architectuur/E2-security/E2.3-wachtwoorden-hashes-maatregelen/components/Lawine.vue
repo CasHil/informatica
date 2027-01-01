@@ -109,7 +109,7 @@ const zin = computed(() => {
       <div class="lw-raster" role="img" :aria-label="`${aantalBits} van de 256 bits verschillen`">
         <span v-for="(v, i) in verschilBits" :key="i" :class="{ 'is-ver': v }" />
       </div>
-      <div class="lw-tel"><b>{{ aantalBits }}</b> van 256 bits verschillen<br><small>geel = bit is anders; bij toeval is dat ongeveer de helft</small></div>
+      <div class="lw-tel"><b>{{ aantalBits }}</b> van 256 bits verschillen<br><small>blauw = bit is anders; bij toeval is dat ongeveer de helft</small></div>
     </div>
     <p class="lw-tekst" aria-live="polite">{{ zin }}</p>
   </div>
@@ -119,19 +119,19 @@ const zin = computed(() => {
 .lw { width: 100%; max-width: 880px; }
 .lw-invoer { display: flex; flex-wrap: wrap; gap: 10px 16px; }
 .lw-invoer label { display: flex; flex-direction: column; gap: 3px; font-weight: 700; font-size: 15px; flex: 1; min-width: 200px; }
-.lw-invoer input { font: 600 17px ui-monospace, Menlo, monospace; padding: 6px 10px; border: 2px solid rgb(31 29 82 / 0.3); border-radius: 8px; background: #fffdf6; min-width: 0; }
+.lw-invoer input { font: 600 17px ui-monospace, Menlo, monospace; padding: 6px 10px; border: 2px solid color-mix(in srgb, var(--c-ink) 30%, transparent); border-radius: 8px; background: #ffffff; min-width: 0; }
 .lw-voorbeelden { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; font-size: 14px; }
-.lw-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid #1f1d52; background: #fffdf6; color: #1f1d52; cursor: pointer; }
-.lw-voorbeelden button:hover { background: #f2b705; }
+.lw-voorbeelden button { font: inherit; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 2px solid var(--c-ink); background: #ffffff; color: var(--c-ink); cursor: pointer; }
+.lw-voorbeelden button:hover { background: var(--c-sunflower); }
 .lw-hashes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .lw-kopje { font-weight: 800; font-size: 14px; margin-bottom: 3px; }
-.lw-hex { display: flex; flex-direction: column; padding: 8px 10px; border-radius: 10px; background: #1f1d52; color: #fbf7ec; font: 600 14px/1.5 ui-monospace, Menlo, monospace; }
+.lw-hex { display: flex; flex-direction: column; padding: 8px 10px; border-radius: 10px; background: var(--c-ink); color: var(--c-cream); font: 600 14px/1.5 ui-monospace, Menlo, monospace; }
 .lw-hexrij { display: flex; justify-content: space-between; }
-.lw-hex .is-ver { background: #f2b705; color: #1f1d52; border-radius: 3px; }
+.lw-hex .is-ver { background: var(--c-sunflower); color: var(--c-ink); border-radius: 3px; }
 .lw-bits { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 12px 0 4px; }
 .lw-raster { display: grid; grid-template-columns: repeat(32, 1fr); width: 256px; gap: 1px; }
-.lw-raster span { aspect-ratio: 1; background: rgb(31 29 82 / 0.12); }
-.lw-raster span.is-ver { background: #f2b705; }
+.lw-raster span { aspect-ratio: 1; background: color-mix(in srgb, var(--c-ink) 12%, transparent); }
+.lw-raster span.is-ver { background: var(--c-sunflower); }
 .lw-tel { font-size: 17px; line-height: 1.3; }
 .lw-tel small { font-size: 13px; opacity: 0.75; }
 .lw-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }

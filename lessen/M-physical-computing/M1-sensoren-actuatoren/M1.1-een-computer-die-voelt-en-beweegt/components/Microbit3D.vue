@@ -66,7 +66,7 @@ const HART = ['01010', '11111', '11111', '01110', '00100']
 
 function letters(woord: string, font: string, b = 256, h = 256) {
   return textuur((g) => {
-    g.fillStyle = '#FBF7EC'; g.font = `${font} Figtree, system-ui`; g.textAlign = 'center'; g.textBaseline = 'middle'
+    g.fillStyle = '#ffffff'; g.font = `${font} "Gabarito Variable", system-ui`; g.textAlign = 'center'; g.textBaseline = 'middle'
     g.fillText(woord, b / 2, h / 2)
   }, b, h)
 }
@@ -82,7 +82,7 @@ function bouwPrint(bord: THREE.Group) {
   }
   const pcbGeo = new THREE.ExtrudeGeometry(vorm, { depth: 0.12, bevelEnabled: false })
   pcbGeo.translate(0, 0, -0.06)
-  bord.add(new THREE.Mesh(pcbGeo, mat(0x1f1d52, { roughness: 0.6 })))
+  bord.add(new THREE.Mesh(pcbGeo, mat(0x0a1d47, { roughness: 0.6 })))
 }
 
 function bouwRandcontacten(bord: THREE.Group, goud: THREE.MeshStandardMaterial) {
@@ -150,18 +150,18 @@ function bouwLogo(bord: THREE.Group, goud: THREE.Material) {
 
 function bouwAchterkant(bord: THREE.Group) {
   const chip = (b: number, h: number, kleur: number) => new THREE.Mesh(new THREE.BoxGeometry(b, h, 0.08), mat(kleur, { roughness: 0.4 }))
-  const cpuMat = mat(0x23282a, { roughness: 0.4, emissive: 0xf2b705, emissiveIntensity: 0 })
+  const cpuMat = mat(0x23282a, { roughness: 0.4, emissive: 0xa9d8f5, emissiveIntensity: 0 })
   bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.75, 0.08), cpuMat), 0.55, 0.45, -0.1))
-  const bewMat = mat(0x23282a, { roughness: 0.4, emissive: 0xf2b705, emissiveIntensity: 0 })
+  const bewMat = mat(0x23282a, { roughness: 0.4, emissive: 0xa9d8f5, emissiveIntensity: 0 })
   bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.35, 0.08), bewMat), -1.35, -0.2, -0.1))
-  const spMat = mat(0x2a2f2b, { roughness: 0.5, emissive: 0xf2b705, emissiveIntensity: 0 })
+  const spMat = mat(0x2a2f2b, { roughness: 0.5, emissive: 0xa9d8f5, emissiveIntensity: 0 })
   const speaker = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.12, 36), spMat)
   speaker.rotation.x = Math.PI / 2
   speaker.position.set(1.75, 0.95, -0.12)
   bord.add(speaker)
-  bord.add(plaats(chip(0.6, 0.3, 0xc9d3c4), 0, 1.85, -0.1))
-  bord.add(plaats(chip(0.5, 0.3, 0xfbf7ec), -1.6, 1.5, -0.1))
-  for (let i = 0; i < 6; i++) bord.add(plaats(chip(0.14, 0.08, 0x4a4880), -0.4 + i * 0.22, -0.65, -0.1))
+  bord.add(plaats(chip(0.6, 0.3, 0xc3cede), 0, 1.85, -0.1))
+  bord.add(plaats(chip(0.5, 0.3, 0xffffff), -1.6, 1.5, -0.1))
+  for (let i = 0; i < 6; i++) bord.add(plaats(chip(0.14, 0.08, 0x42506f), -0.4 + i * 0.22, -0.65, -0.1))
   return { cpuMat, bewMat, spMat }
 }
 
@@ -172,8 +172,8 @@ function laatGloeien(m: Materialen, t: number) {
   const gloed = 0.6 + 0.25 * Math.sin(t * 4)
   const sensor = groep === 'sensor' ? gloed : 0
   const pin = groep === 'pin' ? gloed : 0
-  for (const los of m.knopMats) { los.emissive.setHex(0xf2b705); los.emissiveIntensity = sensor }
-  for (const los of m.pinMats) { los.emissive.setHex(0xf2b705); los.emissiveIntensity = pin }
+  for (const los of m.knopMats) { los.emissive.setHex(0xa9d8f5); los.emissiveIntensity = sensor }
+  for (const los of m.pinMats) { los.emissive.setHex(0xa9d8f5); los.emissiveIntensity = pin }
   m.cpuMat.emissiveIntensity = sensor
   m.bewMat.emissiveIntensity = kantel.value ? gloed : sensor
   m.spMat.emissiveIntensity = groep === 'actuator' ? gloed : 0
@@ -250,7 +250,7 @@ function volgKantelen(el3: HTMLCanvasElement) {
 }
 
 function zetLicht(scene: THREE.Scene) {
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x4a4880, 1.3))
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x42506f, 1.3))
   const zon = new THREE.DirectionalLight(0xffffff, 1.8)
   zon.position.set(3, 5, 8)
   scene.add(zon)
@@ -270,13 +270,13 @@ useToneel(doek, ({ renderer, scene, stil, opruimen }) => {
   const bord = new THREE.Group()
   scene.add(bord)
   bouwPrint(bord)
-  const goud = mat(0xf2b705, { metalness: 0.85, roughness: 0.3 })
+  const goud = mat(0xa9d8f5, { metalness: 0.85, roughness: 0.3 })
   const pinMats = bouwPinnen(bord, goud)
   const ledMats = bouwLampjes(bord)
   const knopMats = bouwKnoppen(bord)
   bouwLogo(bord, goud)
   const materialen = { pinMats, ledMats, knopMats, ...bouwAchterkant(bord) }
-  const pijl = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(3.6, 1.2, 0), 1.6, 0x4a4880, 0.35, 0.22)
+  const pijl = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(3.6, 1.2, 0), 1.6, 0x42506f, 0.35, 0.22)
   pijl.visible = false
   scene.add(pijl)
   const pasMaatAan = () => {
@@ -344,12 +344,12 @@ useToneel(doek, ({ renderer, scene, stil, opruimen }) => {
 
 <style>
 .mb3 { width: var(--mb3-b, 880px); margin-top: 4px; }
-.mb3-doek { position: relative; width: var(--mb3-b, 880px); height: var(--mb3-h, 380px); border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #fffdf6 0%, var(--c-cream) 65%, #ebe3cf 100%); }
+.mb3-doek { position: relative; width: var(--mb3-b, 880px); height: var(--mb3-h, 380px); border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #ffffff 0%, var(--c-cream) 65%, #dbe6f1 100%); }
 .mb3-doek canvas { display: block; touch-action: pan-y; }
 .mb3-doek.is-kantel canvas { cursor: grab; touch-action: none; }
 .mb3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }
 .mb3-label { position: absolute; transform: translate(-50%, -140%); background: var(--c-forest); color: var(--c-cream); font-size: 16px; font-weight: 700; padding: 2px 10px; border-radius: 999px; pointer-events: none; transition: opacity 0.25s ease; white-space: nowrap; }
-.mb3-meting { position: absolute; left: 18px; top: 18px; background: rgb(251 247 236 / 0.92); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
+.mb3-meting { position: absolute; left: 18px; top: 18px; background: color-mix(in srgb, var(--c-cream) 92%, transparent); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
 .mb3-as { display: grid; grid-template-columns: 82px 60px 1fr; align-items: center; gap: 8px; }
 .mb3-as code { font-family: var(--f-mono); font-size: 16px; }
 .mb3-as b { font-family: var(--f-mono); font-size: 18px; text-align: right; }

@@ -17,7 +17,7 @@ const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const stap = useStap(props, 4)
 
 const STAPPEN: { rgb: [number, number, number]; tekst: string }[] = [
-  { rgb: [242, 183, 5], tekst: 'Schuif aan rood, groen en blauw. Waar in de kubus komt je kleur terecht?' },
+  { rgb: [169, 216, 245], tekst: 'Schuif aan rood, groen en blauw. Waar in de kubus komt je kleur terecht?' },
   { rgb: [255, 0, 0], tekst: 'Alleen rood, helemaal aan: 255, 0, 0. Een hoek van de kubus.' },
   { rgb: [255, 255, 0], tekst: 'Rood en groen allebei aan: geel. De hoek tussen de rode en de groene as.' },
   { rgb: [255, 255, 255], tekst: 'Alle drie aan: wit. De hoek die het verst van zwart af ligt.' },
@@ -66,7 +66,7 @@ function bouwKubus(scene: THREE.Scene) {
   const kubusMat = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.32, depthWrite: false, side: THREE.DoubleSide })
   const kubus = new THREE.Mesh(geo, kubusMat)
   scene.add(kubus)
-  const randen = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.45 }))
+  const randen = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineBasicMaterial({ color: 0x0a1d47, transparent: true, opacity: 0.45 }))
   scene.add(randen)
 }
 
@@ -75,11 +75,11 @@ function bouwHoeken(scene: THREE.Scene) {
     const m = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 14), new THREE.MeshBasicMaterial({ color: new THREE.Color().setRGB(h.rgb[0] / 255, h.rgb[1] / 255, h.rgb[2] / 255, THREE.SRGBColorSpace) }))
     plek(...h.rgb, m.position)
     scene.add(m)
-    const rand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 14), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
+    const rand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 14), new THREE.MeshBasicMaterial({ color: 0x0a1d47, side: THREE.BackSide }))
     rand.position.copy(m.position)
     scene.add(rand)
   }
-  const grijs = new THREE.Line(new THREE.BufferGeometry().setFromPoints([plek(0, 0, 0), plek(255, 255, 255)]), new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.12, gapSize: 0.08, transparent: true, opacity: 0.6 }))
+  const grijs = new THREE.Line(new THREE.BufferGeometry().setFromPoints([plek(0, 0, 0), plek(255, 255, 255)]), new THREE.LineDashedMaterial({ color: 0x0a1d47, dashSize: 0.12, gapSize: 0.08, transparent: true, opacity: 0.6 }))
   grijs.computeLineDistances()
   scene.add(grijs)
 }
@@ -95,11 +95,11 @@ function bouwAssen(scene: THREE.Scene) {
 
 function bouwPunt(scene: THREE.Scene) {
   const punt = new THREE.Mesh(new THREE.SphereGeometry(0.16, 32, 20), new THREE.MeshBasicMaterial({ color: 0xffffff }))
-  const puntRand = new THREE.Mesh(new THREE.SphereGeometry(0.19, 32, 20), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
+  const puntRand = new THREE.Mesh(new THREE.SphereGeometry(0.19, 32, 20), new THREE.MeshBasicMaterial({ color: 0x0a1d47, side: THREE.BackSide }))
   scene.add(punt, puntRand)
   const hulpGeo = new THREE.BufferGeometry()
   hulpGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(18), 3))
-  const hulp = new THREE.LineSegments(hulpGeo, new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.08, gapSize: 0.06 }))
+  const hulp = new THREE.LineSegments(hulpGeo, new THREE.LineDashedMaterial({ color: 0x0a1d47, dashSize: 0.08, gapSize: 0.06 }))
   scene.add(hulp)
   return (nu: THREE.Vector3) => {
     punt.position.copy(nu)
@@ -211,7 +211,7 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
     </div>
     <p class="kk-hulp">Sleep om de kubus te draaien.</p>
     <div class="kk-paneel">
-      <div class="kk-vlak" :style="{ background: css, color: licht ? '#1F1D52' : '#FBF7EC' }">
+      <div class="kk-vlak" :style="{ background: css, color: licht ? 'var(--c-ink)' : 'var(--c-cream)' }">
         <b>{{ hex }}</b>
         <span v-if="naam">{{ naam }}</span>
       </div>
@@ -228,18 +228,18 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
 
 <style>
 .kk { display: grid; grid-template-columns: 520px 1fr; grid-template-rows: auto auto; column-gap: 28px; row-gap: 6px; width: 880px; margin-top: 4px; align-items: start; }
-.kk-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #fffdf6 0%, var(--c-cream) 70%, #ebe3cf 100%); }
+.kk-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #ffffff 0%, var(--c-cream) 70%, #dbe6f1 100%); }
 .kk-doek canvas { display: block; cursor: grab; touch-action: none; }
 .kk-doek canvas:active { cursor: grabbing; }
 .kk-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
-.kk-hoek { position: absolute; transform: translate(-50%, -50%); line-height: 22px; transition: background-color 0.2s ease, color 0.2s ease; font-size: 15px; font-weight: 700; color: var(--c-ink); background: rgb(251 247 236 / 0.85); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
+.kk-hoek { position: absolute; transform: translate(-50%, -50%); line-height: 22px; transition: background-color 0.2s ease, color 0.2s ease; font-size: 15px; font-weight: 700; color: var(--c-ink); background: color-mix(in srgb, var(--c-cream) 85%, transparent); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
 .kk-as { position: absolute; transform: translate(-50%, -50%); font-size: 20px; font-weight: 900; pointer-events: none; }
 .kk-as.is-r { color: #d62828; } .kk-as.is-g { color: #1f9d3a; } .kk-as.is-b { color: #2350d8; }
-.kk-hoek.is-nu { background: var(--c-ink); color: #fbf7ec; }
+.kk-hoek.is-nu { background: var(--c-ink); color: var(--c-cream); }
 .slidev-layout p.kk-hulp { grid-column: 1; grid-row: 2; margin: 0; font-size: 15px; color: var(--c-moss); }
 .kk-paneel { grid-column: 2; grid-row: 1 / span 2; }
 .kk-paneel { display: flex; flex-direction: column; gap: 12px; }
-.kk-vlak { height: 110px; border-radius: var(--r-sm); display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: inset 0 0 0 2px rgb(31 29 82 / 0.25); transition: background-color 0.2s ease; }
+.kk-vlak { height: 110px; border-radius: var(--r-sm); display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--c-ink) 25%, transparent); transition: background-color 0.2s ease; }
 .kk-vlak b { font-family: var(--f-mono); font-size: 28px; font-weight: 700; }
 .kk-vlak span { font-size: 18px; font-weight: 700; }
 .kk-schuif { display: grid; grid-template-columns: 64px 1fr 44px; align-items: center; gap: 10px; font-size: 18px; }

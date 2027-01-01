@@ -70,12 +70,12 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eerst voorspelt de klas, dan klik ik.
-De deadline is 3,5 seconde wachten. Klik 0 (staat er al): twee auto's komen aan, op 1,3 s en op 9,5 s. De boom heeft 2 s nodig om te openen. De gele streepjes zijn 3,5 s na aankomst.
+De deadline is 3,5 seconde wachten. Klik 0 (staat er al): twee auto's komen aan, op 1,3 s en op 9,5 s. De boom heeft 2 s nodig om te openen. De blauwe streepjes zijn 3,5 s na aankomst.
 De klas voorspelt op het wisbordje: bij een ronde van 3000 ms, wachten beide auto's dan korter dan 3,5 s? Ja of nee per auto. Dan klik ik.
-Klik 1: ronde 3000. Auto 1: 3,7 s, auto 2: 4,5 s. Beide te laat (geel). De auto stond er gewoon, maar de lus had nog niet gekeken.
+Klik 1: ronde 3000. Auto 1: 3,7 s, auto 2: 4,5 s. Beide te laat (blauw). De auto stond er gewoon, maar de lus had nog niet gekeken.
 Klik 2: ronde 1000. 2,7 s en 2,5 s. Beide halen het. Vooraf vraag ik: "Wat verwachten jullie bij 1000?"
 Klik 3: ronde 250. 2,2 s en 2,0 s. Sneller, maar niet veel sneller: de boom heeft altijd 2 s nodig. Ik vraag: "Waarom gaat het niet naar 0?" Hier komt de boom, de actuator, in beeld.
-De klas let op de gele streepjes en op de lengte van elke wachttijd.
+De klas let op de blauwe streepjes en op de lengte van elke wachttijd.
 Voordat ik doorga, verklaart een leerling in eigen woorden wat de ronde met de wachttijd doet.
 -->
 

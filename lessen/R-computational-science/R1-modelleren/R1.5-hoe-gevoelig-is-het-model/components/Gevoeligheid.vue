@@ -154,7 +154,7 @@ const stijlen = ['gev-alt-a', 'gev-alt-b', 'gev-alt-c']
 .gev-alt-c { stroke-dasharray: 1 7; }
 .gev-lijn.is-aan { opacity: 1; stroke: var(--c-moss); }
 .gev-lijn.is-aan.gev-alt-a, .gev-lijn.is-aan.gev-alt-b, .gev-lijn.is-aan.gev-alt-c { stroke-dasharray: none; }
-.gev-lijn.is-winnaar { stroke: var(--c-sunflower); stroke-width: 6; }
+.gev-lijn.is-winnaar { stroke: var(--c-lijn); stroke-width: 6; }
 .gev-label { font-size: 18px; font-weight: 700; fill: var(--c-forest); font-variant-numeric: tabular-nums; }
 .gev-label-alt { fill: var(--c-moss); opacity: 0; transition: opacity 0.4s ease; }
 .gev-label-alt.is-aan { opacity: 1; }
@@ -165,7 +165,7 @@ const stijlen = ['gev-alt-a', 'gev-alt-b', 'gev-alt-c']
   align-items: center;
   column-gap: 8px;
 }
-.gev-rij .gev-naam { color: #5F5D84; }
+.gev-rij .gev-naam { color: var(--c-muted); }
 .gev-rij.is-aan .gev-naam { color: var(--c-forest); }
 .gev-rang { font-size: 22px; font-weight: 900; color: var(--c-forest); }
 .gev-naam { font-size: 22px; font-weight: 700; color: var(--c-forest); }

@@ -73,8 +73,8 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Welk woord krijg je als je de lus twee keer neemt?" (drie cijfers met twee plussen.) Dan klik ik; per klik één stap.
-Ik zeg erbij dat de gele plek is waar je nu bent. De cijfers kies ik zelf: "cijfer" staat voor een van tien mogelijkheden.
-De klas let op de gele plek en een leerling verklaart waarom het woord langer wordt.
+Ik zeg erbij dat de blauwe plek is waar je nu bent. De cijfers kies ik zelf: "cijfer" staat voor een van tien mogelijkheden.
+De klas let op de blauwe plek en een leerling verklaart waarom het woord langer wordt.
 Vraag aan de klas: "Hoe vaak mag ik door de lus?" Zo vaak als ik wil. "Waar kennen jullie dat van?" Een regel die zichzelf noemt, uit B4.1.
 Wie klaar is: "Teken het diagram zo dat tussen twee cijfers ook een min mag staan." Twee wegen in de lus, zoals op slide 9.
 -->

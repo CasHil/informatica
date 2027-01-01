@@ -14,18 +14,18 @@ Read first: `AGENTS.md` (this project) and the component you change. Change only
 
 ## Colours that pass (contrast ratios)
 
-Since 12 December 2026 decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are indigo, `--c-moss` is muted indigo, `--c-sage` is lavender.
+Decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are navy, `--c-moss` is grey-blue, `--c-sage` is light grey-blue, `--c-cream` is white, `--c-sunflower` is sky blue and `--c-lijn` is the darker blue for lines.
 
-| text \ background | cream #FBF7EC | code #F3EDDD | lavender (sage) #D6D3E8 | white | sunflower #F2B705 | indigo #1F1D52 |
-| --- | --- | --- | --- | --- | --- | --- |
-| indigo (forest, ink) #1F1D52 | 14.5 | 13.3 | 10.6 | 15.5 | 8.5 | 1.0 |
-| muted indigo (moss) #4A4880 | 7.8 | 7.1 | 5.7 | 8.3 | 4.6 | **1.9** |
-| muted #5F5D84 | 5.8 | 5.3 | **4.2** | 6.2 | **3.4** | **2.5** |
-| red #A4262C | 6.8 | 6.2 | 5.0 | 7.3 | **4.0** | **2.1** |
-| cream #FBF7EC | 1.0 | **1.1** | **1.4** | **1.1** | **1.7** | 14.5 |
-| sunflower #F2B705 | **1.7** | **1.6** | **1.2** | **1.8** | 1.0 | 8.5 |
+| text \ background | white (cream) #ffffff | code (track) #eef3fa | light grey-blue (sage) #d3dae6 | sky blue (sunflower) #a9d8f5 | navy (forest, ink) #0a1d47 |
+| --- | --- | --- | --- | --- | --- |
+| navy (forest, ink) #0a1d47 | 16.4 | 14.7 | 11.7 | 10.8 | **1.0** |
+| grey-blue (moss) #42506f | 8.1 | 7.2 | 5.7 | 5.3 | **2.0** |
+| muted #55617c | 6.2 | 5.6 | **4.4** | **4.1** | **2.6** |
+| red #a4262c | 7.3 | 6.5 | 5.2 | 4.8 | **2.3** |
+| white (cream) #ffffff | **1.0** | **1.1** | **1.4** | **1.5** | 16.4 |
+| sky blue (sunflower) #a9d8f5 | **1.5** | **1.4** | **1.1** | **1.0** | 10.8 |
 
-Bold numbers fail for normal text. So: moss and red are fine on every light background except sunflower; muted `#5F5D84` only on cream, code and white. On sunflower use indigo. Sunflower is a background or a marker, never text on a light background. For muted ("done") text use `#5F5D84`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
+Bold numbers fail for normal text. So: muted text only on white and code. On sky blue use navy: a rule that sets a sky blue background also sets `--c-moss` and `--c-muted` to `var(--c-ink)` when it holds quieter text. Sky blue is a background or a marker, never text on a light background; a thin line or ring on a light background uses `--c-lijn` (4.5:1 on white). For muted ("done") text use `var(--c-muted)`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
 
 ## How to check
 

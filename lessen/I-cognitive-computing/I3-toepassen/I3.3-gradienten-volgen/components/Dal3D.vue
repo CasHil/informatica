@@ -52,7 +52,7 @@ function pad(start: [number, number], mu: number, n: number, vast: boolean) {
 interface Rol { start: [number, number]; mu: number; n: number; vast: boolean; sec: number; tekst: string }
 const VERHAAL: Rol[] = [
   { start: [0, 2.7], mu: 0, n: 0, vast: true, sec: 1, tekst: 'Elke plek op de grond is een keuze voor a en b. De hoogte is de fout van die lijn: hoe lager, hoe beter de lijn past.' },
-  { start: [0, 2.7], mu: 0.002, n: 40, vast: true, sec: 2.5, tekst: 'b staat vast op 2,7: alleen a verandert, en dat is de gele kromme (een snee door het landschap). De bol rolt omlaag tot a ≈ 0,70.' },
+  { start: [0, 2.7], mu: 0.002, n: 40, vast: true, sec: 2.5, tekst: 'b staat vast op 2,7: alleen a verandert, en dat is de blauwe kromme (een snee door het landschap). De bol rolt omlaag tot a ≈ 0,70.' },
   { start: [0.1, 0], mu: 0.002, n: 800, vast: false, sec: 6, tekst: 'Nu draaien a en b allebei, vanaf a = 0,1 en b = 0. De bol valt snel het dal in en kruipt dan langzaam over de bodem naar het laagste punt.' },
   { start: [0, 2.7], mu: 0.005, n: 30, vast: false, sec: 4, tekst: 'Stapgrootte 0,005 is te groot: de bol springt over het dal heen en komt bij elke stap hoger uit, tot buiten beeld.' },
 ]
@@ -128,10 +128,10 @@ function bouwLand(scene: THREE.Scene) {
   geo.rotateX(-Math.PI / 2)
   const pos = geo.getAttribute('position') as THREE.BufferAttribute
   const kleuren = new Float32Array(pos.count * 3)
-  const laag = new THREE.Color(0x1f1d52)
-  const mid = new THREE.Color(0x6f9a6a)
-  const hoog = new THREE.Color(0xf2b705)
-  const top = new THREE.Color(0xfbf7ec)
+  const laag = new THREE.Color(0x0a1d47)
+  const mid = new THREE.Color(0x3f82b8)
+  const hoog = new THREE.Color(0xa9d8f5)
+  const top = new THREE.Color(0xffffff)
   const c = new THREE.Color()
   for (let i = 0; i < pos.count; i++) {
     const f = fout(ax(pos.getX(i)), bz(pos.getZ(i)))
@@ -151,15 +151,15 @@ function bouwLand(scene: THREE.Scene) {
 }
 
 function bouwRaster(scene: THREE.Scene) {
-  const rasterMat = new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.22 })
+  const rasterMat = new THREE.LineBasicMaterial({ color: 0x0a1d47, transparent: true, opacity: 0.22 })
   const lijnOver = (punten: [number, number][]) => {
     scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(punten.map(([a, b]) => new THREE.Vector3(wx(a), wy(fout(a, b)) + 0.012, wz(b)))), rasterMat))
   }
   for (let a = 0; a <= 1.5 + 1e-9; a += 0.25) lijnOver(Array.from({ length: 81 }, (_, i) => [a, B0 + (i / 80) * (B1 - B0)]))
   for (let b = -1; b <= 6 + 1e-9; b += 1) lijnOver(Array.from({ length: 81 }, (_, i) => [A0 + (i / 80) * (A1 - A0), b]))
-  const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.35 }))
+  const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x0a1d47, transparent: true, opacity: 0.35 }))
   scene.add(vloer)
-  const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x1f1d52, 0.2, 0.12)
+  const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x0a1d47, 0.2, 0.12)
   scene.add(foutAs)
   return foutAs
 }
@@ -170,7 +170,7 @@ function bouwSnee(scene: THREE.Scene) {
       const a = A0 + (i / 80) * (A1 - A0)
       return new THREE.Vector3(wx(a), wy(fout(a, 2.7)) + 0.03, wz(2.7))
     })), 160, 0.035, 8, false),
-    new THREE.MeshBasicMaterial({ color: 0xf2b705 }),
+    new THREE.MeshBasicMaterial({ color: 0xa9d8f5 }),
   )
   scene.add(snee)
   return snee
@@ -192,9 +192,9 @@ function bouwSpoor(scene: THREE.Scene) {
   const MAXP = 2100
   const spoorGeo = new THREE.BufferGeometry()
   spoorGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(MAXP * 3), 3))
-  const spoor = new THREE.Line(spoorGeo, new THREE.LineBasicMaterial({ color: 0x1f1d52 }))
+  const spoor = new THREE.Line(spoorGeo, new THREE.LineBasicMaterial({ color: 0x0a1d47 }))
   scene.add(spoor)
-  const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x1f1d52 }), 60)
+  const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x0a1d47 }), 60)
   scene.add(stippen)
   let getekend: [number, number][] | null = null
   const zetLijn = (p: [number, number][]) => {
@@ -261,7 +261,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   controls.maxPolarAngle = Math.PI * 0.49
   controls.update()
 
-  scene.add(new THREE.HemisphereLight(0xfffdf6, 0x8a7f66, 1.6))
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x55617c, 1.6))
   const zon = new THREE.DirectionalLight(0xffffff, 1.6)
   zon.position.set(4, 9, 6)
   scene.add(zon)
@@ -349,7 +349,7 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 <style>
 .dl { display: grid; grid-template-columns: 560px 1fr; gap: 22px; width: 882px; margin-top: 4px; align-items: start; }
 .dl-links { display: flex; flex-direction: column; gap: 6px; }
-.dl-doek { position: relative; width: 560px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #fffdf6 0%, var(--c-cream) 70%, #ebe3cf 100%); }
+.dl-doek { position: relative; width: 560px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, var(--c-cream) 70%, #dbe6f1 100%); }
 .dl-doek canvas { display: block; cursor: grab; touch-action: none; }
 .dl-doek canvas:active { cursor: grabbing; }
 .dl-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
@@ -360,30 +360,30 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
 .slidev-layout p.dl-hulp { margin: 0; font-size: 14px; line-height: 1.3; color: var(--c-moss); text-align: center; }
 .dl-paneel { display: flex; flex-direction: column; gap: 10px; }
 .slidev-layout p.dl-kopje { margin: 0 0 -4px; font-size: 14px; font-weight: 700; color: var(--c-moss); }
-.dl-plot { width: 300px; height: 190px; background: #fffdf6; border-radius: var(--r-sm); }
+.dl-plot { width: 300px; height: 190px; background: #ffffff; border-radius: var(--r-sm); }
 .dl-as-lijn { stroke: var(--c-ink); stroke-width: 1.5; }
 .dl-tik { font-size: 12px; fill: var(--c-moss); }
 .dl-rest { stroke: #d62828; stroke-width: 1.5; stroke-dasharray: 3 3; }
 .dl-lijn { stroke: var(--c-ink); stroke-width: 3; stroke-linecap: round; }
-.dl-punt { fill: var(--c-sunflower, #f2b705); stroke: var(--c-ink); stroke-width: 1.5; }
+.dl-punt { fill: var(--c-sunflower); stroke: var(--c-ink); stroke-width: 1.5; }
 .dl-meting { display: flex; flex-direction: column; gap: 0; font-size: 15px; color: var(--c-moss); font-variant-numeric: tabular-nums; }
 .dl-meting b { font-family: var(--f-mono); color: var(--c-ink); }
 .dl-meting .dl-fout { font-size: 22px; font-weight: 700; color: var(--c-ink); }
 .slidev-layout p.dl-tekst { margin: 0; font-size: 17px; line-height: 1.35; min-height: 4.05em; }
-.dl-zelf { margin: 0; padding: 10px 12px 12px; border: 0; border-radius: var(--r-sm); background: #f3eddd; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.dl-zelf { margin: 0; padding: 10px 12px 12px; border: 0; border-radius: var(--r-sm); background: var(--c-track); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .dl-zelf legend { float: left; width: 100%; padding: 0; margin: 0 0 2px; font-size: 13px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--c-moss); }
 .dl-rij { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
 .dl-label { font-size: 15px; font-weight: 600; }
-.dl-keuze { display: inline-flex; padding: 3px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #e6dec9; }
+.dl-keuze { display: inline-flex; padding: 3px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px var(--c-rule); }
 .dl-keuze button { font: 600 14px/1 var(--f-sans, inherit); font-variant-numeric: tabular-nums; min-height: 30px; padding: 0 9px; border: 0; border-radius: 999px; background: transparent; color: var(--c-ink); cursor: pointer; transition: background-color 150ms, color 150ms; }
-.dl-keuze button[aria-pressed=true] { background: var(--c-ink); color: #fbf7ec; }
+.dl-keuze button[aria-pressed=true] { background: var(--c-ink); color: var(--c-cream); }
 .dl-schakel { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--f-sans, inherit); padding: 0; border: 0; background: none; color: var(--c-ink); cursor: pointer; min-height: 32px; }
-.dl-schakel span { position: relative; width: 36px; height: 22px; border-radius: 999px; background: #d6d3e8; transition: background-color 150ms; }
-.dl-schakel span::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(31 29 82 / 0.3); transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1); }
+.dl-schakel span { position: relative; width: 36px; height: 22px; border-radius: 999px; background: var(--c-sage); transition: background-color 150ms; }
+.dl-schakel span::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px color-mix(in srgb, var(--c-ink) 30%, transparent); transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1); }
 .dl-schakel[aria-checked=true] span { background: var(--c-ink); }
 .dl-schakel[aria-checked=true] span::after { transform: translateX(14px); }
 .dl-zelf .les-knop { margin-left: auto; }
-.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid var(--c-lijn); outline-offset: 2px; }
 @container dia (max-width: 700px) {
   .dl { grid-template-columns: 1fr; width: 100%; gap: 14px; }
   .dl-as, .dl-min { font-size: 16px; }

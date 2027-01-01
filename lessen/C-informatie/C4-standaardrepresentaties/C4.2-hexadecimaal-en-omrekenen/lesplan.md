@@ -75,7 +75,7 @@ Vraag daarna mondeling: "Hoeveel groepjes van vier bits bestaan er?" (16) en "Wa
 
 Helpende vragen: "Waarom vier bits?" en "Wat gaat er mis bij 11511352?"
 
-**Slide 15, 4 minuten.** Vraag eerst: "Wat is #FFFFFF?" Typ het: alles op 255. Daarna #000000 (zwart) en #F2B705 (zonnebloem: 242, 183, 5). Zeg: "De 24 bits van het begin van de les zijn de kleurcode 1F1D52: de kleur van deze slides." Vraag: "Waarom is een kleurcode altijd zes tekens lang?" Sluit af met moment 5 op het wisbordje: "Is `#3C7A0` een geldige kleurcode, ja of nee?" (Nee: een kleurcode heeft altijd zes tekens, twee per byte.)
+**Slide 15, 4 minuten.** Vraag eerst: "Wat is #FFFFFF?" Typ het: alles op 255. Daarna #000000 (zwart) en #F2B705 (zonnebloem: 242, 183, 5). Zeg: "De 24 bits van het begin van de les zijn de kleurcode 1F1D52: donkerblauw." Vraag: "Waarom is een kleurcode altijd zes tekens lang?" Sluit af met moment 5 op het wisbordje: "Is `#3C7A0` een geldige kleurcode, ja of nee?" (Nee: een kleurcode heeft altijd zes tekens, twee per byte.)
 
 ## Voordoen (hardop denken)
 

@@ -114,20 +114,20 @@ const hotTekst = computed(() => '')  // de klas zegt waar de docent tikt: geen h
 .pt { display: flex; gap: 28px; align-items: flex-start; margin-top: 6px; }
 .pt-tel { width: 230px; height: 320px; border: 3px solid var(--c-forest); border-radius: 14px; overflow: hidden; background: var(--c-cream); flex: none; transition: box-shadow 0.4s; }
 .pt-tel.pt-klein { width: 190px; height: 280px; }
-.pt-tel.is-mark { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.pt-tel.is-mark { box-shadow: 0 0 0 4px var(--c-lijn); }
 .pt-kop { background: var(--c-forest); color: var(--c-cream); font-size: 18px; font-weight: 700; padding: 8px 10px; }
 .pt-item { margin: 8px 10px 0; font-size: 17px; line-height: 1.2; }
-.pt-item.k-rij { background: #F3EDDD; border-radius: 4px; padding: 6px 8px; }
+.pt-item.k-rij { background: var(--c-track); border-radius: 4px; padding: 6px 8px; }
 .pt-item.k-knop { background: var(--c-forest); color: var(--c-cream); border-radius: 6px; padding: 8px; text-align: center; font-weight: 700; }
 .pt-item.k-stil { border: 2px solid var(--c-forest); color: var(--c-forest); border-radius: 6px; padding: 6px 8px; text-align: center; font-weight: 700; }
-.pt-item.is-hot { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.pt-item.is-hot { box-shadow: 0 0 0 4px var(--c-lijn); }
 .pt-zij { font-size: 22px; }
 .pt-zij ol { margin: 8px 0 0; }
 .slidev-layout p.pt-niets { font-size: 28px; font-weight: 900; margin: 14px 0 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.pt-niets.is-zicht { opacity: 1; }
 .pt-code { flex-direction: column; gap: 14px; }
 .pt-blok b { display: block; font-size: 18px; color: var(--c-moss); margin-bottom: 4px; }
-.pt-blok pre { margin: 0 0 8px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; font-family: var(--f-mono); font-size: 19px; line-height: 1.4; }
+.pt-blok pre { margin: 0 0 8px; background: var(--c-track); border-radius: var(--r-sm); padding: 12px 16px; font-family: var(--f-mono); font-size: 19px; line-height: 1.4; }
 .pt-groot pre { font-size: 17px; }
 .pt-blok .is-naam, .pt-blok .is-tekst { background: var(--c-sunflower); border-radius: 3px; padding: 0 2px; }
 .pt-blok .is-goed { background: var(--c-sage); border-radius: 3px; padding: 0 2px; }

@@ -62,7 +62,7 @@ const toonStippen = (w: number) => props.stippen && w <= 16
 }
 .kr-kaart.is-open { background: var(--c-sage); box-shadow: inset 0 0 0 4px var(--c-forest); }
 .kr-kaart.is-klikbaar { cursor: pointer; }
-.kr-kaart.is-nu { box-shadow: inset 0 0 0 6px var(--c-sunflower); }
+.kr-kaart.is-nu { box-shadow: inset 0 0 0 6px var(--c-lijn); }
 .kr-stippen { display: grid; gap: 7px; padding: 10px; }
 .kr-stippen i { width: 17px; height: 17px; border-radius: 50%; background: var(--c-forest); }
 .kr-getal { font-size: 44px; font-weight: 900; color: var(--c-forest); font-variant-numeric: tabular-nums; }

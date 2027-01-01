@@ -117,7 +117,7 @@ const zin = computed(() => {
 <style scoped>
 .ws { display: flex; flex-direction: column; gap: 10px; }
 .ws-boven { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; align-items: start; }
-.ws-sql { margin: 0; font-family: var(--f-mono, monospace); font-size: 16px; line-height: 1.4; background: #fffaf0; border: 1px solid #e6dec9; border-radius: 8px; padding: 8px 12px; color: var(--c-forest); min-height: 4.4em; white-space: pre-wrap; }
+.ws-sql { margin: 0; font-family: var(--f-mono, monospace); font-size: 16px; line-height: 1.4; background: #ffffff; border: 1px solid var(--c-rule); border-radius: 8px; padding: 8px 12px; color: var(--c-forest); min-height: 4.4em; white-space: pre-wrap; }
 .ws-sql.is-fout { border-color: #a8341f; }
 .ws-melding { font-weight: 700; font-size: 16px; color: var(--c-moss); padding-top: 8px; }
 .ws-melding.is-fout { color: #a8341f; }
@@ -125,11 +125,11 @@ const zin = computed(() => {
 .ws-titel { font-family: var(--f-mono, monospace); font-weight: 700; font-size: 18px; color: var(--c-forest); }
 table { border-collapse: collapse; width: 100%; font-size: 16px; }
 th { text-align: left; font-weight: 700; color: var(--c-moss); padding: 2px 8px; border-bottom: 2px solid var(--c-sage); }
-td { padding: 3px 8px; border-bottom: 1px solid #e6dec9; }
+td { padding: 3px 8px; border-bottom: 1px solid var(--c-rule); }
 tr.is-weg td { background: #f6d6cd; text-decoration: line-through; text-decoration-color: #a8341f; }
 tr.is-nieuw td { background: var(--c-sunflower); font-weight: 700; }
 tr.is-geweigerd td { background: #f6d6cd; font-weight: 700; }
-tr.is-blokkeert td { background: #fbe8c4; font-weight: 700; }
+tr.is-blokkeert td { background: #cfe9fa; font-weight: 700; }
 .ws-zin { margin: 0; font-size: 18px; line-height: 1.4; min-height: 4.2em; color: var(--c-ink); }
 @media (max-width: 640px) { .ws-boven, .ws-tabellen { grid-template-columns: 1fr; } }
 </style>

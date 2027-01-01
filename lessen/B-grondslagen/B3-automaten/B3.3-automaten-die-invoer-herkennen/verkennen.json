@@ -91,7 +91,7 @@
         "uitleg": "De automaat accepteert een woord als hij na de laatste letter in een eindtoestand staat: een cirkel met een dubbele rand. Anders wijst hij het woord af."
       }
     ],
-    "intro": "Zegt de automaat ja tegen baab? De gele cirkel is waar je nu bent. Klik op **Start** en daarna op **Volgende**.",
+    "intro": "Zegt de automaat ja tegen baab? De blauwe cirkel is waar je nu bent. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De automaat begint in even. Onderaan staat het woord baab, dat nog niet is gelezen. De eerste letter is b.",
       "B: in even hoort bij b een lus, dus je blijft in even. Er zijn nog geen a's.",

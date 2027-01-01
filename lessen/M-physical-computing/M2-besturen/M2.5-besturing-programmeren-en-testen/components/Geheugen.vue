@@ -59,7 +59,7 @@ const opvallend = (i: number) => klaar.value && rijen[i].zonder !== rijen[i].met
 .gh-kop { font-size: 17px; font-weight: 700; color: var(--c-moss); margin-bottom: 6px; line-height: 1.2; }
 .gh-rij { font-size: 22px; padding: 3px 8px; border-radius: 6px; }
 .gh-rij.is-nu { background: var(--c-sage); }
-.gh-rij.is-opvallend { background: var(--c-sunflower); }
+.gh-rij.is-opvallend { background: var(--c-sunflower); --c-moss: var(--c-ink); --c-muted: var(--c-ink); }
 .gh-meting { font-weight: 900; color: var(--c-forest); }
 .gh-uit { font-weight: 700; color: var(--c-moss); }
 .gh-uit.is-aan { color: var(--c-ink); }

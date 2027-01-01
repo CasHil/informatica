@@ -137,7 +137,7 @@ clicks: 3
 <!--
 UITLEG STAP 1 en VOORDOEN (0:14 tot 0:17). Eén nieuw idee: een prototype heeft schermen en pijlen. Elke tik leidt naar een volgend scherm.
 Vóór de eerste klik vraag ik: "Wat moet er straks bij Verleng gebeuren? Teken het in de lucht."
-Klik 0: "Dit is scherm 1, mijn schets. Wat de gebruiker moet tikken, zie ik: de gele rand om Verleng. Ik weet wat ik wil, mijn tester niet."
+Klik 0: "Dit is scherm 1, mijn schets. Wat de gebruiker moet tikken, zie ik: de blauwe rand om Verleng. Ik weet wat ik wil, mijn tester niet."
 Klik 1: "Ik tik op Verleng. Er moet iets gebeuren: een tweede scherm, waar je de nieuwe datum ziet en bevestigt. Ik teken de pijl en het scherm. Zonder dit scherm weet mijn tester niet wat Verleng doet."
 Klik 2: "Bevestig leidt naar scherm 3: Gelukt. Nu heb ik een pad voor één taak."
 Klik 3: "Elke knop heeft een pijl. Ook Annuleer. Als ik een knop teken en niet weet waar hij heen gaat, ontbreekt er een scherm."

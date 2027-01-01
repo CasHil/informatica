@@ -103,7 +103,7 @@ const celAan = (i: number) => (stap.value === 2 && i === 0) || (stap.value === 3
 .vn-s-in { left: 195px; top: 204px; height: 44px; }
 .vn-s-uit { left: 505px; top: 204px; height: 44px; }
 .vn-steel.is-aan { background: #d62828; }
-.vn-doos.is-aan, .vn-deel.is-aan, .vn-cel.is-aan { box-shadow: 0 0 0 4px #fffdf6, 0 0 0 7px #d62828; }
+.vn-doos.is-aan, .vn-deel.is-aan, .vn-cel.is-aan { box-shadow: 0 0 0 4px #ffffff, 0 0 0 7px #d62828; }
 .slidev-layout p.vn-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .vn-doos, .vn-cel, .vn-bus, .vn-steel, .vn-leg { transition: none; } }
 @container dia (max-width: 700px) {

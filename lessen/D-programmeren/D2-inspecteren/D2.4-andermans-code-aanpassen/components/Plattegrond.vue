@@ -97,7 +97,7 @@ const regels = computed(() => (huidig.value?.paneel?.regels ?? []).map((ruw) => 
 .slidev-layout .pg-tabel tr.is-licht td { background: var(--c-sunflower); font-weight: 700; }
 .slidev-layout .pg-tabel code { font-family: var(--f-mono); font-size: 17px; font-weight: 700; background: none; padding: 0; }
 .pg-paneel {
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 8px 0 10px;
   font-family: var(--f-mono);

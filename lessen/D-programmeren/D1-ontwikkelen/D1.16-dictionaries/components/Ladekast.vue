@@ -116,7 +116,7 @@ const uitvoer = computed(() => {
   font-family: var(--f-mono);
   font-size: 20px;
   line-height: 1.45;
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 9px 0;
   min-height: 48px;

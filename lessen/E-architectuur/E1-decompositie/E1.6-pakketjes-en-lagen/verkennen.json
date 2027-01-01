@@ -71,7 +71,7 @@
       "Pakketje 4 is als eerste bij Yara. Pakketje 3 is verdwenen bij de rechteronderrouter: het kruisje (x) betekent dat het kwijt is. Pakketje 2 en 1 zijn nog onderweg.",
       "Pakketje 2 komt aan, na vier verbindingen. Pakketje 1 had een langere weg gekozen en is nog onderweg.",
       "Pakketje 1 komt aan, als derde. Yara heeft nu stuk 4, 2 en 1. Stuk 3 mist nog.",
-      "Yara ziet dat nummer 3 ontbreekt en vraagt om dat stuk opnieuw. Sam stuurt een nieuw pakketje 3 (geel) vanaf het begin.",
+      "Yara ziet dat nummer 3 ontbreekt en vraagt om dat stuk opnieuw. Sam stuurt een nieuw pakketje 3 (blauw) vanaf het begin.",
       "Het nieuwe pakketje 3 kiest nu een andere weg: via de onderste router.",
       "Het nieuwe pakketje 3 komt langs de rechteronderrouter, waar het vorige verloren ging. Nu gaat het goed.",
       "Pakketje 3 komt aan. Yara heeft alle vier de stukken, maar ze zijn in de volgorde 4, 2, 1, 3 binnengekomen."
@@ -89,7 +89,7 @@
       },
       {
         "vraag": "Hoe ziet Yara dat er een stuk mist?",
-        "antwoord": "Bij nummer 3 blijft een leeg, geel vak over. De stukken 1, 2 en 4 liggen er wel."
+        "antwoord": "Bij nummer 3 blijft een leeg, blauw vak over. De stukken 1, 2 en 4 liggen er wel."
       },
       {
         "vraag": "Mag Yara de zin alvast lezen als stuk 3 mist?",

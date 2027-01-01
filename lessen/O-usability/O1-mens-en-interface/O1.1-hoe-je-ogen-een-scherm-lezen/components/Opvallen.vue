@@ -15,9 +15,9 @@ const ronde = ref(1)
 const toon = ref(false)
 
 const soorten: { id: Soort; naam: string; opdracht: string }[] = [
-  { id: 'kleur', naam: 'Kleur', opdracht: 'Zoek het gele rondje' },
+  { id: 'kleur', naam: 'Kleur', opdracht: 'Zoek het blauwe rondje' },
   { id: 'vorm', naam: 'Vorm', opdracht: 'Zoek het vierkant' },
-  { id: 'beide', naam: 'Kleur en vorm', opdracht: 'Zoek het gele rondje' },
+  { id: 'beide', naam: 'Kleur en vorm', opdracht: 'Zoek het blauwe rondje' },
 ]
 const opdracht = computed(() => vind(soorten, s => s.id === soort.value).opdracht)
 
@@ -82,8 +82,8 @@ function zetVeel(v: boolean) { veel.value = v; ronde.value++; toon.value = false
     <p class="opv-opdracht">{{ opdracht }}</p>
     <svg :viewBox="`0 0 ${W} ${H}`" class="opv-bord" role="img" aria-label="Zoekspel">
       <template v-for="it in items.lijst" :key="`${ronde}-${soort}-${veel}-${it.i}`">
-        <circle v-if="it.vorm === 'rond'" :cx="it.x" :cy="it.y" :r="items.maat / 2" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest)'" />
-        <rect v-else :x="it.x - items.maat / 2" :y="it.y - items.maat / 2" :width="items.maat" :height="items.maat" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest)'" />
+        <circle v-if="it.vorm === 'rond'" :cx="it.x" :cy="it.y" :r="items.maat / 2" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest-deep)'" />
+        <rect v-else :x="it.x - items.maat / 2" :y="it.y - items.maat / 2" :width="items.maat" :height="items.maat" :fill="it.geel ? 'var(--c-sunflower)' : 'var(--c-forest-deep)'" />
       </template>
       <template v-for="it in items.lijst.filter(d => d.doel)" :key="`ring-${ronde}`">
         <circle v-if="toon" class="opv-ring" :cx="it.x" :cy="it.y" :r="items.maat * 0.95" fill="none" stroke="var(--c-ink)" stroke-width="4" />
@@ -101,7 +101,7 @@ function zetVeel(v: boolean) { veel.value = v; ronde.value++; toon.value = false
 .opv-rij { display: flex; gap: 8px; align-items: center; }
 .opv-ruimte { flex: 1; }
 .slidev-layout p.opv-opdracht { font-size: var(--t-heading); font-weight: 700; margin: 0; }
-.opv-bord { width: 660px; height: 272px; background: #F3EDDD; border-radius: var(--r-sm); }
+.opv-bord { width: 660px; height: 272px; background: var(--c-track); border-radius: var(--r-sm); }
 .opv-ring { animation: opv-in 0.3s ease-out both; transform-box: fill-box; transform-origin: center; }
 @keyframes opv-in { from { opacity: 0; transform: scale(1.8); } to { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .opv-ring { animation: none; } }

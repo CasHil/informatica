@@ -63,11 +63,11 @@ Ik vraag: "Waarom 20? Waarom 100?" Dan zien ze dat de keuze afhangt van het doel
 <DrempelDag :met-drempel="true" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De schuif is de grens, de gele staafjes zijn de uren waarop de lamp aan zou gaan.
+ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De schuif is de grens, de blauwe staafjes zijn de uren waarop de lamp aan zou gaan.
 Ik zet de schuif op de getallen van de klas, een voor een, en vraag steeds: "Is dit wat jullie wilden?"
 Bij 20: de lamp gaat laat aan en vroeg uit. Bij 100: de lamp gaat ook aan om 13 uur, midden op de dag, want er trok een wolk voorbij (95). Bij 150: de lamp brandt al om 8 uur en nog om 17 uur.
 Ik laat de klas zeggen: "Er is niet één goed getal. Het hangt ervan af wat je wilt."
-De klas let op welke staafjes geel worden. Een leerling verklaart waarom de lamp bij 100 om 13 uur aan gaat.
+De klas let op welke staafjes blauw worden. Een leerling verklaart waarom de lamp bij 100 om 13 uur aan gaat.
 Bij 13 uur vraag ik: "Is dit een fout van de sensor?" Nee, het getal klopt. De grens bepaalt wat er gebeurt. Over meetfouten gaat M1.4.
 -->
 

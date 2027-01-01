@@ -146,7 +146,7 @@ clicks: 3
 
 <style>
 .st { display: flex; flex-direction: column; gap: 14px; margin-top: 12px; }
-.st-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; }
+.st-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; }
 .st-rij b { color: var(--c-forest); margin-right: 8px; }
 .st-rij i { font-style: normal; font-weight: 900; color: var(--c-forest); }
 .st-zeker { background: var(--c-sunflower); }
@@ -198,7 +198,7 @@ clicks: 3
 .uk { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .uk-kop, .uk-rij { display: grid; grid-template-columns: 230px 1fr 1fr; gap: 14px; align-items: center; }
 .uk-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.uk-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.uk-rij { background: var(--c-track); border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
 .uk-rij b { color: var(--c-forest); }
 </style>
 
@@ -246,7 +246,7 @@ Hoe kan dat? Wat telt als "in gevaar"? Overleg met je buur.
 
 <style>
 .on { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 10px; }
-.on-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 24px; text-align: center; }
+.on-kol { background: var(--c-track); border-radius: var(--r-sm); padding: 24px; text-align: center; }
 .on-g { font-size: 52px; white-space: nowrap; font-weight: 900; color: var(--c-forest); line-height: 1; }
 .on-t { font-size: 22px; margin-top: 12px; color: var(--c-moss); }
 </style>
@@ -268,9 +268,9 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:23 tot 0:27). Acht beroepen met het deel van de uren dat een programma kan overnemen. Bedien deze slide in het venster. De klas zegt het getal voordat ik klik.
-Ik zeg waarop de klas let: welke balken geel zijn en hoeveel dat er zijn. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
+Ik zeg waarop de klas let: welke balken blauw zijn en hoeveel dat er zijn. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
 Klik 0: "Ik zie acht balken. Ik tel nog niet. Eerst moet ik beslissen wanneer een beroep 'in gevaar' is."
-Klik 1: "Ik kies drempel 30%: in gevaar als minstens 30% van de uren kan. Ik tel de gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%."
+Klik 1: "Ik kies drempel 30%: in gevaar als minstens 30% van de uren kan. Ik tel de blauwe balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%."
 Klik 2: "Nu drempel 50%. De bezorger valt af: drie van acht, 37,5%."
 Klik 3: "Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%."
 Klik 4: "Of ik tel niet de beroepen maar alle uren. De balken opgeteld: 270, gedeeld door 8 is 33,75, dus ongeveer 34%."

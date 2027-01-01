@@ -138,7 +138,7 @@ const stand = computed(() => tot.value)
 .tl-sw.is-gemist { border-style: dashed; }
 .tl-sw.is-slaap { background: var(--c-sage); border-color: var(--c-sage); }
 .tl-sw.is-kijkt { background: var(--c-moss); border-color: var(--c-moss); height: 6px; }
-.tl-sw.is-sensor { background: var(--c-sunflower); border-color: var(--c-sunflower); }
+.tl-sw.is-sensor { background: var(--c-sunflower); border-color: var(--c-lijn); }
 @container dia (max-width: 700px) {
   .tl-svg { width: 100%; }
   .tl-as text { font-size: 16px; }

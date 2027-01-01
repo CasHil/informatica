@@ -55,7 +55,7 @@ const bereikt = (s: string) => s === 'start' || knoppen.value.some(k => k.naar =
 .pc-tabel .is-fout { background: var(--c-sunflower); font-weight: 700; }
 .pc-tabel .is-goed { background: var(--c-sage); font-weight: 700; }
 .pc-zij { display: flex; flex-direction: column; gap: 12px; font-size: 19px; line-height: 1.3; }
-.pc-uit { padding: 10px 14px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transition: opacity 0.4s; }
+.pc-uit { padding: 10px 14px; background: var(--c-track); border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transition: opacity 0.4s; }
 .pc-uit.is-zicht { opacity: 1; }
 .pc-uit b { display: block; color: var(--c-forest); }
 .pc-uit i { display: block; font-style: normal; font-weight: 700; margin-top: 4px; }

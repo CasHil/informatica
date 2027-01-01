@@ -139,13 +139,13 @@ clicks: 3
 
 # Wie mocht vroeger meedoen?
 
-Elk blokje is een leerling: wijk en cijfer. Geel mocht meedoen.
+Elk blokje is een leerling: wijk en cijfer. Blauw mocht meedoen.
 
 <Besluiten />
 
 <!--
-UITLEG stap 2 (0:18 tot 0:23). 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en geel betekent toegelaten.
-Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit wat er misgaat tussen wijk A en wijk B. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6).
+UITLEG stap 2 (0:18 tot 0:23). 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en blauw betekent toegelaten.
+Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de blauwe blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit wat er misgaat tussen wijk A en wijk B. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6).
 Ik zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Verwijzing naar I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
 CONTROLE 2 (wisbordje): "Een rekenfout in de code maakt prijzen te hoog. Is dat een vooroordeel in de data, ja of nee?" (Antwoord: nee, dat is een programmeerfout; een vooroordeel komt uit een scheef patroon in eerdere besluiten.)
 Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.

@@ -116,7 +116,7 @@ function veranderd(id: string, i: number) {
   margin-top: 4px;
 }
 .dl-code {
-  background: #F3EDDD;
+  background: var(--c-track);
   border-radius: var(--r-sm);
   padding: 14px 8px;
   font-family: var(--f-mono);

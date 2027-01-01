@@ -84,8 +84,8 @@ const kolommen = computed(() => `250px repeat(${props.ontwerpen.length}, 1fr)`)
 .tt-ontwerp { display: flex; flex-direction: column; gap: 2px; }
 .tt-ontwerp b { font-size: 24px; color: var(--c-forest); line-height: 1.1; }
 .tt-ontwerp span { font-size: 18px; color: var(--c-moss); line-height: 1.2; }
-.tt-toets { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 12px; }
-.tt-toets.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
+.tt-toets { background: var(--c-track); border-radius: var(--r-sm); padding: 8px 12px; }
+.tt-toets.is-nu { box-shadow: inset 0 0 0 3px var(--c-lijn); }
 .tt-label { display: flex; flex-direction: column; gap: 2px; }
 .tt-label b { font-size: 20px; color: var(--c-forest); }
 .tt-label span { font-size: 15px; line-height: 1.2; color: var(--c-moss); }

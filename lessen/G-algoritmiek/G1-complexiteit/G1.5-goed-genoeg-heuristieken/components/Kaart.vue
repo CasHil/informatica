@@ -74,8 +74,8 @@ const lijnen = computed(() => {
 .kt-lijn.is-vast { stroke: var(--c-forest); stroke-width: 5; }
 .kt-lijn.is-oud { stroke: var(--c-sage); stroke-width: 5; stroke-dasharray: 3 9; }
 .kt-lijn.is-stip { stroke: var(--c-moss); stroke-width: 3; stroke-dasharray: 3 9; }
-.kt-lijn.is-kruis { stroke: var(--c-sunflower); stroke-width: 11; }
-.kt-lijn.is-nieuw { stroke: var(--c-sunflower); stroke-width: 11; }
+.kt-lijn.is-kruis { stroke: var(--c-lijn); stroke-width: 11; }
+.kt-lijn.is-nieuw { stroke: var(--c-lijn); stroke-width: 11; }
 .kt-stad circle { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; transition: fill 0.25s ease; }
 .kt-stad text { font-family: var(--f-sans); font-size: 20px; font-weight: 900; fill: var(--c-ink); }
 .kt-stad.is-bezocht circle { fill: var(--c-sage); }

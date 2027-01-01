@@ -73,7 +73,7 @@ ONTDEKKEN (0:05 tot 0:12). Bedien deze slide in het venster dat de klas ziet. We
 Klik 0 (alleen het rooster): "Schrijf één zin: wat weet je nu? En geef een cijfer van 1 tot 5: hoe privé is dit?" De klas houdt het cijfer op het wisbordje tegelijk omhoog. Verwacht vooral 1 en 2.
 Klik 1 (plekken erbij): dezelfde vraag. Ik laat de nachtkolom opvallen: "Waar is Daan elke nacht?" Verwacht cijfers van 2 tot 4.
 Klik 2 (aankopen erbij): dezelfde vraag. Verwacht 3 tot 5.
-Klik 3 (afgeleid): ik lees de drie gele regels voor. "Wie van jullie had dit opgeschreven? Staat het ergens in de gegevens?" Nee: het staat nergens, het volgt uit de combinatie.
+Klik 3 (afgeleid): ik lees de drie blauwe regels voor. "Wie van jullie had dit opgeschreven? Staat het ergens in de gegevens?" Nee: het staat nergens, het volgt uit de combinatie.
 Ik zeg nog niets over profielen. Vragen die helpen: "Welke gegevens samen vertellen dit?" "Wat had je zonder de nachtkolom niet geweten?"
 -->
 
@@ -117,7 +117,7 @@ layout: statement
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw woord: profiel. "Koppelen" gebruik ik als gewoon werkwoord: gegevens van dezelfde persoon bij elkaar zetten.
-Terug naar de gele regels van Daan: dat waren drie stukjes profiel. Verbind met C2.1: "Daans kaart werd vol, en we hebben er niets aan gevraagd."
+Terug naar de blauwe regels van Daan: dat waren drie stukjes profiel. Verbind met C2.1: "Daans kaart werd vol, en we hebben er niets aan gevraagd."
 Wat er nog niet bij komt: wie het mag maken (F3.2) en wat een bedrijf ermee doet (volgende stap).
 -->
 
@@ -134,7 +134,7 @@ CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Het staat in geen enkel gegeven. Het volgt uit "vrijdagavond ver weg" en het concertkaartje samen.
 Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Ik vraag: "Staat dit ergens letterlijk?"
 Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
-Heeft minder dan 80% het goed, dan ga ik terug naar de gele regels op slide 5 (klik 3).
+Heeft minder dan 80% het goed, dan ga ik terug naar de blauwe regels op slide 5 (klik 3).
 -->
 
 ---
@@ -154,7 +154,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 14px; }
-.vd-rij { background: #F3EDDD; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij { background: var(--c-track); border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 </style>
 

@@ -112,7 +112,7 @@ const kolommen = (t: number) => {
 .vp-tab.is-pad .vp-kol { border-top-color: var(--c-forest); }
 .vp-gat { position: relative; width: 64px; flex: none; height: 64px; }
 .vp-lijn { position: absolute; left: 0; right: 0; top: 30px; height: 0; border-top: 4px solid var(--c-sage); transition: border-color 0.3s; }
-.vp-lijn.is-pad { border-top-color: var(--c-sunflower); }
+.vp-lijn.is-pad { border-top-color: var(--c-lijn); }
 .vp-lijn.is-leeg { border-top: 4px dashed var(--c-sage); }
 .vp-n { position: absolute; top: 0; font-family: var(--f-mono); font-weight: 700; font-size: 22px; color: var(--c-forest); }
 .vp-n-l { left: 2px; top: 0; }
@@ -126,7 +126,7 @@ const kolommen = (t: number) => {
   .vp-kol { font-size: 18px; padding: 4px 12px; }
   .vp-gat { width: 100%; max-width: 320px; height: 52px; }
   .vp-lijn { left: 50%; right: auto; top: 0; bottom: 0; height: auto; width: 0; border-top: 0; border-left: 4px solid var(--c-sage); }
-  .vp-lijn.is-pad { border-left-color: var(--c-sunflower); }
+  .vp-lijn.is-pad { border-left-color: var(--c-lijn); }
   .vp-lijn.is-leeg { border-top: 0; border-left: 4px dashed var(--c-sage); }
   .vp-n { font-size: 18px; left: calc(50% + 10px); right: auto; }
   .vp-n-l { top: 0; }

@@ -95,7 +95,7 @@ const vervalt = (aantal: number) => stap.value >= 1 && aantal === 0
 .jv-titel { font-family: var(--f-mono, monospace); font-weight: 700; font-size: 18px; color: var(--c-forest); margin-bottom: 2px; }
 table { border-collapse: collapse; width: 100%; font-size: 16px; }
 th { text-align: left; font-weight: 700; color: var(--c-moss); padding: 2px 8px; border-bottom: 2px solid var(--c-sage); }
-td { padding: 3px 8px; border-bottom: 1px solid #e6dec9; }
+td { padding: 3px 8px; border-bottom: 1px solid var(--c-rule); }
 .jv-n { font-variant-numeric: tabular-nums; text-align: right; }
 .jv-tag { font-size: 14px; font-weight: 700; color: #a8341f; white-space: nowrap; }
 .jv-tabel { transition: opacity 0.3s; }

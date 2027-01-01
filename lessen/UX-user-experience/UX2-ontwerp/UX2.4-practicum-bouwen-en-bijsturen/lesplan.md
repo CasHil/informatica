@@ -79,8 +79,8 @@ Vraag daarna: "Wat was jullie meetteken in UX2.2?" Stel met een naamstokje een t
 **Slides 3 en 4, 4 minuten.**
 
 1. Slide 3: "Dit is het prototype van Noor. Als maker doe ik de taak in 3 tikken: Afspraak maken, Woensdag 16:00, Bevestig. Hoeveel tikken heeft een tester nodig die het nooit zag?" Iedereen schrijft een getal op. Zet de verdeling op het bord.
-2. Klik 1 tot en met 3: per klik komen er twee tikken bij; geel is een extra tik. Aan het eind: 6 tikken, 3 nodig.
-3. Vraag: "Waarom 6 en niet 3? Waar zitten de gele cirkels?" Laat een leerling het uitleggen.
+2. Klik 1 tot en met 3: per klik komen er twee tikken bij; blauw is een extra tik. Aan het eind: 6 tikken, 3 nodig.
+3. Vraag: "Waarom 6 en niet 3? Waar zitten de blauwe cirkels?" Laat een leerling het uitleggen.
 4. Slide 4: "Elke extra tik wijst naar een probleem."
 
 **Verbinding:** de tikken en het gevoelscijfer op slide 6 (klik 1 en 4) zijn het meetteken en het dalpunt uit de reis van UX2.2.
@@ -162,7 +162,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, vraag 4 g
 - **Havo:** vijf schermen met mislukt, één tester, één wijziging bij het probleem met de meeste extra tikken, en een verwachting als getal.
 - **Vwo:** zes schermen, `padcheck.py`, een afweging tussen twee problemen (opdracht 3c) en thuis een tweede tester (opdracht 6).
 - **Sneller klaar:** test versie 2 met een nieuwe tester (opdracht 7). Dat is materiaal voor de verantwoording in UX2.5.
-- **Meer steun nodig:** vraag bij het kiezen van het probleem: "Waar zitten de gele cirkels?" Laat de taakkaart beginnen bij het scenario van de persona.
+- **Meer steun nodig:** vraag bij het kiezen van het probleem: "Waar zitten de blauwe cirkels?" Laat de taakkaart beginnen bij het scenario van de persona.
 
 ## Misconcepties
 
